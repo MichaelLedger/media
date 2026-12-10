@@ -1,0 +1,159 @@
+{
+  "readings": [
+    {
+      "text": "登鹳雀楼",
+      "pinyin": [
+        "deng1",
+        "guan4",
+        "que4",
+        "lou2"
+      ]
+    },
+    {
+      "text": "唐王之涣",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "zhi1",
+        "huan4"
+      ]
+    },
+    {
+      "text": "白日依山尽",
+      "pinyin": [
+        "bai2",
+        "ri4",
+        "yi1",
+        "shan1",
+        "jin3"
+      ]
+    },
+    {
+      "text": "黄河入海流",
+      "pinyin": [
+        "huang2",
+        "he2",
+        "ru4",
+        "hai3",
+        "liu2"
+      ]
+    },
+    {
+      "text": "欲穷千里目",
+      "pinyin": [
+        "yu4",
+        "qiong2",
+        "qian1",
+        "li3",
+        "mu4"
+      ]
+    },
+    {
+      "text": "更上一层楼",
+      "pinyin": [
+        "geng4",
+        "shang4",
+        "yi4",
+        "ceng2",
+        "lou2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-f4f8db11bc88.wav",
+        "sha256": "f4f8db11bc881c54b8151fd64d8f9d8e36d18ef20f3bde79318cdaa8ba77b7af",
+        "starts": [
+          0.04,
+          0.78,
+          1.16,
+          1.48,
+          3.26,
+          4.32,
+          4.66,
+          4.96,
+          6.14,
+          6.4,
+          6.64,
+          6.9,
+          7.2,
+          8.22,
+          8.58,
+          9.0,
+          9.26,
+          9.58,
+          11.06,
+          11.22,
+          11.56,
+          11.8,
+          12.02,
+          13.1,
+          13.5,
+          13.8,
+          14.06,
+          14.34
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-4118b1084a1c.wav",
+        "sha256": "4118b1084a1c9dd8d5fa6165df9e1e24277887220c7eec3b97ef8f8992a44eaf",
+        "text": "太阳挨着山头落下，黄河朝大海流去。诗人还想看得更远，于是再上一层楼。",
+        "starts": [
+          0.04,
+          0.28,
+          0.5,
+          0.72,
+          0.9,
+          1.12,
+          1.36,
+          1.62,
+          2.66,
+          2.94,
+          3.18,
+          3.42,
+          3.64,
+          3.86,
+          4.18,
+          5.36,
+          5.5,
+          5.72,
+          5.92,
+          6.14,
+          6.32,
+          6.46,
+          6.74,
+          7.76,
+          7.94,
+          8.12,
+          8.34,
+          8.5,
+          8.74,
+          8.96
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-e9f6619fddae.wav",
+        "sha256": "e9f6619fddaed56509033227a9210ee4e82cccac647818a9920899667618dbb5",
+        "text": "王之涣是唐代诗人。他留下的诗篇不多，却常让人记住一幅很大的画面。登楼时，他写从山头望到大海；写边塞时，他让人望见群山间的一座孤城。"
+      }
+    }
+  },
+  "note": {
+    "text": "太阳挨着山头落下，黄河朝大海流去。诗人还想看得更远，于是再上一层楼。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王之涣",
+    "text": "王之涣是唐代诗人。他留下的诗篇不多，却常让人记住一幅很大的画面。登楼时，他写从山头望到大海；写边塞时，他让人望见群山间的一座孤城。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=91975"
+  }
+}
