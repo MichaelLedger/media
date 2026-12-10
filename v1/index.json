@@ -179,6 +179,70 @@
     "bà": {
       "text": "爸",
       "file": "dd623ecab790f3ce41e1689bbf7ca30ebc20031aea6e8a5944711528f7ca443b.wav"
+    },
+    "mā": {
+      "text": "妈",
+      "file": "d08ca6bdb02d16f6de7d5c8851814bfefd9a38c6226313f635d7405726c4fe1e.wav"
+    },
+    "nǎi": {
+      "text": "奶",
+      "file": "7afa432f691dfac4212ae473246ee017865508b7c2d0a09a5e0a442a718713b7.wav"
+    },
+    "gē": {
+      "text": "哥",
+      "file": "e2e79b2b3c28d210b70ed053300add603f18c7b5f3d297442a8ceaa7b1ab3190.wav"
+    },
+    "mèi": {
+      "text": "妹",
+      "file": "600faa07cb7a58f6dcb42e1712b3879dc3fed1623a17f1eeb26a1043311706f1.wav"
+    },
+    "niú": {
+      "text": "牛",
+      "file": "9f508e0439728c9b56a5dcca7eea7af1d0453501bcc3e24d9b20767132612044.wav"
+    },
+    "mǎ": {
+      "text": "马",
+      "file": "007d71f641b2d445053fb36942c3172e268884612fd4e49eccabc74ad2a28cc1.wav"
+    },
+    "yáng": {
+      "text": "羊",
+      "file": "6211bfdd6962636aa6675e8292abc7e277e17cd6f00e40db89aecce67d55795b.wav"
+    },
+    "chē": {
+      "text": "车",
+      "file": "d9e38cef71bae8de5bdbe436c2a465005abb316332b68949f606047aa032942d.wav"
+    },
+    "chuán": {
+      "text": "船",
+      "file": "2e2d0ef32cecb4a651cdec0af1a3ec95880a98b1193c0e0b7435a9578632b5cd.wav"
+    },
+    "xiǎo": {
+      "text": "小",
+      "file": "ceb89c282c00c2f73bd88d842fc13638366721d7354f419c997d6d11ebbc68d8.wav"
+    },
+    "duō": {
+      "text": "多",
+      "file": "461271f7d753818ece19d0f6a941a7e54aa359c7249c82a7d2f69223df6d4aff.wav"
+    },
+    "shǎo": {
+      "text": "少",
+      "file": "78e10bdc492e46e5bda7c0090a266f76d716074c6f67c5dad08654724b6f104b.wav"
+    },
+    "duǎn": {
+      "text": "短",
+      "file": "a1fb795d95df86282fbefbb23db05bf371a240b0e2e9fbb39ce8d65ad977555e.wav"
+    },
+    "hóng": {
+      "text": "红",
+      "file": "93debfc953263705e361b64f37be4c031918d24ea9cfa70dbcde1ac2c2b197f1.wav"
+    },
+    "lǜ": {
+      "text": "绿",
+      "file": "05f876f92adfe7e44f0c0419f06cbecf610e0f8610cb99c4de4b28fea350b1de.wav"
+    },
+    "huáng": {
+      "text": "黄",
+      "file": "9360898ea11ede3eab6d3080ec739737e4bf7b6d38372336777266ca693ddfec.wav"
     }
   }
 }
