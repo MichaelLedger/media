@@ -1,0 +1,186 @@
+{
+  "readings": [
+    {
+      "text": "贾生",
+      "pinyin": [
+        "jia3",
+        "sheng1"
+      ]
+    },
+    {
+      "text": "唐李商隐",
+      "pinyin": [
+        "tang2",
+        "li3",
+        "shang1",
+        "yin3"
+      ]
+    },
+    {
+      "text": "宣室求贤访逐臣",
+      "pinyin": [
+        "xuan1",
+        "shi4",
+        "qiu2",
+        "xian2",
+        "fang3",
+        "zhu2",
+        "chen2"
+      ]
+    },
+    {
+      "text": "贾生才调更无伦",
+      "pinyin": [
+        "jia3",
+        "sheng1",
+        "cai2",
+        "diao4",
+        "geng4",
+        "wu2",
+        "lun2"
+      ]
+    },
+    {
+      "text": "可怜夜半虚前席",
+      "pinyin": [
+        "ke3",
+        "lian2",
+        "ye4",
+        "ban4",
+        "xu1",
+        "qian2",
+        "xi2"
+      ]
+    },
+    {
+      "text": "不问苍生问鬼神",
+      "pinyin": [
+        "bu2",
+        "wen4",
+        "cang1",
+        "sheng1",
+        "wen4",
+        "gui3",
+        "shen2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-eee3a8893740.wav",
+        "sha256": "eee3a8893740710cb8eeba081f24dacc48c052d0752f10387d83321baee0336a",
+        "starts": [
+          0.04,
+          0.44,
+          1.74,
+          2.84,
+          3.28,
+          3.66,
+          5.32,
+          5.76,
+          6.1,
+          6.52,
+          7.12,
+          7.52,
+          7.86,
+          9.28,
+          9.8,
+          10.26,
+          10.68,
+          11.76,
+          12.34,
+          13.12,
+          14.86,
+          15.42,
+          15.8,
+          16.34,
+          17.66,
+          18.44,
+          19.64,
+          21.14,
+          21.74,
+          22.52,
+          23.44,
+          24.5,
+          26.0,
+          27.3
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-22dd7f0788b7.wav",
+        "sha256": "22dd7f0788b7907b8c700d995cdfda9c148e7cee5970ee4ac8cfa8ef19a182da",
+        "text": "汉文帝深夜召见贾谊，听得入神，身子都凑近了。可惜这场殷切的询问，谈的是鬼神，百姓的生活反倒没有被问起。",
+        "starts": [
+          1.52,
+          1.92,
+          2.22,
+          2.52,
+          2.76,
+          2.96,
+          3.18,
+          3.42,
+          3.68,
+          4.2,
+          4.52,
+          4.74,
+          5.02,
+          5.6,
+          5.9,
+          6.02,
+          6.24,
+          6.48,
+          6.72,
+          7.28,
+          7.52,
+          7.7,
+          7.84,
+          8.06,
+          8.28,
+          8.44,
+          8.58,
+          8.82,
+          9.24,
+          9.48,
+          9.58,
+          9.72,
+          9.96,
+          10.8,
+          11.06,
+          11.2,
+          11.34,
+          11.64,
+          11.96,
+          12.18,
+          12.32,
+          12.46,
+          12.6,
+          12.74,
+          13.08
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-a526b5c7dbf2.wav",
+        "sha256": "a526b5c7dbf2cf62c85e9b944c895f2d435496ddb528a5c774d03d87619743b4",
+        "text": "李商隐字义山，是晚唐诗人。他常用月亮、灯烛和旧日传说写难以说清的心事。读他的诗，可以先留意眼前的景物，再体会它带来的情绪。"
+      }
+    }
+  },
+  "note": {
+    "text": "汉文帝深夜召见贾谊，听得入神，身子都凑近了。可惜这场殷切的询问，谈的是鬼神，百姓的生活反倒没有被问起。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李商隐",
+    "text": "李商隐字义山，是晚唐诗人。他常用月亮、灯烛和旧日传说写难以说清的心事。读他的诗，可以先留意眼前的景物，再体会它带来的情绪。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=24412"
+  }
+}
