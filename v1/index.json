@@ -4,6 +4,10 @@
     "female"
   ],
   "entries": {
+    "nǐ": {
+      "text": "你",
+      "file": "b535ea9d73d4102c6926ec96ccbca363bf5079e6261e7b0bfd78baafa1a5df07.wav"
+    },
     "tā": {
       "text": "他",
       "file": "f37ec29b47efa8f6031c7cce801b9645ca3a805e3a6ebd0f9630a8c1a43e71e9.wav"
@@ -23,6 +27,70 @@
     "yī": {
       "text": "一",
       "file": "8c8495c9dfd4e0eeea9b675fe1af04ac36068c78bda83476fef8b6cd4f055f7c.wav"
+    },
+    "èr": {
+      "text": "二",
+      "file": "eedf6b40b7726e6d852d0f87c201b777db2ce377e6f4d7ab779ec2ff9753032f.wav"
+    },
+    "sān": {
+      "text": "三",
+      "file": "8f0088abb0a1859e9c1b66f0a07cb6e51d037441181ad6f1c6e00605b1871cb2.wav"
+    },
+    "sì": {
+      "text": "四",
+      "file": "ad273c98e326399952eda06334fc62a3e8c6ce59e2325438546eda4a2ebf0f6e.wav"
+    },
+    "wǔ": {
+      "text": "五",
+      "file": "ee5c4f1a7dbadcfef755bea75679ab2082836633e87c59e23a1c026a36becbe2.wav"
+    },
+    "liù": {
+      "text": "六",
+      "file": "554b95c6e80f71795403cefc9ce87db06f6e74e42cd23054f2d6343d5719d398.wav"
+    },
+    "qī": {
+      "text": "七",
+      "file": "fcc49ab6b177463aa742c1aa719285339a5ffed7d322b760ef1065d02ce937b4.wav"
+    },
+    "bā": {
+      "text": "八",
+      "file": "d57eae3b7fe8093f948b769b3fdc9e18052d589a26d0cae05182bce5967c31ae.wav"
+    },
+    "jiǔ": {
+      "text": "九",
+      "file": "4bfde1d4aa5dbb85fae57a95354d8fb87c87fba6ff9e30d7e2e27e0c4495059c.wav"
+    },
+    "shí": {
+      "text": "十",
+      "file": "5e92f48a9ac4abe4683303b745544047aa06efa1c896c306dfb21025a400f801.wav"
+    },
+    "shàng": {
+      "text": "上",
+      "file": "fc0ff9ad021effcf876c1468d7e92c24b6bd8ccc4a723a418d2272dee1b21437.wav"
+    },
+    "xià": {
+      "text": "下",
+      "file": "11ddb7d418604fb3ee347ac2f8b25de8a3b76129b77f6156737a1a30c4d7b47d.wav"
+    },
+    "zuǒ": {
+      "text": "左",
+      "file": "b1bd6c36a33483d3d349548fad8bd45c5269fa3df84ce748215ede5d06c90426.wav"
+    },
+    "yòu": {
+      "text": "右",
+      "file": "c8da4052f15f888f066dd95fcd7a3c67f3f6af31608c3f1ffbd81268fb13c359.wav"
+    },
+    "zhōng": {
+      "text": "中",
+      "file": "67e4e6a097dae8ebb24cd66701fde418f061a223bc3b469e5e4c9efae788e72d.wav"
+    },
+    "ěr": {
+      "text": "耳",
+      "file": "9678770aed216e785f7e941b94ea6b6a7eb1d942f66e561d831db1894e3a53b2.wav"
+    },
+    "mù": {
+      "text": "目",
+      "file": "24399f8e29349e44e4562f212cc15ee53d67c3eca37e2106eb03ee7f0a0352c2.wav"
     }
   }
 }
