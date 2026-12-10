@@ -1,0 +1,40 @@
+{
+  "files": {
+    "Quatrain.json": {
+      "file": "Quatrain.json",
+      "sha256": "456c73370cb17bdd4c9ec8cee022f5f36d0469f1a0e4e4138ef2797170730ddd"
+    },
+    "scene.json": {
+      "file": "scene.json",
+      "sha256": "f89dd828d72a1e31aab890b7df7c8e17e9156c34e8da0dcc92922273d538a54c"
+    },
+    "boat.png": {
+      "file": "boat.png",
+      "sha256": "8d43bd9c538554ab658e50e8d8904d024b6ae9643c2963fcdd783195cd445b8b"
+    },
+    "egret.png": {
+      "file": "egret.png",
+      "sha256": "dfdec69c992415d515307d1984dd80be08d45c2c117501a98147fdad42bae53e"
+    },
+    "mist.png": {
+      "file": "mist.png",
+      "sha256": "46d24b7597af6f86cf9f7718c96e0b4d1befb44b26b436673039329ec71bb11f"
+    },
+    "oriole.png": {
+      "file": "oriole.png",
+      "sha256": "6389db17d4f5a8ad2fc5649ea1e655b3168869d4296b52b75c616cde39c12921"
+    },
+    "valley.png": {
+      "file": "valley.png",
+      "sha256": "04c34641547cb5c4c9507a99720b36b6636dbfb361a0db7e70ec9fcd7b4ae418"
+    },
+    "willow.png": {
+      "file": "willow.png",
+      "sha256": "ba2ab7fd1d04dc896dc10d6f97a29b460a10b7f5ddc71ff8fe005b68d07b1a3a"
+    },
+    "wing.png": {
+      "file": "wing.png",
+      "sha256": "ff8e8fd6bdf68285d503919044b682d3345232774a6e42db41df11f29319f68a"
+    }
+  }
+}

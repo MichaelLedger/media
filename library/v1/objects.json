@@ -1,0 +1,343 @@
+{
+  "valley": {
+    "parts": [
+      {
+        "id": "body",
+        "texture": "valley",
+        "region": {
+          "width": 480,
+          "height": 260,
+          "x": 0,
+          "y": 0
+        }
+      }
+    ],
+    "clips": {}
+  },
+  "mist": {
+    "parts": [
+      {
+        "id": "body",
+        "texture": "mist",
+        "region": {
+          "x": 0,
+          "y": 0,
+          "width": 260,
+          "height": 62
+        }
+      }
+    ],
+    "clips": {
+      "drift": {
+        "body": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 2.4,
+              "x": 29,
+              "y": 5
+            },
+            {
+              "time": 4.8,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "willow": {
+    "parts": [
+      {
+        "id": "body",
+        "texture": "willow",
+        "region": {
+          "width": 182,
+          "height": 156,
+          "x": 91,
+          "y": -78
+        }
+      }
+    ],
+    "clips": {
+      "sway": {
+        "body": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.65,
+              "angle": 2
+            },
+            {
+              "time": 1.4,
+              "angle": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "oriole": {
+    "parts": [
+      {
+        "id": "body",
+        "texture": "oriole",
+        "region": {
+          "width": 44,
+          "height": 35,
+          "x": 0,
+          "y": 17
+        }
+      }
+    ],
+    "clips": {
+      "sing": {
+        "body": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.25,
+              "angle": 13
+            },
+            {
+              "time": 0.5,
+              "angle": 0
+            },
+            {
+              "time": 0.8,
+              "angle": 9
+            },
+            {
+              "time": 1.4,
+              "angle": 0
+            }
+          ]
+        }
+      },
+      "answer": {
+        "body": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.6,
+              "angle": 0
+            },
+            {
+              "time": 0.9,
+              "angle": 10
+            },
+            {
+              "time": 1.4,
+              "angle": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "egret": {
+    "parts": [
+      {
+        "id": "body",
+        "texture": "egret",
+        "region": {
+          "width": 34,
+          "height": 16,
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "wing",
+        "texture": "wing",
+        "region": {
+          "width": 20,
+          "height": 17,
+          "x": -6,
+          "y": 6
+        },
+        "parent": "body",
+        "x": -1,
+        "y": 1
+      }
+    ],
+    "clips": {
+      "fly": {
+        "body": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.6,
+              "x": 18,
+              "y": 12
+            },
+            {
+              "time": 3.2,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "wing": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.32,
+              "angle": -36
+            },
+            {
+              "time": 0.8,
+              "angle": 0
+            }
+          ]
+        }
+      },
+      "fly-middle": {
+        "body": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.6,
+              "x": 18,
+              "y": 12
+            },
+            {
+              "time": 3.2,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "wing": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.37,
+              "angle": -36
+            },
+            {
+              "time": 0.8,
+              "angle": 0
+            }
+          ]
+        }
+      },
+      "fly-far": {
+        "body": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.6,
+              "x": 18,
+              "y": 12
+            },
+            {
+              "time": 3.2,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "wing": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.42000000000000004,
+              "angle": -36
+            },
+            {
+              "time": 0.8,
+              "angle": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "boat": {
+    "parts": [
+      {
+        "id": "body",
+        "texture": "boat",
+        "region": {
+          "width": 90,
+          "height": 60,
+          "x": 0,
+          "y": 0
+        }
+      }
+    ],
+    "clips": {
+      "rock": {
+        "body": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 1.2,
+              "angle": 2
+            },
+            {
+              "time": 2.4,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 1.2,
+              "x": 4,
+              "y": 1.8
+            },
+            {
+              "time": 2.4,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

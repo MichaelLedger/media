@@ -1,0 +1,154 @@
+{
+  "objects": [
+    {
+      "id": "valley",
+      "object": "valley",
+      "x": 240,
+      "y": 130
+    },
+    {
+      "id": "mist",
+      "object": "mist",
+      "x": 323,
+      "y": 115
+    },
+    {
+      "id": "willow",
+      "object": "willow",
+      "x": 0,
+      "y": 260
+    },
+    {
+      "id": "near-bird",
+      "object": "oriole",
+      "x": 101,
+      "y": -46,
+      "parent": "willow"
+    },
+    {
+      "id": "far-bird",
+      "object": "oriole",
+      "x": 141,
+      "y": -58,
+      "parent": "willow",
+      "regions": {
+        "body": {
+          "width": 36,
+          "height": 29,
+          "x": 0,
+          "y": 14
+        }
+      }
+    },
+    {
+      "id": "first",
+      "object": "egret",
+      "x": 187,
+      "y": 191
+    },
+    {
+      "id": "second",
+      "object": "egret",
+      "x": 213,
+      "y": 200,
+      "regions": {
+        "body": {
+          "width": 31,
+          "height": 15,
+          "x": 0,
+          "y": 0
+        },
+        "wing": {
+          "width": 18,
+          "height": 16,
+          "x": -6,
+          "y": 6
+        }
+      }
+    },
+    {
+      "id": "third",
+      "object": "egret",
+      "x": 239,
+      "y": 209,
+      "regions": {
+        "body": {
+          "width": 28,
+          "height": 14,
+          "x": 0,
+          "y": 0
+        },
+        "wing": {
+          "width": 16,
+          "height": 15,
+          "x": -6,
+          "y": 6
+        }
+      }
+    },
+    {
+      "id": "boat",
+      "object": "boat",
+      "x": 340,
+      "y": 43
+    }
+  ],
+  "cues": [
+    {
+      "id": "orioles",
+      "verse": "两个黄鹂鸣翠柳",
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "width": 158,
+        "height": 145
+      },
+      "play": {
+        "willow": "sway",
+        "near-bird": "sing",
+        "far-bird": "answer"
+      }
+    },
+    {
+      "id": "egrets",
+      "verse": "一行白鹭上青天",
+      "hit": {
+        "x": 160,
+        "y": 12,
+        "width": 121,
+        "height": 77
+      },
+      "play": {
+        "first": "fly",
+        "second": "fly-middle",
+        "third": "fly-far"
+      }
+    },
+    {
+      "id": "snow",
+      "verse": "窗含西岭千秋雪",
+      "hit": {
+        "x": 220,
+        "y": 90,
+        "width": 238,
+        "height": 76
+      },
+      "play": {
+        "mist": "drift"
+      }
+    },
+    {
+      "id": "boat",
+      "verse": "门泊东吴万里船",
+      "hit": {
+        "x": 268,
+        "y": 168,
+        "width": 149,
+        "height": 90
+      },
+      "play": {
+        "boat": "rock"
+      }
+    }
+  ]
+}
