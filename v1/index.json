@@ -1,0 +1,12 @@
+{
+  "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "voices": [
+    "female"
+  ],
+  "entries": {
+    "tā": {
+      "text": "他",
+      "file": "f37ec29b47efa8f6031c7cce801b9645ca3a805e3a6ebd0f9630a8c1a43e71e9.wav"
+    }
+  }
+}
