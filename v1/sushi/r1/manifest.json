@@ -1,0 +1,17 @@
+{
+  "profile": {
+    "name": "苏轼",
+    "years": "1037–1101",
+    "text": "苏轼字子瞻，号东坡居士，是北宋的文学家，也擅长书法和绘画。他写词时，能从一轮明月想到远方的弟弟，也能从滚滚江水想到古人的故事。读苏轼的词，可以留意眼前的风景是怎样引出心里的念头的。",
+    "biographySourceName": "古文岛",
+    "biographySource": "https://www.guwendao.net/authorv_3b99a16ff2dd.aspx",
+    "portraitSource": "https://commons.wikimedia.org/wiki/File:Su_Shi.jpg",
+    "credit": "上官周《晚笑堂画传》"
+  },
+  "files": {
+    "portrait.jpg": {
+      "file": "portrait.jpg",
+      "sha256": "3b808a90575ae6b7a7d5da6c7a0a45b4a2a2dbb7c54f4ef9ca5075a60a5bc98a"
+    }
+  }
+}

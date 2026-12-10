@@ -1,0 +1,17 @@
+{
+  "profile": {
+    "name": "李白",
+    "years": "701–762",
+    "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。",
+    "biographySourceName": "古文岛",
+    "biographySource": "https://www.guwendao.net/authorv_b90660e3e492.aspx",
+    "portraitSource": "https://commons.wikimedia.org/wiki/File:Liang_Kai_-_Li_Bai_Strolling.jpg",
+    "credit": "梁楷《李白行吟图》"
+  },
+  "files": {
+    "portrait.jpg": {
+      "file": "portrait.jpg",
+      "sha256": "540e6abdedc8cc996afe0d0acdceb803d8595497aede2b81975639cb20dee6af"
+    }
+  }
+}

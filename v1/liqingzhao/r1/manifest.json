@@ -1,0 +1,17 @@
+{
+  "profile": {
+    "name": "李清照",
+    "years": "1084–约1155",
+    "text": "李清照号易安居士，是宋代词人。她善于把日常生活里的小动作写进词里：《如梦令》写游船误入荷花深处，惊飞了水鸟。后来她经历战乱与离别，笔下也多了对故乡和亲人的思念。",
+    "biographySourceName": "古文岛",
+    "biographySource": "https://www.guwendao.net/authorv_9cb3b7c0e4a0.aspx",
+    "portraitSource": "https://commons.wikimedia.org/wiki/File:Song_dynasty_poet_Li_Qingzhao.jpg",
+    "credit": "姜埙《李清照小像》"
+  },
+  "files": {
+    "portrait.jpg": {
+      "file": "portrait.jpg",
+      "sha256": "f6377ebcf4ac61e7be3d9994c5d428f8ecfac59358afac7820cd6bac0d20e17f"
+    }
+  }
+}

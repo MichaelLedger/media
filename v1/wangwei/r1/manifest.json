@@ -1,0 +1,17 @@
+{
+  "profile": {
+    "name": "王维",
+    "years": "701–761",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "biographySourceName": "古文岛",
+    "biographySource": "https://www.guwendao.net/authorv_52fceee85532.aspx",
+    "portraitSource": "https://commons.wikimedia.org/wiki/File:Wang_Wei.jpg",
+    "credit": "《晚笑堂画传》"
+  },
+  "files": {
+    "portrait.jpg": {
+      "file": "portrait.jpg",
+      "sha256": "78941c245826103e2603a46a36965a94231f2152e40056c4b61b695f2967de07"
+    }
+  }
+}
