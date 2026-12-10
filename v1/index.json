@@ -82,6 +82,10 @@
       "text": "8点",
       "file": "female/0b2ac699168ce4417588a2d5965673f5d5c0c366952a4a82b8fe75ed444360b4.wav"
     },
+    "score-9": {
+      "text": "9点",
+      "file": "female/84fed0df5b97f1779ce28baacb58c59d766aa8802cee3090606cf16192902c21.wav"
+    },
     "increase-1": {
       "text": "前回から増えた点数は、 1点",
       "file": "female/605b3f873ced47df7c26ddf8ec48728c413289895f0c9598c24f98cbe3145eb6.wav"
@@ -114,6 +118,10 @@
       "text": "前回から増えた点数は、 8点",
       "file": "female/1c7202c47759bdee2c6f37d90aedb35f4ebda1c3a083294c9d8e459bc6267268.wav"
     },
+    "increase-9": {
+      "text": "前回から増えた点数は、 9点",
+      "file": "female/87ffb71f6f06796b1e9090d134b2940ee37c656f07b8f63272e831f008a43d13.wav"
+    },
     "decrease-1": {
       "text": "前回から減った点数は、 1点",
       "file": "female/4557341afea4add6681c21aaf8e1aee99ed9ee6a1b61e527121629c5c566b3de.wav"
@@ -145,6 +153,10 @@
     "decrease-8": {
       "text": "前回から減った点数は、 8点",
       "file": "female/f688e1ee9e5bf04691cf7f36000970d9f01e158c22eaa1d4635369b33b023221.wav"
+    },
+    "decrease-9": {
+      "text": "前回から減った点数は、 9点",
+      "file": "female/4f6133ca1e1e963d0e73ec74ac864a28d4a55600558210d801e06ddfe7db134b.wav"
     }
   }
 }
