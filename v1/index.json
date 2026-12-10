@@ -122,6 +122,10 @@
       "text": "18점",
       "file": "female/22ead1fda17c39791f2af00272a15c6748d922ad9ad3a33561387e8e8ebef4dd.wav"
     },
+    "score-19": {
+      "text": "19점",
+      "file": "female/b620b6b2fc288d35a7b9a083e26b088e230b2c6f5ab24943432b548f24d27dbc.wav"
+    },
     "increase-1": {
       "text": "지난번보다 오른 점수는 1점",
       "file": "female/605b3f873ced47df7c26ddf8ec48728c413289895f0c9598c24f98cbe3145eb6.wav"
@@ -194,6 +198,10 @@
       "text": "지난번보다 오른 점수는 18점",
       "file": "female/b2f50caad08816badf707ca7adf9abad3d34d48435f12c698ef988965cb8589f.wav"
     },
+    "increase-19": {
+      "text": "지난번보다 오른 점수는 19점",
+      "file": "female/73ddbc02fcbc0f1a0841fff31e94fceab145424fa2f16918934388edbf659ab4.wav"
+    },
     "decrease-1": {
       "text": "지난번보다 내려간 점수는 1점",
       "file": "female/4557341afea4add6681c21aaf8e1aee99ed9ee6a1b61e527121629c5c566b3de.wav"
@@ -265,6 +273,10 @@
     "decrease-18": {
       "text": "지난번보다 내려간 점수는 18점",
       "file": "female/a734d2537fc897a00b960e117709cc3a545ac3ea108e1dd9d06cfae5d6464977.wav"
+    },
+    "decrease-19": {
+      "text": "지난번보다 내려간 점수는 19점",
+      "file": "female/58c447badff62315742dc3809fb92edaa266907cd39b199af569230b15008956.wav"
     }
   }
 }
