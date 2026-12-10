@@ -9,6 +9,14 @@
     "Don't give up, try again!": {
       "text": "Don't give up, try again!",
       "file": "female/64f703e4a67752e24a78b92c202b16a80dd2356de910e82c8394069289a3a79d.wav"
+    },
+    "Excellent, beautiful writing!": {
+      "text": "Excellent, beautiful writing!",
+      "file": "female/8e1b289e74396feac4e10f0a1a80022333c0cfea552e333196e1abfc4754625b.wav"
+    },
+    "First practice": {
+      "text": "First practice",
+      "file": "female/f8e8b165d493d12c5dca11f609911bd039592da1e3a307367c07418a78714f34.wav"
     }
   }
 }
