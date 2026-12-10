@@ -7,6 +7,22 @@
     "tā": {
       "text": "他",
       "file": "f37ec29b47efa8f6031c7cce801b9645ca3a805e3a6ebd0f9630a8c1a43e71e9.wav"
+    },
+    "tiān": {
+      "text": "天",
+      "file": "6caaf0b6c3745de78497ad3f81fea04aa6a2b4ace41c499b96f1345700210c12.wav"
+    },
+    "dì": {
+      "text": "地",
+      "file": "1a51ef9270af5d11d4fcee7e7826ca0a7de124f3b65a224ccb2f7ea05204e154.wav"
+    },
+    "rén": {
+      "text": "人",
+      "file": "d6d83171e698b6b3a6c312ad51da29cf7cbd2bf25dd7f63d166872e2e3c6077d.wav"
+    },
+    "yī": {
+      "text": "一",
+      "file": "8c8495c9dfd4e0eeea9b675fe1af04ac36068c78bda83476fef8b6cd4f055f7c.wav"
     }
   }
 }
