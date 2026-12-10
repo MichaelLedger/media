@@ -1,0 +1,193 @@
+{
+  "readings": [
+    {
+      "text": "江南逢李龟年",
+      "pinyin": [
+        "jiang1",
+        "nan2",
+        "feng2",
+        "li3",
+        "gui1",
+        "nian2"
+      ]
+    },
+    {
+      "text": "唐杜甫",
+      "pinyin": [
+        "tang2",
+        "du4",
+        "fu3"
+      ]
+    },
+    {
+      "text": "岐王宅里寻常见",
+      "pinyin": [
+        "qi2",
+        "wang2",
+        "zhai2",
+        "li3",
+        "xun2",
+        "chang2",
+        "jian4"
+      ]
+    },
+    {
+      "text": "崔九堂前几度闻",
+      "pinyin": [
+        "cui1",
+        "jiu3",
+        "tang2",
+        "qian2",
+        "ji3",
+        "du4",
+        "wen2"
+      ]
+    },
+    {
+      "text": "正是江南好风景",
+      "pinyin": [
+        "zheng4",
+        "shi4",
+        "jiang1",
+        "nan2",
+        "hao3",
+        "feng1",
+        "jing3"
+      ]
+    },
+    {
+      "text": "落花时节又逢君",
+      "pinyin": [
+        "luo4",
+        "hua1",
+        "shi2",
+        "jie2",
+        "you4",
+        "feng2",
+        "jun1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-d1368c841f8d.wav",
+        "sha256": "d1368c841f8ddcc9669888e1db55f481929760c43899843a5e7a586efbfa116d",
+        "starts": [
+          0.08,
+          0.48,
+          1.16,
+          1.62,
+          2.04,
+          2.46,
+          3.66,
+          4.52,
+          5.08,
+          6.58,
+          6.86,
+          7.2,
+          7.54,
+          7.84,
+          8.22,
+          8.64,
+          9.6,
+          9.98,
+          10.38,
+          10.88,
+          11.52,
+          12.06,
+          12.46,
+          14.02,
+          14.36,
+          14.62,
+          14.98,
+          15.42,
+          16.02,
+          16.46,
+          17.96,
+          18.5,
+          19.1,
+          19.62,
+          20.8,
+          21.56,
+          22.38
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-367eca533d0c.wav",
+        "sha256": "367eca533d0c8e2b393eaa9704b659d10866dfcddd6a96844ffa8ff845235d1b",
+        "text": "从前诗人常在王公府第听李龟年唱歌。多年过去，两人在落花时节的江南重逢。眼前还是春景，人事却已几经变迁。",
+        "starts": [
+          1.68,
+          1.9,
+          2.14,
+          2.28,
+          2.48,
+          2.7,
+          2.84,
+          3.08,
+          3.32,
+          3.46,
+          3.62,
+          3.82,
+          3.98,
+          4.12,
+          4.32,
+          4.56,
+          5.2,
+          5.34,
+          5.54,
+          5.76,
+          6.26,
+          6.44,
+          6.62,
+          6.78,
+          6.98,
+          7.2,
+          7.34,
+          7.46,
+          7.58,
+          7.78,
+          8.0,
+          8.28,
+          8.82,
+          9.0,
+          9.18,
+          9.34,
+          9.5,
+          9.72,
+          10.14,
+          10.36,
+          10.56,
+          10.74,
+          10.96,
+          11.12,
+          11.3,
+          11.56
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-4b11fff4fb5b.wav",
+        "sha256": "4b11fff4fb5b1358a1cd0be50abff0d872bf0a978bebcc0780dfc5f5bc54b2bf",
+        "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。"
+      }
+    }
+  },
+  "note": {
+    "text": "从前诗人常在王公府第听李龟年唱歌。多年过去，两人在落花时节的江南重逢。眼前还是春景，人事却已几经变迁。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "杜甫",
+    "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3915"
+  }
+}
