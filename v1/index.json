@@ -21,6 +21,14 @@
     "Suivez l'ordre des traits lentement, vous pouvez y arriver !": {
       "text": "Suivez l'ordre des traits lentement, vous pouvez y arriver !",
       "file": "female/86d35b589ad840ceea03196961cfc969f46633149806e0886a4f022e063a66ff.wav"
+    },
+    "Bon travail, continuez !": {
+      "text": "Bon travail, continuez !",
+      "file": "female/661d01d5b1c68a9b582c5b3f6d6b540c9bd64f38fa581a2c5d70eedfd893c579.wav"
+    },
+    "Plus de pratique pour s'améliorer !": {
+      "text": "Plus de pratique pour s'améliorer !",
+      "file": "female/a86833b04c6dfd4c17aa3efd6600d21c5531889ccc5b0aa97de790c25d3a7128.wav"
     }
   }
 }
