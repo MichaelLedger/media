@@ -138,6 +138,10 @@
       "text": "22 Punkte",
       "file": "female/56d87b352f936f5ce2b2fb86b5c42660fc75d34efd5ba534aed572e27ddd4ea9.wav"
     },
+    "score-23": {
+      "text": "23 Punkte",
+      "file": "female/9eda1df86897d73c72e7e165384c04e423ab04a1eaac9b7bf29f1034dcc0a2ba.wav"
+    },
     "increase-1": {
       "text": "Verbesserung gegenüber dem letzten Mal: 1 Punkt",
       "file": "female/605b3f873ced47df7c26ddf8ec48728c413289895f0c9598c24f98cbe3145eb6.wav"
@@ -226,6 +230,10 @@
       "text": "Verbesserung gegenüber dem letzten Mal: 22 Punkte",
       "file": "female/b2b341dab55256720aa50f5d14d3345f9c06727723fd77a7ccc4217667209107.wav"
     },
+    "increase-23": {
+      "text": "Verbesserung gegenüber dem letzten Mal: 23 Punkte",
+      "file": "female/8734ad174308f9773084b111dc6d6d4edf7aa934154c968955bad0273bb4b848.wav"
+    },
     "decrease-1": {
       "text": "Rückgang gegenüber dem letzten Mal: 1 Punkt",
       "file": "female/4557341afea4add6681c21aaf8e1aee99ed9ee6a1b61e527121629c5c566b3de.wav"
@@ -313,6 +321,10 @@
     "decrease-22": {
       "text": "Rückgang gegenüber dem letzten Mal: 22 Punkte",
       "file": "female/6f7662fd39af73cf096a112366d9375561d078a3674872333fd266d4f52db927.wav"
+    },
+    "decrease-23": {
+      "text": "Rückgang gegenüber dem letzten Mal: 23 Punkte",
+      "file": "female/777d4e84434b113f831da080b22ce186959972df32a36b6bd9e6e234be94e05b.wav"
     }
   }
 }
