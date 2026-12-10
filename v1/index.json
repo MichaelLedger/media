@@ -41,6 +41,10 @@
     "increase": {
       "text": "Verbesserung gegenüber dem letzten Mal:",
       "file": "female/e20a548f23fa36bc8d5ba48237ec3ee4d4f00087841d3614f81749e3c6c1b47e.wav"
+    },
+    "decrease": {
+      "text": "Rückgang gegenüber dem letzten Mal:",
+      "file": "female/b2dc971f4895ca1f298f3f72fa80f67a6a2100532dfc3e74898b93ab12fdb8cd.wav"
     }
   }
 }
