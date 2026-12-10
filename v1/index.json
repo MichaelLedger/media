@@ -9,6 +9,10 @@
     "N'abandonnez pas, réessayez !": {
       "text": "N'abandonnez pas, réessayez !",
       "file": "female/0f5a6d07de24f2c925c5c83134fae3aa6627ca9ec4a8322cd275b02855699d39.wav"
+    },
+    "Excellent, belle écriture !": {
+      "text": "Excellent, belle écriture !",
+      "file": "female/8accae7856b9e157533ec5536763ef9555e140befa7a058190b0682d7df420dd.wav"
     }
   }
 }
