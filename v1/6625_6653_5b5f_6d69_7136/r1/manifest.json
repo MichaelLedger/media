@@ -1,0 +1,165 @@
+{
+  "readings": [
+    {
+      "text": "春晓",
+      "pinyin": [
+        "chun1",
+        "xiao3"
+      ]
+    },
+    {
+      "text": "唐孟浩然",
+      "pinyin": [
+        "tang2",
+        "meng4",
+        "hao4",
+        "ran2"
+      ]
+    },
+    {
+      "text": "春眠不觉晓",
+      "pinyin": [
+        "chun1",
+        "mian2",
+        "bu4",
+        "jue2",
+        "xiao3"
+      ]
+    },
+    {
+      "text": "处处闻啼鸟",
+      "pinyin": [
+        "chu4",
+        "chu4",
+        "wen2",
+        "ti2",
+        "niao3"
+      ]
+    },
+    {
+      "text": "夜来风雨声",
+      "pinyin": [
+        "ye4",
+        "lai2",
+        "feng1",
+        "yu3",
+        "sheng1"
+      ]
+    },
+    {
+      "text": "花落知多少",
+      "pinyin": [
+        "hua1",
+        "luo4",
+        "zhi1",
+        "duo1",
+        "shao3"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-0505e3849a5d.wav",
+        "sha256": "0505e3849a5d61b33724df49e3295e312e8a90ebe2245655c8206aa5e610b1c0",
+        "starts": [
+          0.1,
+          0.62,
+          1.44,
+          2.24,
+          2.6,
+          2.96,
+          4.88,
+          5.22,
+          5.68,
+          5.96,
+          6.4,
+          7.36,
+          7.66,
+          8.26,
+          8.78,
+          9.22,
+          10.86,
+          11.14,
+          11.52,
+          11.82,
+          12.14,
+          13.04,
+          13.42,
+          14.54,
+          15.08,
+          15.62
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-e59c66a0f630.wav",
+        "sha256": "e59c66a0f630d9654abc9aa8044e0c08c667aeff97f3c3569a30bca070bea396",
+        "text": "春天睡醒时，天已经亮了，到处都听见鸟叫。诗人想起夜里的风雨，惦记着枝头的花，不知落下了多少。",
+        "starts": [
+          1.1,
+          1.32,
+          1.56,
+          1.76,
+          2.04,
+          2.62,
+          2.86,
+          3.0,
+          3.2,
+          3.54,
+          4.06,
+          4.36,
+          4.5,
+          4.68,
+          4.88,
+          5.04,
+          5.34,
+          6.4,
+          6.56,
+          6.82,
+          7.06,
+          7.22,
+          7.38,
+          7.54,
+          7.72,
+          7.96,
+          8.48,
+          8.74,
+          8.9,
+          9.08,
+          9.32,
+          9.52,
+          9.72,
+          10.28,
+          10.42,
+          10.58,
+          10.8,
+          10.96,
+          11.12,
+          11.46
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-4b4736c3241e.wav",
+        "sha256": "4b4736c3241ecb96cf25537aa68e4158d49bd42de94ac735d45f2375f68befb4",
+        "text": "孟浩然是唐代襄阳诗人，常写田园和旅途。他能从清晨的一阵鸟鸣想到夜雨，也能把旅人眼中的江月写得像身边的朋友。"
+      }
+    }
+  },
+  "note": {
+    "text": "春天睡醒时，天已经亮了，到处都听见鸟叫。诗人想起夜里的风雨，惦记着枝头的花，不知落下了多少。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "孟浩然",
+    "text": "孟浩然是唐代襄阳诗人，常写田园和旅途。他能从清晨的一阵鸟鸣想到夜雨，也能把旅人眼中的江月写得像身边的朋友。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93956"
+  }
+}
