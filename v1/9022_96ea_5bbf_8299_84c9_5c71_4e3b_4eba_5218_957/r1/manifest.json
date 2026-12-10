@@ -1,0 +1,176 @@
+{
+  "readings": [
+    {
+      "text": "逢雪宿芙蓉山主人",
+      "pinyin": [
+        "feng2",
+        "xue3",
+        "su4",
+        "fu2",
+        "rong2",
+        "shan1",
+        "zhu3",
+        "ren2"
+      ]
+    },
+    {
+      "text": "唐刘长卿",
+      "pinyin": [
+        "tang2",
+        "liu2",
+        "chang2",
+        "qing1"
+      ]
+    },
+    {
+      "text": "日暮苍山远",
+      "pinyin": [
+        "ri4",
+        "mu4",
+        "cang1",
+        "shan1",
+        "yuan3"
+      ]
+    },
+    {
+      "text": "天寒白屋贫",
+      "pinyin": [
+        "tian1",
+        "han2",
+        "bai2",
+        "wu1",
+        "pin2"
+      ]
+    },
+    {
+      "text": "柴门闻犬吠",
+      "pinyin": [
+        "chai2",
+        "men2",
+        "wen2",
+        "quan3",
+        "fei4"
+      ]
+    },
+    {
+      "text": "风雪夜归人",
+      "pinyin": [
+        "feng1",
+        "xue3",
+        "ye4",
+        "gui1",
+        "ren2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-b6c047c901b4.wav",
+        "sha256": "b6c047c901b4ac27681e9b9294747fece1202f15dcb67a9c0ba3486ec8627b3b",
+        "starts": [
+          0.04,
+          0.42,
+          0.84,
+          1.36,
+          1.66,
+          2.0,
+          2.46,
+          2.84,
+          4.1,
+          4.94,
+          5.26,
+          5.64,
+          6.88,
+          7.32,
+          7.84,
+          8.46,
+          8.98,
+          10.48,
+          10.92,
+          11.64,
+          12.12,
+          12.54,
+          14.46,
+          15.1,
+          15.5,
+          16.08,
+          16.9,
+          18.04,
+          18.64,
+          19.46,
+          20.42,
+          21.14
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-3b35493ec040.wav",
+        "sha256": "3b35493ec040ec64201bee5b70a80bd813a74b30fff1864c8acf7d99c4f160e6",
+        "text": "天晚了，苍山显得很远，寒天里的茅屋十分简陋。风雪之夜，柴门外忽然传来狗叫，原来有人回来了。",
+        "starts": [
+          1.42,
+          1.68,
+          1.92,
+          2.58,
+          2.76,
+          2.96,
+          3.08,
+          3.18,
+          3.38,
+          3.98,
+          4.14,
+          4.3,
+          4.44,
+          4.52,
+          4.72,
+          4.92,
+          5.08,
+          5.24,
+          5.42,
+          6.3,
+          6.48,
+          6.66,
+          6.8,
+          7.32,
+          7.48,
+          7.6,
+          7.82,
+          7.92,
+          8.1,
+          8.2,
+          8.38,
+          8.56,
+          9.2,
+          9.3,
+          9.44,
+          9.54,
+          9.7,
+          9.86,
+          10.0
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-41e13219ef87.wav",
+        "sha256": "41e13219ef877cc04739481966fc1e6f7b6ab3838ea3ae7ec1e8afd94d5db379",
+        "text": "刘长卿是唐代诗人，擅长五言诗。他写旅途中的风雪和投宿，往往只挑几笔景物，再加上一声狗叫，天寒夜深的感觉就出来了。"
+      }
+    }
+  },
+  "note": {
+    "text": "天晚了，苍山显得很远，寒天里的茅屋十分简陋。风雪之夜，柴门外忽然传来狗叫，原来有人回来了。",
+    "source": "https://css.hunan.gov.cn/tslm/hxws/wssy/201301/hxwhyj_13/201609/t20160905_3253567.html",
+    "sourceName": "湖南省文史研究馆"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "刘长卿",
+    "text": "刘长卿是唐代诗人，擅长五言诗。他写旅途中的风雪和投宿，往往只挑几笔景物，再加上一声狗叫，天寒夜深的感觉就出来了。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=33566"
+  }
+}
