@@ -37,6 +37,10 @@
     "Improved, nice work!": {
       "text": "Improved, nice work!",
       "file": "female/995f4bd84f54c740b1dc40f242771bf2b68c5900d2e46833b61ae194d71b55b8.wav"
+    },
+    "increase": {
+      "text": "Improvement since last time:",
+      "file": "female/e20a548f23fa36bc8d5ba48237ec3ee4d4f00087841d3614f81749e3c6c1b47e.wav"
     }
   }
 }
