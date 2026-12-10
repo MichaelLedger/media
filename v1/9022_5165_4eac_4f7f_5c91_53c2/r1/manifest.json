@@ -1,0 +1,189 @@
+{
+  "readings": [
+    {
+      "text": "逢入京使",
+      "pinyin": [
+        "feng2",
+        "ru4",
+        "jing1",
+        "shi3"
+      ]
+    },
+    {
+      "text": "唐岑参",
+      "pinyin": [
+        "tang2",
+        "cen2",
+        "shen1"
+      ]
+    },
+    {
+      "text": "故园东望路漫漫",
+      "pinyin": [
+        "gu4",
+        "yuan2",
+        "dong1",
+        "wang4",
+        "lu4",
+        "man4",
+        "man4"
+      ]
+    },
+    {
+      "text": "双袖龙钟泪不干",
+      "pinyin": [
+        "shuang1",
+        "xiu4",
+        "long2",
+        "zhong1",
+        "lei4",
+        "bu2",
+        "gan4"
+      ]
+    },
+    {
+      "text": "马上相逢无纸笔",
+      "pinyin": [
+        "ma3",
+        "shang4",
+        "xiang1",
+        "feng2",
+        "wu2",
+        "zhi3",
+        "bi3"
+      ]
+    },
+    {
+      "text": "凭君传语报平安",
+      "pinyin": [
+        "ping2",
+        "jun1",
+        "chuan2",
+        "yu3",
+        "bao4",
+        "ping2",
+        "an1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-24aca6cdf3e5.wav",
+        "sha256": "24aca6cdf3e5250b10f2747ec8588b9ad2454a49ebccf11c58fb67a601d0a409",
+        "starts": [
+          0.14,
+          0.8,
+          1.28,
+          1.8,
+          2.52,
+          3.42,
+          3.84,
+          5.66,
+          6.04,
+          6.52,
+          6.88,
+          7.72,
+          8.18,
+          8.58,
+          10.2,
+          10.62,
+          11.0,
+          11.44,
+          12.24,
+          12.64,
+          12.98,
+          14.36,
+          14.76,
+          15.12,
+          15.54,
+          15.96,
+          16.38,
+          16.74,
+          17.82,
+          18.28,
+          18.72,
+          19.12,
+          20.38,
+          21.12,
+          21.8
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-5a5ca9236afd.wav",
+        "sha256": "5a5ca9236afd88e9b92eb1ff0b8f5471eefcf1b53601ddb8e90424272a3b2fb3",
+        "text": "回头向东望，离故乡已经很远了，眼泪沾湿衣袖。路上碰见进京的人，手边却没有纸笔，只好托他给家人捎一句平安。",
+        "starts": [
+          1.02,
+          1.3,
+          1.66,
+          2.0,
+          2.34,
+          3.14,
+          3.34,
+          3.56,
+          3.74,
+          3.84,
+          4.04,
+          4.26,
+          4.54,
+          5.24,
+          5.52,
+          5.76,
+          6.02,
+          6.22,
+          6.48,
+          7.42,
+          7.64,
+          7.86,
+          8.1,
+          8.3,
+          8.54,
+          8.74,
+          8.88,
+          9.78,
+          10.0,
+          10.2,
+          10.36,
+          10.48,
+          10.7,
+          10.92,
+          11.76,
+          11.94,
+          12.16,
+          12.38,
+          12.58,
+          12.72,
+          12.92,
+          13.14,
+          13.32,
+          13.44,
+          13.62,
+          13.86
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-3dd84a05bb3c.wav",
+        "sha256": "3dd84a05bb3ced0f897b3e07809e4b11c1e2d5a262dae91428c1693a3aea9798",
+        "text": "岑参是唐代边塞诗人，曾远赴西北。他熟悉边地的风雪和行旅，能把一夜之间积满树梢的大雪想象成盛开的梨花。"
+      }
+    }
+  },
+  "note": {
+    "text": "回头向东望，离故乡已经很远了，眼泪沾湿衣袖。路上碰见进京的人，手边却没有纸笔，只好托他给家人捎一句平安。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "岑参",
+    "text": "岑参是唐代边塞诗人，曾远赴西北。他熟悉边地的风雪和行旅，能把一夜之间积满树梢的大雪想象成盛开的梨花。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32583"
+  }
+}
