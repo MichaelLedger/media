@@ -1,0 +1,162 @@
+{
+  "readings": [
+    {
+      "text": "梅花",
+      "pinyin": [
+        "mei2",
+        "hua1"
+      ]
+    },
+    {
+      "text": "宋王安石",
+      "pinyin": [
+        "song4",
+        "wang2",
+        "an1",
+        "shi2"
+      ]
+    },
+    {
+      "text": "墙角数枝梅",
+      "pinyin": [
+        "qiang2",
+        "jiao3",
+        "shu4",
+        "zhi1",
+        "mei2"
+      ]
+    },
+    {
+      "text": "凌寒独自开",
+      "pinyin": [
+        "ling2",
+        "han2",
+        "du2",
+        "zi4",
+        "kai1"
+      ]
+    },
+    {
+      "text": "遥知不是雪",
+      "pinyin": [
+        "yao2",
+        "zhi1",
+        "bu2",
+        "shi4",
+        "xue3"
+      ]
+    },
+    {
+      "text": "为有暗香来",
+      "pinyin": [
+        "wei4",
+        "you3",
+        "an4",
+        "xiang1",
+        "lai2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-70aa16ef8b07.wav",
+        "sha256": "70aa16ef8b07df6ff9835f57ee70dbb826e7a0594a047f82042e38a103cffb12",
+        "starts": [
+          0.04,
+          0.6,
+          1.6,
+          2.3,
+          2.76,
+          3.18,
+          4.64,
+          4.98,
+          5.26,
+          5.54,
+          5.78,
+          6.6,
+          7.06,
+          7.58,
+          8.08,
+          8.44,
+          9.88,
+          10.26,
+          10.82,
+          11.18,
+          11.6,
+          12.92,
+          13.3,
+          14.1,
+          14.8,
+          15.48
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-f57cfe7b0773.wav",
+        "sha256": "f57cfe7b077323e3fbb53c120b72a5285ecb3f46fc295b436099aa1f603ffa25",
+        "text": "墙角几枝梅花冒着严寒开放。远看白得像雪，诗人却知道那是花，因为风里飘来淡淡的香气。",
+        "starts": [
+          1.4,
+          1.7,
+          2.0,
+          2.24,
+          2.42,
+          2.76,
+          3.36,
+          3.62,
+          3.82,
+          4.18,
+          4.46,
+          4.82,
+          5.86,
+          6.08,
+          6.3,
+          6.48,
+          6.66,
+          6.96,
+          7.7,
+          7.88,
+          8.08,
+          8.3,
+          8.44,
+          8.64,
+          8.8,
+          9.0,
+          9.76,
+          9.92,
+          10.16,
+          10.36,
+          10.58,
+          10.82,
+          11.04,
+          11.3,
+          11.42,
+          11.58,
+          11.94
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-26d9b64e8d3f.wav",
+        "sha256": "26d9b64e8d3fd3849812fdf287a6b9d12f6fb48eaffb7bf5ebf2bc010ababc2d",
+        "text": "王安石字介甫，是北宋政治家和文学家。他也留心细小的自然变化，写过迎寒开放的梅花，还用一个绿字写活了春风中的江南。"
+      }
+    }
+  },
+  "note": {
+    "text": "墙角几枝梅花冒着严寒开放。远看白得像雪，诗人却知道那是花，因为风里飘来淡淡的香气。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_073.pdf",
+    "sourceName": "香港教育局"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王安石",
+    "text": "王安石字介甫，是北宋政治家和文学家。他也留心细小的自然变化，写过迎寒开放的梅花，还用一个绿字写活了春风中的江南。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=1762"
+  }
+}
