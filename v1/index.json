@@ -15,6 +15,70 @@
     "比上次提高了": {
       "text": "比上次提高了",
       "file": "80b882cf11157d6d3a6d4230fe140a949dbf09a20ee65f671508ea0bbceb19de.wav"
+    },
+    "和上次分数一样": {
+      "text": "和上次分数一样",
+      "file": "a2352bcccf350bfb8375898ce99b7ca4a06829234c48c25264e034fb32c1c0c9.wav"
+    },
+    "0分": {
+      "text": "0分",
+      "file": "4395a8d0b1b210d0f6ea830152801ee1359b03a6b9d5a9e38ab2dc3ae86408a1.wav"
+    },
+    "1分": {
+      "text": "1分",
+      "file": "7ab2a90ddda5efa5186ae92f27b6205db6a0f823a4f7c06a20c39ce1bcdc33c4.wav"
+    },
+    "2分": {
+      "text": "2分",
+      "file": "048d97965758db04905277bc6261f25c1c99301bbf9cb81358e5c3676827e21e.wav"
+    },
+    "3分": {
+      "text": "3分",
+      "file": "2fcfb381bf86eb7ce830bbd80c52f2d97b6d9250d7271d0b5fa8036f59a21e11.wav"
+    },
+    "4分": {
+      "text": "4分",
+      "file": "c9e12f2c185e1b80191d7c9e210c5248cda31d7d02b673f9a5e789107743aacd.wav"
+    },
+    "5分": {
+      "text": "5分",
+      "file": "e0dd4a0714e4b7e9d27b0abebfea5fb90edba2bd4a1f970b545451e3464d9155.wav"
+    },
+    "6分": {
+      "text": "6分",
+      "file": "a460f81aebae6808112a3f822b3730bca50d652ee5d2ae7be6e865b70194c3ba.wav"
+    },
+    "7分": {
+      "text": "7分",
+      "file": "60d1c2b334a83ac7962cfb94e4487f2eb58579b876029e6958c8f7b9ab6974ab.wav"
+    },
+    "8分": {
+      "text": "8分",
+      "file": "ec74cb97c7261181c1e61ba52f6063950e255e4fdc03bd1eae4955086bc10428.wav"
+    },
+    "9分": {
+      "text": "9分",
+      "file": "6f2bc3d803edce74ef2b987c89ef64474f0f5f9f2b23c2eea8edc53f96a87b41.wav"
+    },
+    "10分": {
+      "text": "10分",
+      "file": "fdb7b46f0f3bd52c8f9b06e84a71ed4c51a309dabcb448d154d66c2182581172.wav"
+    },
+    "11分": {
+      "text": "11分",
+      "file": "da2b114fd64dbe1db5addf8bd54fb9ad32a4c7c6eafb6fba27c0093235931499.wav"
+    },
+    "12分": {
+      "text": "12分",
+      "file": "58aa2adbf36629e08468865f6b60466bdb9f312cd410a8e7f7f2d5b2ae1a2ecc.wav"
+    },
+    "13分": {
+      "text": "13分",
+      "file": "4042ac98866036dd60ed8f2c9f8d629b35e286402b41bc4568333e580ad77cd7.wav"
+    },
+    "14分": {
+      "text": "14分",
+      "file": "8b54330f039b1cc7f7954b6ce34fa0f574659f87912d1f331c6d18c7fc526148.wav"
     }
   }
 }
