@@ -54,13 +54,25 @@
       "text": "1 point",
       "file": "female/e70bc93a56dcbae472d04d3388ba65dc05b761d8ce674327a42510cdb709576f.wav"
     },
+    "score-2": {
+      "text": "2 points",
+      "file": "female/2c7c6eb9ff82b74677f51309b807beeb82b2f851fdab5c013d000b91e09f272f.wav"
+    },
     "increase-1": {
       "text": "Progression depuis la dernière fois : 1 point",
       "file": "female/605b3f873ced47df7c26ddf8ec48728c413289895f0c9598c24f98cbe3145eb6.wav"
     },
+    "increase-2": {
+      "text": "Progression depuis la dernière fois : 2 points",
+      "file": "female/12454ca83db768f567ba17340cb503b240f0e1e8df58d413603002ff0e424c81.wav"
+    },
     "decrease-1": {
       "text": "Baisse depuis la dernière fois : 1 point",
       "file": "female/4557341afea4add6681c21aaf8e1aee99ed9ee6a1b61e527121629c5c566b3de.wav"
+    },
+    "decrease-2": {
+      "text": "Baisse depuis la dernière fois : 2 points",
+      "file": "female/60ad2949e55d5f78cd536108566f18790923326d2ec11d202d89405c434903cc.wav"
     }
   }
 }
