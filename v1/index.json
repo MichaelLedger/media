@@ -21,6 +21,14 @@
     "Folgen Sie der Strichfolge langsam, Sie schaffen das!": {
       "text": "Folgen Sie der Strichfolge langsam, Sie schaffen das!",
       "file": "female/937b9f554f953802704ba911f68437b55e544f3844ad7b260af89aa3047ae596.wav"
+    },
+    "Gut gemacht, weiter so!": {
+      "text": "Gut gemacht, weiter so!",
+      "file": "female/e5bfdd043609dcef4c34ba9a14b7078bacb1f1cb509b523552b434855e3b781b.wav"
+    },
+    "Mehr üben bringt Fortschritt!": {
+      "text": "Mehr üben bringt Fortschritt!",
+      "file": "female/5447db574de6f83c7b96d9b097e1fd454343e441d0ef394df950b7a3134e2f41.wav"
     }
   }
 }
