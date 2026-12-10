@@ -9,6 +9,14 @@
     "あきらめないで、もう一度！": {
       "text": "あきらめないで、もう一度！",
       "file": "female/7abf62ce2c88f265dbd473ff59e82c8585507d8b24de000ae13465a15a155ff0.wav"
+    },
+    "すばらしい、きれいに書けたね！": {
+      "text": "すばらしい、きれいに書けたね！",
+      "file": "female/8bbba64e8ef1679ac40dd1f740ff4ab5e8df8700a96deb2459cf32f5a5769bba.wav"
+    },
+    "初めての練習": {
+      "text": "初めての練習",
+      "file": "female/1481991ce91108da6b7c46cf81838b66061c6acc63c6a431b52706bd429f4399.wav"
     }
   }
 }
