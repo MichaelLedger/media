@@ -1,0 +1,168 @@
+{
+  "readings": [
+    {
+      "text": "独坐敬亭山",
+      "pinyin": [
+        "du2",
+        "zuo4",
+        "jing4",
+        "ting2",
+        "shan1"
+      ]
+    },
+    {
+      "text": "唐李白",
+      "pinyin": [
+        "tang2",
+        "li3",
+        "bai2"
+      ]
+    },
+    {
+      "text": "众鸟高飞尽",
+      "pinyin": [
+        "zhong4",
+        "niao3",
+        "gao1",
+        "fei1",
+        "jin3"
+      ]
+    },
+    {
+      "text": "孤云独去闲",
+      "pinyin": [
+        "gu1",
+        "yun2",
+        "du2",
+        "qu4",
+        "xian2"
+      ]
+    },
+    {
+      "text": "相看两不厌",
+      "pinyin": [
+        "xiang1",
+        "kan4",
+        "liang3",
+        "bu2",
+        "yan4"
+      ]
+    },
+    {
+      "text": "只有敬亭山",
+      "pinyin": [
+        "zhi3",
+        "you3",
+        "jing4",
+        "ting2",
+        "shan1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-657bbfb872f4.wav",
+        "sha256": "657bbfb872f44d402a4fb2f6e3284c1e2f93c444abe5f3fee4402bbc9cd83ae5",
+        "starts": [
+          0.02,
+          0.52,
+          1.1,
+          1.52,
+          1.96,
+          3.36,
+          4.5,
+          4.88,
+          6.26,
+          6.58,
+          7.18,
+          7.62,
+          8.0,
+          9.3,
+          9.66,
+          10.52,
+          11.14,
+          11.62,
+          13.28,
+          13.7,
+          14.6,
+          15.28,
+          15.78,
+          17.08,
+          17.46,
+          18.6,
+          19.42,
+          20.16
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-07089416da51.wav",
+        "sha256": "07089416da515a5a774c74a73c504573bfa83d9f284507906b8f04dc3c82b88f",
+        "text": "鸟群飞远，孤云也慢慢飘走。只有敬亭山还陪着诗人。他把山当作朋友，觉得彼此怎样看也看不够。",
+        "starts": [
+          1.18,
+          1.54,
+          1.86,
+          2.1,
+          2.66,
+          2.88,
+          3.06,
+          3.2,
+          3.38,
+          3.56,
+          3.86,
+          4.48,
+          4.62,
+          4.82,
+          5.02,
+          5.22,
+          5.42,
+          5.58,
+          5.72,
+          5.88,
+          6.08,
+          6.48,
+          6.62,
+          6.82,
+          7.02,
+          7.18,
+          7.3,
+          7.52,
+          7.92,
+          8.04,
+          8.18,
+          8.36,
+          8.5,
+          8.62,
+          8.82,
+          9.02,
+          9.12,
+          9.3,
+          9.4
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-49f212635474.wav",
+        "sha256": "49f212635474bf4fedafad642195bae8bad44d73a0f31a1d909dbcb7a3c91aae",
+        "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。"
+      }
+    }
+  },
+  "note": {
+    "text": "鸟群飞远，孤云也慢慢飘走。只有敬亭山还陪着诗人。他把山当作朋友，觉得彼此怎样看也看不够。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_036.pdf",
+    "sourceName": "香港教育局"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李白",
+    "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32540"
+  }
+}
