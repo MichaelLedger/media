@@ -1,0 +1,172 @@
+{
+  "readings": [
+    {
+      "text": "江雪",
+      "pinyin": [
+        "jiang1",
+        "xue3"
+      ]
+    },
+    {
+      "text": "唐柳宗元",
+      "pinyin": [
+        "tang2",
+        "liu3",
+        "zong1",
+        "yuan2"
+      ]
+    },
+    {
+      "text": "千山鸟飞绝",
+      "pinyin": [
+        "qian1",
+        "shan1",
+        "niao3",
+        "fei1",
+        "jue2"
+      ]
+    },
+    {
+      "text": "万径人踪灭",
+      "pinyin": [
+        "wan4",
+        "jing4",
+        "ren2",
+        "zong1",
+        "mie4"
+      ]
+    },
+    {
+      "text": "孤舟蓑笠翁",
+      "pinyin": [
+        "gu1",
+        "zhou1",
+        "suo1",
+        "li4",
+        "weng1"
+      ]
+    },
+    {
+      "text": "独钓寒江雪",
+      "pinyin": [
+        "du2",
+        "diao4",
+        "han2",
+        "jiang1",
+        "xue3"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-3085c8c3e75b.wav",
+        "sha256": "3085c8c3e75b9d99d8c2e3467cd6b42cda130de08a38ccc78a2f7da5688d9733",
+        "starts": [
+          0.06,
+          0.46,
+          1.36,
+          2.28,
+          2.8,
+          3.18,
+          4.58,
+          5.04,
+          5.4,
+          5.82,
+          6.16,
+          7.28,
+          7.76,
+          8.54,
+          9.16,
+          9.6,
+          11.3,
+          11.74,
+          12.26,
+          12.66,
+          13.08,
+          14.24,
+          14.8,
+          15.68,
+          16.48,
+          17.26
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-cb23cc211434.wav",
+        "sha256": "cb23cc211434ea1550f2f23838db0ba4f3b8acdd1eadde759f27712d68805d54",
+        "text": "山中不见飞鸟，小路上也没有行人。一位披蓑衣、戴斗笠的老翁，独自在落雪的江面垂钓。整幅雪景只有他和一条小船。",
+        "starts": [
+          1.2,
+          1.42,
+          1.64,
+          1.78,
+          2.02,
+          2.18,
+          2.78,
+          2.98,
+          3.14,
+          3.32,
+          3.44,
+          3.56,
+          3.72,
+          3.9,
+          4.38,
+          4.5,
+          4.68,
+          4.9,
+          5.1,
+          5.52,
+          5.7,
+          5.86,
+          6.0,
+          6.1,
+          6.28,
+          6.78,
+          6.98,
+          7.14,
+          7.3,
+          7.52,
+          7.66,
+          7.76,
+          7.94,
+          8.14,
+          8.34,
+          8.88,
+          9.12,
+          9.28,
+          9.48,
+          9.78,
+          9.9,
+          10.04,
+          10.2,
+          10.28,
+          10.38,
+          10.54,
+          10.74
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-c9e8d9a38e60.wav",
+        "sha256": "c9e8d9a38e607f7c0c3e7196dd0faaa797e80661133dcd1efaecd534fa76ad68",
+        "text": "柳宗元字子厚，是唐代文学家。他在永州生活时写下许多山水诗文。《江雪》里的小船和《渔翁》里的渔歌，都把人带进安静的山水间。"
+      }
+    }
+  },
+  "note": {
+    "text": "山中不见飞鸟，小路上也没有行人。一位披蓑衣、戴斗笠的老翁，独自在落雪的江面垂钓。整幅雪景只有他和一条小船。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "柳宗元",
+    "text": "柳宗元字子厚，是唐代文学家。他在永州生活时写下许多山水诗文。《江雪》里的小船和《渔翁》里的渔歌，都把人带进安静的山水间。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3605"
+  }
+}
