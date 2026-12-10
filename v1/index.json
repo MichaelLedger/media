@@ -1,13 +1,20 @@
 {
   "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
   "voices": [
-    "female",
-    "male"
+    "female"
   ],
   "entries": {
     "比上次低了": {
       "text": "比上次低了",
       "file": "fd30fa4d0660216fb8911b31d2c2623ec126a2c5a0c7211e3b73925649e11961.wav"
+    },
+    "首次练习": {
+      "text": "首次练习",
+      "file": "148fbd798bae9b3f5fd3c1f3398d3e4c690f1b523b4d941c7e20ea35ee5be52d.wav"
+    },
+    "比上次提高了": {
+      "text": "比上次提高了",
+      "file": "80b882cf11157d6d3a6d4230fe140a949dbf09a20ee65f671508ea0bbceb19de.wav"
     }
   }
 }
