@@ -124,6 +124,10 @@
       "text": "水",
       "file": "20c5bb55e30270388a21ad097a8647f64086876e1769c002e7c2abe46f76c968.wav"
     },
+    "huǒ": {
+      "text": "火",
+      "file": "03288ff93af6ee56f7ea8d56a45027513b845c27e35f84597bb17d2d97502a6e.wav"
+    },
     "tǔ": {
       "text": "土",
       "file": "fb5fd135dad92d50b2293b53d7644ad4798bbc0fb68a278ec6cce7606e7c782e.wav"
@@ -135,6 +139,42 @@
     "tián": {
       "text": "田",
       "file": "16e6e7372e8f48f7f1ad49326fdf1c08473f1dea0b38e659c199994e5107924a.wav"
+    },
+    "yún": {
+      "text": "云",
+      "file": "ebbe2137a3d583aa1b8340172f7deda6d43d62a7c60cf93da7a61ae3dec03904.wav"
+    },
+    "yǔ": {
+      "text": "雨",
+      "file": "ba00992813037924a46ff3cc82cc6d5acd066ebd3e5552066373c48685557d99.wav"
+    },
+    "fēng": {
+      "text": "风",
+      "file": "a8528b4db0f8f7b8218660f4061b45bab26445e64f7d1ac78f863fe5102041fe.wav"
+    },
+    "huā": {
+      "text": "花",
+      "file": "53141f96e6aa26182c5d266646095e218d90547ec5451de9c68fef6725e6293a.wav"
+    },
+    "cǎo": {
+      "text": "草",
+      "file": "5b46789bea047668c1c26158b969ce5188bf9eea10405b4ede77cee3d5a972b3.wav"
+    },
+    "shù": {
+      "text": "树",
+      "file": "8f3331972f5d9111cdf01f8e6f188a55517512f0cd98cae51dc8eeb9e13642ca.wav"
+    },
+    "niǎo": {
+      "text": "鸟",
+      "file": "9f89130ff65fb5645a13a009b74f619512b5cb91a9275369411d92add97ac2fb.wav"
+    },
+    "yú": {
+      "text": "鱼",
+      "file": "ce69f1f243b3500ee41266d69086c13f30f36b527f3e7a333dc20fba032cc060.wav"
+    },
+    "chóng": {
+      "text": "虫",
+      "file": "b17a72855edf90c603bce078e31a472f195adcf6ee5afd7e6e887c81d720cb70.wav"
     }
   }
 }
