@@ -37,6 +37,10 @@
     "上達したね、よくできた！": {
       "text": "上達したね、よくできた！",
       "file": "female/a5617467d7861485387cdd6167405bbc0c8c944ce86fd4f727e96755626f7cab.wav"
+    },
+    "increase": {
+      "text": "前回から増えた点数は、",
+      "file": "female/e20a548f23fa36bc8d5ba48237ec3ee4d4f00087841d3614f81749e3c6c1b47e.wav"
     }
   }
 }
