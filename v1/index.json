@@ -346,6 +346,10 @@
       "text": "74 points",
       "file": "female/3620542beb628af1abaa4b215aad9fb6a822116a1c34d01435a40bc67949a774.wav"
     },
+    "score-75": {
+      "text": "75 points",
+      "file": "female/31889c44a50b1ab9287d98bf7cc449781fd842f2c95a3b084542aa9f6850421b.wav"
+    },
     "increase-1": {
       "text": "Improvement since last time: 1 point",
       "file": "female/605b3f873ced47df7c26ddf8ec48728c413289895f0c9598c24f98cbe3145eb6.wav"
@@ -642,6 +646,10 @@
       "text": "Improvement since last time: 74 points",
       "file": "female/c8f4efbff0061b0fa4d5a385a3245a4931b533f6d675ed9e437e9227c9ad6de0.wav"
     },
+    "increase-75": {
+      "text": "Improvement since last time: 75 points",
+      "file": "female/836ef15a4ecdc73667961c60b9f0e0f6c4300605808867359c50800a5378dce1.wav"
+    },
     "decrease-1": {
       "text": "Decrease since last time: 1 point",
       "file": "female/4557341afea4add6681c21aaf8e1aee99ed9ee6a1b61e527121629c5c566b3de.wav"
@@ -937,6 +945,10 @@
     "decrease-74": {
       "text": "Decrease since last time: 74 points",
       "file": "female/68bed6f45176e1f4b40cab61ea3f73992a5afd31dca2fb1a693dc9a3c1e62ad1.wav"
+    },
+    "decrease-75": {
+      "text": "Decrease since last time: 75 points",
+      "file": "female/af77f62f5b51635cb41d49fbd9f40fdcaca9c4077cc378614524840265eb3774.wav"
     }
   }
 }
