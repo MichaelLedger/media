@@ -242,6 +242,10 @@
       "text": "48 очков",
       "file": "female/6d54aed7b19990424f856a5ab84e5da56f2a1630f305aec5d6206bf212ac2ea5.wav"
     },
+    "score-49": {
+      "text": "49 очков",
+      "file": "female/c4b49b8f37adabc6c06615aac61f1605e13fcb0078d328e527afe905628f7105.wav"
+    },
     "increase-1": {
       "text": "Прирост по сравнению с прошлым разом: 1 очко",
       "file": "female/605b3f873ced47df7c26ddf8ec48728c413289895f0c9598c24f98cbe3145eb6.wav"
@@ -434,6 +438,10 @@
       "text": "Прирост по сравнению с прошлым разом: 48 очков",
       "file": "female/013824d83dae18275c1ac03021aeebce83dc0fae43ac05a367f86ad98e1745ad.wav"
     },
+    "increase-49": {
+      "text": "Прирост по сравнению с прошлым разом: 49 очков",
+      "file": "female/ecac6e14cc3284e36dfec12b11a99fa6703cb005d13479243ea83cdd59117ce7.wav"
+    },
     "decrease-1": {
       "text": "Снижение по сравнению с прошлым разом: 1 очко",
       "file": "female/4557341afea4add6681c21aaf8e1aee99ed9ee6a1b61e527121629c5c566b3de.wav"
@@ -625,6 +633,10 @@
     "decrease-48": {
       "text": "Снижение по сравнению с прошлым разом: 48 очков",
       "file": "female/84a33085a15dc06655bd62bfd3482f9ae21c0f721e146f206f1772b0387116eb.wav"
+    },
+    "decrease-49": {
+      "text": "Снижение по сравнению с прошлым разом: 49 очков",
+      "file": "female/3217aa4f88b25f91acb7b1ccfcec4cf96b6c3c1c99fe11350cef093b2ecebe72.wav"
     }
   }
 }
