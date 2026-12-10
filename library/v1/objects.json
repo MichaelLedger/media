@@ -3,7 +3,7 @@
     "parts": [
       {
         "id": "body",
-        "texture": "valley",
+        "texture": "river-valley-snow-peaks-sunrise-ink-wash-v1",
         "region": {
           "width": 480,
           "height": 260,
@@ -18,7 +18,7 @@
     "parts": [
       {
         "id": "body",
-        "texture": "mist",
+        "texture": "mountain-mist-soft-ivory-horizontal-wash-v1",
         "region": {
           "x": 0,
           "y": 0,
@@ -55,7 +55,7 @@
     "parts": [
       {
         "id": "body",
-        "texture": "willow",
+        "texture": "weeping-willow-hanging-green-branch-flat-ink-v1",
         "region": {
           "width": 182,
           "height": 156,
@@ -89,7 +89,7 @@
     "parts": [
       {
         "id": "body",
-        "texture": "oriole",
+        "texture": "golden-oriole-perched-right-watercolor-v1",
         "region": {
           "width": 44,
           "height": 35,
@@ -153,7 +153,7 @@
     "parts": [
       {
         "id": "body",
-        "texture": "egret",
+        "texture": "white-egret-flying-right-body-flat-ink-v1",
         "region": {
           "width": 34,
           "height": 16,
@@ -163,7 +163,7 @@
       },
       {
         "id": "wing",
-        "texture": "wing",
+        "texture": "white-egret-raised-wing-flat-ink-v1",
         "region": {
           "width": 20,
           "height": 17,
@@ -293,7 +293,7 @@
     "parts": [
       {
         "id": "body",
-        "texture": "boat",
+        "texture": "river-boat-woven-canopy-tan-sail-watercolor-v1",
         "region": {
           "width": 90,
           "height": 60,

@@ -1,0 +1,47 @@
+{
+  "files": {
+    "Quatrain.json": {
+      "file": "Quatrain.json",
+      "sha256": "af243b9e8f497d0e8f30155fe36a3f4abdb814a1f052d2be8a0e5b202b78b9b8"
+    },
+    "scene.json": {
+      "file": "scene.json",
+      "sha256": "f89dd828d72a1e31aab890b7df7c8e17e9156c34e8da0dcc92922273d538a54c"
+    },
+    "golden-oriole-perched-right-watercolor-v1.png": {
+      "file": "golden-oriole-perched-right-watercolor-v1.png",
+      "location": "shared-images",
+      "sha256": "6389db17d4f5a8ad2fc5649ea1e655b3168869d4296b52b75c616cde39c12921"
+    },
+    "mountain-mist-soft-ivory-horizontal-wash-v1.png": {
+      "file": "mountain-mist-soft-ivory-horizontal-wash-v1.png",
+      "location": "shared-images",
+      "sha256": "46d24b7597af6f86cf9f7718c96e0b4d1befb44b26b436673039329ec71bb11f"
+    },
+    "river-boat-woven-canopy-tan-sail-watercolor-v1.png": {
+      "file": "river-boat-woven-canopy-tan-sail-watercolor-v1.png",
+      "location": "shared-images",
+      "sha256": "8d43bd9c538554ab658e50e8d8904d024b6ae9643c2963fcdd783195cd445b8b"
+    },
+    "river-valley-snow-peaks-sunrise-ink-wash-v1.png": {
+      "file": "river-valley-snow-peaks-sunrise-ink-wash-v1.png",
+      "location": "shared-images",
+      "sha256": "04c34641547cb5c4c9507a99720b36b6636dbfb361a0db7e70ec9fcd7b4ae418"
+    },
+    "weeping-willow-hanging-green-branch-flat-ink-v1.png": {
+      "file": "weeping-willow-hanging-green-branch-flat-ink-v1.png",
+      "location": "shared-images",
+      "sha256": "ba2ab7fd1d04dc896dc10d6f97a29b460a10b7f5ddc71ff8fe005b68d07b1a3a"
+    },
+    "white-egret-flying-right-body-flat-ink-v1.png": {
+      "file": "white-egret-flying-right-body-flat-ink-v1.png",
+      "location": "shared-images",
+      "sha256": "dfdec69c992415d515307d1984dd80be08d45c2c117501a98147fdad42bae53e"
+    },
+    "white-egret-raised-wing-flat-ink-v1.png": {
+      "file": "white-egret-raised-wing-flat-ink-v1.png",
+      "location": "shared-images",
+      "sha256": "ff8e8fd6bdf68285d503919044b682d3345232774a6e42db41df11f29319f68a"
+    }
+  }
+}
