@@ -1,0 +1,192 @@
+{
+  "readings": [
+    {
+      "text": "回乡偶书",
+      "pinyin": [
+        "hui2",
+        "xiang1",
+        "ou3",
+        "shu1"
+      ]
+    },
+    {
+      "text": "唐贺知章",
+      "pinyin": [
+        "tang2",
+        "he4",
+        "zhi1",
+        "zhang1"
+      ]
+    },
+    {
+      "text": "少小离家老大回",
+      "pinyin": [
+        "shao3",
+        "xiao3",
+        "li2",
+        "jia1",
+        "lao3",
+        "da4",
+        "hui2"
+      ]
+    },
+    {
+      "text": "乡音无改鬓毛衰",
+      "pinyin": [
+        "xiang1",
+        "yin1",
+        "wu2",
+        "gai3",
+        "bin4",
+        "mao2",
+        "shuai1"
+      ]
+    },
+    {
+      "text": "儿童相见不相识",
+      "pinyin": [
+        "er2",
+        "tong2",
+        "xiang1",
+        "jian4",
+        "bu4",
+        "xiang1",
+        "shi2"
+      ]
+    },
+    {
+      "text": "笑问客从何处来",
+      "pinyin": [
+        "xiao4",
+        "wen4",
+        "ke4",
+        "cong2",
+        "he2",
+        "chu4",
+        "lai2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-388d4ed899ba.wav",
+        "sha256": "388d4ed899baac3cd847d36d3861dc5a3dc9b2a6fbdf38fa8112d8fbd1ec5a87",
+        "starts": [
+          0.02,
+          0.28,
+          0.54,
+          0.84,
+          1.76,
+          2.86,
+          3.16,
+          3.4,
+          4.82,
+          5.08,
+          5.28,
+          5.52,
+          5.76,
+          5.98,
+          6.32,
+          7.32,
+          7.66,
+          7.98,
+          8.28,
+          8.76,
+          9.08,
+          9.58,
+          10.94,
+          11.16,
+          11.44,
+          11.74,
+          12.0,
+          12.24,
+          12.68,
+          13.86,
+          14.28,
+          14.62,
+          15.06,
+          16.3,
+          17.0,
+          17.48
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-5f57023e1bd0.wav",
+        "sha256": "5f57023e1bd038d1bb64500c26517c23e3303824ae4dbb92db9d6ce9a0b97fde",
+        "text": "年少离家，年老才回来，乡音还在，鬓发已经稀疏。村里的孩子笑着问客人从哪里来。回到自己家乡，竟被当成了陌生人。",
+        "starts": [
+          1.44,
+          1.68,
+          1.86,
+          2.08,
+          2.68,
+          2.88,
+          3.08,
+          3.3,
+          3.5,
+          4.2,
+          4.4,
+          4.58,
+          4.82,
+          5.36,
+          5.64,
+          5.8,
+          5.92,
+          6.14,
+          6.44,
+          7.14,
+          7.34,
+          7.44,
+          7.54,
+          7.76,
+          7.92,
+          8.12,
+          8.22,
+          8.42,
+          8.64,
+          8.92,
+          9.1,
+          9.28,
+          9.46,
+          10.2,
+          10.36,
+          10.54,
+          10.64,
+          10.76,
+          11.0,
+          11.68,
+          11.92,
+          12.1,
+          12.32,
+          12.46,
+          12.58,
+          12.82,
+          13.08
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-a6521fc7ca9e.wav",
+        "sha256": "a6521fc7ca9e4460171b1b1681f1d9942cd14cdfc2fa531e6f199cf9748b71a1",
+        "text": "贺知章字季真，是唐代诗人。他晚年回到故乡，写下《回乡偶书》。他也善于想象，把柳条写成丝带，把春风写成裁出细叶的剪刀。"
+      }
+    }
+  },
+  "note": {
+    "text": "年少离家，年老才回来，乡音还在，鬓发已经稀疏。村里的孩子笑着问客人从哪里来。回到自己家乡，竟被当成了陌生人。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "贺知章",
+    "text": "贺知章字季真，是唐代诗人。他晚年回到故乡，写下《回乡偶书》。他也善于想象，把柳条写成丝带，把春风写成裁出细叶的剪刀。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=15353"
+  }
+}
