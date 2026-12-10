@@ -13,6 +13,14 @@
     "Ausgezeichnet, schöne Schrift!": {
       "text": "Ausgezeichnet, schöne Schrift!",
       "file": "female/c879e2e8e77141fb58593ba8ced4488421cca96ee1002e80c81d915313ffb6a1.wav"
+    },
+    "Erste Übung": {
+      "text": "Erste Übung",
+      "file": "female/8786d6c5c33f012c67581597e67ed0b13e4de03b14924f6159f4c300c7f7fc36.wav"
+    },
+    "Folgen Sie der Strichfolge langsam, Sie schaffen das!": {
+      "text": "Folgen Sie der Strichfolge langsam, Sie schaffen das!",
+      "file": "female/937b9f554f953802704ba911f68437b55e544f3844ad7b260af89aa3047ae596.wav"
     }
   }
 }
