@@ -1,0 +1,190 @@
+{
+  "readings": [
+    {
+      "text": "枫桥夜泊",
+      "pinyin": [
+        "feng1",
+        "qiao2",
+        "ye4",
+        "bo2"
+      ]
+    },
+    {
+      "text": "唐张继",
+      "pinyin": [
+        "tang2",
+        "zhang1",
+        "ji4"
+      ]
+    },
+    {
+      "text": "月落乌啼霜满天",
+      "pinyin": [
+        "yue4",
+        "luo4",
+        "wu1",
+        "ti2",
+        "shuang1",
+        "man3",
+        "tian1"
+      ]
+    },
+    {
+      "text": "江枫渔火对愁眠",
+      "pinyin": [
+        "jiang1",
+        "feng1",
+        "yu2",
+        "huo3",
+        "dui4",
+        "chou2",
+        "mian2"
+      ]
+    },
+    {
+      "text": "姑苏城外寒山寺",
+      "pinyin": [
+        "gu1",
+        "su1",
+        "cheng2",
+        "wai4",
+        "han2",
+        "shan1",
+        "si4"
+      ]
+    },
+    {
+      "text": "夜半钟声到客船",
+      "pinyin": [
+        "ye4",
+        "ban4",
+        "zhong1",
+        "sheng1",
+        "dao4",
+        "ke4",
+        "chuan2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-ff5cde005766.wav",
+        "sha256": "ff5cde005766ba191c47d0fab5b72649c06a94889d4ec1fadd943616a4d17192",
+        "starts": [
+          0.14,
+          0.48,
+          0.78,
+          1.06,
+          2.04,
+          2.82,
+          3.18,
+          4.76,
+          5.06,
+          5.32,
+          5.66,
+          6.22,
+          6.52,
+          6.86,
+          7.9,
+          8.26,
+          8.5,
+          8.8,
+          9.16,
+          9.44,
+          9.7,
+          11.3,
+          11.62,
+          11.88,
+          12.2,
+          12.56,
+          12.94,
+          13.32,
+          14.32,
+          14.68,
+          14.98,
+          15.34,
+          16.02,
+          16.52,
+          16.98
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-50b7bba75b7b.wav",
+        "sha256": "50b7bba75b7b5e2d1131bae16265053e785b2ad9eb0417b3f67bdf4f4e30ecb0",
+        "text": "月亮落下，乌鸦啼叫，旅人对着江边的枫树和渔火，满腹愁绪难以入睡。夜半，城外寒山寺的钟声越过水面，传到了船上。",
+        "starts": [
+          2.0,
+          2.24,
+          2.44,
+          2.76,
+          3.28,
+          3.52,
+          3.8,
+          4.06,
+          4.98,
+          5.18,
+          5.42,
+          5.54,
+          5.66,
+          5.92,
+          6.04,
+          6.24,
+          6.5,
+          6.7,
+          6.88,
+          7.18,
+          7.76,
+          8.14,
+          8.36,
+          8.66,
+          8.94,
+          9.12,
+          9.28,
+          9.58,
+          10.78,
+          11.06,
+          11.86,
+          12.1,
+          12.28,
+          12.56,
+          12.82,
+          12.96,
+          13.08,
+          13.34,
+          13.62,
+          13.8,
+          14.0,
+          14.22,
+          14.9,
+          15.14,
+          15.26,
+          15.42,
+          15.7
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-466690c50018.wav",
+        "sha256": "466690c50018244b364906bc95dcd8332e149a231c4e3919b87144e7b5f2f90f",
+        "text": "张继是唐代诗人。《枫桥夜泊》写的是旅船上的一个夜晚。他让人先看见月色和渔火，再听到远处寺院的钟声。"
+      }
+    }
+  },
+  "note": {
+    "text": "月亮落下，乌鸦啼叫，旅人对着江边的枫树和渔火，满腹愁绪难以入睡。夜半，城外寒山寺的钟声越过水面，传到了船上。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "张继",
+    "text": "张继是唐代诗人。《枫桥夜泊》写的是旅船上的一个夜晚。他让人先看见月色和渔火，再听到远处寺院的钟声。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93495"
+  }
+}
