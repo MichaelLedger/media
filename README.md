@@ -3,6 +3,7 @@
 Each published WAV contains an adult female Qwen3-TTS pronunciation. The app selects it by tone-marked pinyin so homophones can share a recording. Contextual pronunciation overrides take precedence.
 
 - [Published recordings](v1/index.json)
+- [Coverage of the bundled practice corpus](v1/coverage.json)
 - [Known readings using the on-device female voice after a generation or pronunciation-check failure](v1/system-fallback.tsv)
 - [Glyphs skipped because a Mandarin reading could not be verified](v1/unresolved-readings.tsv)
 

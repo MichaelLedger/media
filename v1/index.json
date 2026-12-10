@@ -319,6 +319,26 @@
     "chéng": {
       "text": "成",
       "file": "e2393f5f8c180bcd5942a29afe19d676a3b111bdf666de4b9507e5db05e4ee97.wav"
+    },
+    "wù": {
+      "text": "戊",
+      "file": "2af9fe8f457207d35060f84e2da72f13bfd4de28bb23c88b39b4c4a652f34ecf.wav"
+    },
+    "yè": {
+      "text": "页",
+      "file": "9ec58f24e00a975f0cce307d45b727e60d0ac9a113775acfcaa5998b90129a5f.wav"
+    },
+    "gōng": {
+      "text": "工",
+      "file": "f738d85ee52a158fa1c190a9fc4d70055e47fbcf549a2f603ce4682950d82435.wav"
+    },
+    "zhàn": {
+      "text": "站",
+      "file": "7c51c05f70161bcc75cf2a41749b576eeeecb4dab0ea7d092202c234b0d73d4c.wav"
+    },
+    "zuò": {
+      "text": "坐",
+      "file": "542cb39163796d07a57f4d0eea9a338ec864624336d88d51bf16797eb1b6d469.wav"
     }
   }
 }
