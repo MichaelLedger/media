@@ -234,6 +234,10 @@
       "text": "46 points",
       "file": "female/944434611a182d4d0dc2ddc50d30a34360c887c71f80cd30d22cfa2fa5f0a330.wav"
     },
+    "score-47": {
+      "text": "47 points",
+      "file": "female/c51836d3d415740fcffdcc6d028d761a7bfba46a3150944dcdf0480ed7ef81b5.wav"
+    },
     "increase-1": {
       "text": "Progression depuis la dernière fois : 1 point",
       "file": "female/605b3f873ced47df7c26ddf8ec48728c413289895f0c9598c24f98cbe3145eb6.wav"
@@ -418,6 +422,10 @@
       "text": "Progression depuis la dernière fois : 46 points",
       "file": "female/fd1f07bd080eac28c01f31d4cd122c6eb61b343916c40184ca3e35c21cdc004d.wav"
     },
+    "increase-47": {
+      "text": "Progression depuis la dernière fois : 47 points",
+      "file": "female/fd07c6d944bedb6ec450cf732b12e5c61ee07dbc2a11f0da5e7915cec5b88c60.wav"
+    },
     "decrease-1": {
       "text": "Baisse depuis la dernière fois : 1 point",
       "file": "female/4557341afea4add6681c21aaf8e1aee99ed9ee6a1b61e527121629c5c566b3de.wav"
@@ -601,6 +609,10 @@
     "decrease-46": {
       "text": "Baisse depuis la dernière fois : 46 points",
       "file": "female/659005da288dfc2699f21fb1eaeb07f7dbe98bca75f3e75a2ba9dd0f5d4f7104.wav"
+    },
+    "decrease-47": {
+      "text": "Baisse depuis la dernière fois : 47 points",
+      "file": "female/07e023bd02bea0aad1c1f44658f772034727067b253116a911e8c1fcba6e74a1.wav"
     }
   }
 }
