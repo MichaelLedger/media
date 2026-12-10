@@ -243,6 +243,82 @@
     "huáng": {
       "text": "黄",
       "file": "9360898ea11ede3eab6d3080ec739737e4bf7b6d38372336777266ca693ddfec.wav"
+    },
+    "shū": {
+      "text": "书",
+      "file": "c021d89bd88aee73486027058a3c2b095e1b23bf35a0a74de11bf6b712983269.wav"
+    },
+    "kāi": {
+      "text": "开",
+      "file": "15af17d4eb29bb51df774d2df34b211250b38ff45157457cde045d1f8643516b.wav"
+    },
+    "guān": {
+      "text": "关",
+      "file": "e602f09ee1c15236b94c45107a62299717692b5a477384cb697e4949f9904492.wav"
+    },
+    "lái": {
+      "text": "来",
+      "file": "638ec50a1eef22c1b12a6bc497043fc57a3a29ad0b3d263185555a50235e0563.wav"
+    },
+    "qù": {
+      "text": "去",
+      "file": "63b790b9816456d21b32ba2a22c0bccab258393b241be82f6f5540dc6943e655.wav"
+    },
+    "zǒu": {
+      "text": "走",
+      "file": "cda96705acab5659988b2616ab11e1d1ee355b419d17743125fc63ae999e80b5.wav"
+    },
+    "pǎo": {
+      "text": "跑",
+      "file": "67481fb7b9f15850b2266b3a76ecf25e950ef7d9349d61db7d45dad99d21d660.wav"
+    },
+    "tīng": {
+      "text": "听",
+      "file": "21b8cf772174725ce67f135e95bc86ab38c77b6d60c0518c070ca028bc143457.wav"
+    },
+    "hǎo": {
+      "text": "好",
+      "file": "156b936919bf1d29bc79513befea168ed9e651b1c18831c335274336785b3134.wav"
+    },
+    "ér": {
+      "text": "儿",
+      "file": "ecbf50c214b7bcda8a862c8a0d2aff0597d91973c167a290df97694bd0caaa9c.wav"
+    },
+    "nǚ": {
+      "text": "女",
+      "file": "cd7298485ad679e971502f1ec3224240ae7ef1f4f4105139c0222693bb818809.wav"
+    },
+    "zi": {
+      "text": "子",
+      "file": "6df02ca00ca286292ef650571e7fcb42fa67963db8159a3dbcb772128a57c805.wav"
+    },
+    "yǒu": {
+      "text": "友",
+      "file": "d7393e8fbd926d964c70fd24eb8b93cf10c733008891f43f17aaae3d7a25eb17.wav"
+    },
+    "jiā": {
+      "text": "家",
+      "file": "8354085062f36421e0620e405a162d1bc7c6cfc9bb7e92673d21d93a82cda794.wav"
+    },
+    "xiàng": {
+      "text": "项",
+      "file": "9cec2fc88d3eb418b898a9e0c3b722ffba79d8c31b9da280c750246339536d45.wav"
+    },
+    "zé": {
+      "text": "泽",
+      "file": "4f31db152036a4618dfe36836b7974aa34ba973a6f486fd9533f52c8230a9a32.wav"
+    },
+    "hú": {
+      "text": "胡",
+      "file": "d75d96edcb375e15db9b03039a464165658dc78524883dfbf7a068e1a7727576.wav"
+    },
+    "jié": {
+      "text": "杰",
+      "file": "f5e0bc0a96808ae334bf6ff237272b8885631f8ca5e59d81c0826adcc924ae8c.wav"
+    },
+    "chéng": {
+      "text": "成",
+      "file": "e2393f5f8c180bcd5942a29afe19d676a3b111bdf666de4b9507e5db05e4ee97.wav"
     }
   }
 }
