@@ -45,6 +45,10 @@
     "decrease": {
       "text": "Baisse depuis la dernière fois :",
       "file": "female/b2dc971f4895ca1f298f3f72fa80f67a6a2100532dfc3e74898b93ab12fdb8cd.wav"
+    },
+    "score-0": {
+      "text": "0 point",
+      "file": "female/197ce2aa4097f9136e4d8269123cd8427da47ccd30bb34f29ef5b7f90a756363.wav"
     }
   }
 }
