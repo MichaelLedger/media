@@ -1,8 +1,7 @@
 {
   "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
   "voices": [
-    "female",
-    "male"
+    "female"
   ],
   "entries": {
     "进步很大，继续加油！": {
@@ -12,6 +11,14 @@
     "别灰心，再练一次会更好！": {
       "text": "别灰心，再练一次会更好！",
       "file": "f141df88b7abf2e1e22439cd56254e57f896f98d558dfb6058631cf1e8dc7e61.wav"
+    },
+    "太棒了，写得真漂亮！": {
+      "text": "太棒了，写得真漂亮！",
+      "file": "89a8e0ff003955fb9ad32f5a57cc99107f9d4fcd9c0665e0ea29e01a79d37c96.wav"
+    },
+    "跟着笔顺慢慢写，你能行！": {
+      "text": "跟着笔顺慢慢写，你能行！",
+      "file": "8f328b31971ce4fa47219803faebaaedefb3caafe299325980755d2ac058f6d1.wav"
     }
   }
 }
