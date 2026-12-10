@@ -21,6 +21,14 @@
     "Follow stroke order slowly, you can do it!": {
       "text": "Follow stroke order slowly, you can do it!",
       "file": "female/2bc4c070ce15ae756673bf6ab029a11bbce89e8b97cdd589789ac6b9d361597f.wav"
+    },
+    "Good job, keep going!": {
+      "text": "Good job, keep going!",
+      "file": "female/774238b56f957f6c7ab965ffdf236befa848eebb24f54c23bb07a8fa02dc1258.wav"
+    },
+    "Practice more to improve!": {
+      "text": "Practice more to improve!",
+      "file": "female/4cfea2adadbf6b35f3e995a10f8a4e485b4a602518e933f07fe47171b691c415.wav"
     }
   }
 }
