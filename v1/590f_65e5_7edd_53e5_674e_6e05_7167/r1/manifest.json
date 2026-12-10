@@ -1,0 +1,174 @@
+{
+  "readings": [
+    {
+      "text": "夏日绝句",
+      "pinyin": [
+        "xia4",
+        "ri4",
+        "jue2",
+        "ju4"
+      ]
+    },
+    {
+      "text": "宋李清照",
+      "pinyin": [
+        "song4",
+        "li3",
+        "qing1",
+        "zhao4"
+      ]
+    },
+    {
+      "text": "生当作人杰",
+      "pinyin": [
+        "sheng1",
+        "dang1",
+        "zuo4",
+        "ren2",
+        "jie2"
+      ]
+    },
+    {
+      "text": "死亦为鬼雄",
+      "pinyin": [
+        "si3",
+        "yi4",
+        "wei4",
+        "gui3",
+        "xiong2"
+      ]
+    },
+    {
+      "text": "至今思项羽",
+      "pinyin": [
+        "zhi4",
+        "jin1",
+        "si1",
+        "xiang4",
+        "yu3"
+      ]
+    },
+    {
+      "text": "不肯过江东",
+      "pinyin": [
+        "bu4",
+        "ken3",
+        "guo4",
+        "jiang1",
+        "dong1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-e8d6ab0b8dee.wav",
+        "sha256": "e8d6ab0b8deef874a9207e5925a0971245f5e49d0fa2ffd2c407037c96795e30",
+        "starts": [
+          0.2,
+          0.48,
+          0.7,
+          1.0,
+          2.44,
+          3.44,
+          3.74,
+          4.08,
+          5.74,
+          6.26,
+          6.6,
+          6.88,
+          7.24,
+          8.38,
+          8.86,
+          9.36,
+          9.76,
+          10.14,
+          11.6,
+          12.0,
+          12.5,
+          12.88,
+          13.26,
+          14.16,
+          14.56,
+          15.02,
+          15.44,
+          15.94
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-1a792dc66f6e.wav",
+        "sha256": "1a792dc66f6e793fa8fba021a9ca7c7179c14a1c9fd679f555a4ed67dfdeb78b",
+        "text": "诗人赞赏人在生死关头也能守住气节。她想起项羽兵败后不肯渡江的选择，用寥寥几句写出自己敬重的骨气。",
+        "starts": [
+          1.1,
+          1.28,
+          1.52,
+          1.76,
+          1.94,
+          2.14,
+          2.32,
+          2.58,
+          2.72,
+          2.94,
+          3.12,
+          3.24,
+          3.42,
+          3.58,
+          3.78,
+          4.02,
+          4.92,
+          5.06,
+          5.26,
+          5.38,
+          5.58,
+          5.72,
+          5.88,
+          6.1,
+          6.34,
+          6.48,
+          6.64,
+          6.8,
+          6.96,
+          7.04,
+          7.28,
+          7.82,
+          7.94,
+          8.1,
+          8.32,
+          8.5,
+          8.66,
+          8.84,
+          9.02,
+          9.14,
+          9.3,
+          9.56,
+          9.72,
+          9.86,
+          10.14
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-d973131fc3b0.wav",
+        "sha256": "d973131fc3b078c69b16fc217aabbbadc1009b38f06db9620b98835c70c1e9e1",
+        "text": "李清照号易安居士，是宋代词人。她善于把日常生活里的小动作写进词里：《如梦令》写游船误入荷花深处，惊飞了水鸟。后来她经历战乱与离别，笔下也多了对故乡和亲人的思念。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人赞赏人在生死关头也能守住气节。她想起项羽兵败后不肯渡江的选择，用寥寥几句写出自己敬重的骨气。",
+    "source": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=15",
+    "sourceName": "湖南女子学院"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李清照",
+    "text": "李清照号易安居士，是宋代词人。她善于把日常生活里的小动作写进词里：《如梦令》写游船误入荷花深处，惊飞了水鸟。后来她经历战乱与离别，笔下也多了对故乡和亲人的思念。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=19713"
+  }
+}
