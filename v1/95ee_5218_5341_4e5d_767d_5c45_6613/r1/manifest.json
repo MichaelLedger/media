@@ -1,0 +1,167 @@
+{
+  "readings": [
+    {
+      "text": "问刘十九",
+      "pinyin": [
+        "wen4",
+        "liu2",
+        "shi2",
+        "jiu3"
+      ]
+    },
+    {
+      "text": "唐白居易",
+      "pinyin": [
+        "tang2",
+        "bai2",
+        "ju1",
+        "yi4"
+      ]
+    },
+    {
+      "text": "绿蚁新醅酒",
+      "pinyin": [
+        "lü4",
+        "yi3",
+        "xin1",
+        "pei1",
+        "jiu3"
+      ]
+    },
+    {
+      "text": "红泥小火炉",
+      "pinyin": [
+        "hong2",
+        "ni2",
+        "xiao3",
+        "huo3",
+        "lu2"
+      ]
+    },
+    {
+      "text": "晚来天欲雪",
+      "pinyin": [
+        "wan3",
+        "lai2",
+        "tian1",
+        "yu4",
+        "xue3"
+      ]
+    },
+    {
+      "text": "能饮一杯无",
+      "pinyin": [
+        "neng2",
+        "yin3",
+        "yi4",
+        "bei1",
+        "wu2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-95044407bfbb.wav",
+        "sha256": "95044407bfbb7c0c8a907e62d13e18cb8c9cf995f64bf31b12f178a471eb088d",
+        "starts": [
+          0.02,
+          0.2,
+          0.46,
+          0.68,
+          1.86,
+          2.94,
+          3.24,
+          3.58,
+          4.54,
+          4.82,
+          5.1,
+          5.42,
+          5.76,
+          6.68,
+          6.96,
+          7.28,
+          7.62,
+          7.88,
+          9.02,
+          9.32,
+          9.68,
+          10.02,
+          10.34,
+          11.26,
+          11.6,
+          11.94,
+          12.18,
+          12.48
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-a35edd0651b7.wav",
+        "sha256": "a35edd0651b7dfd846f723889f13adfc960e78994e20491ed280d7101286d298",
+        "text": "新酿的酒浮起绿色泡沫，小火炉烧得正暖。傍晚眼看要下雪了，诗人问朋友，愿意过来喝一杯吗？",
+        "starts": [
+          1.08,
+          1.32,
+          1.52,
+          1.72,
+          2.1,
+          2.36,
+          2.52,
+          2.78,
+          3.02,
+          3.28,
+          4.14,
+          4.46,
+          4.66,
+          4.9,
+          5.12,
+          5.26,
+          5.58,
+          6.26,
+          6.52,
+          6.78,
+          7.04,
+          7.24,
+          7.44,
+          7.72,
+          8.02,
+          8.64,
+          8.78,
+          8.92,
+          9.12,
+          9.48,
+          10.06,
+          10.24,
+          10.42,
+          10.56,
+          10.76,
+          10.94,
+          11.04,
+          11.22
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-7a140a7330c7.wav",
+        "sha256": "7a140a7330c7f93cefb3816a9fd4fc4cbc06eac980a11aad81f261dc1f5866f9",
+        "text": "白居易字乐天，是唐代诗人。他常用浅近的语言写生活里的事。读他的诗，有时像听朋友说话，一炉火、一杯新酒就把客人请到了眼前。"
+      }
+    }
+  },
+  "note": {
+    "text": "新酿的酒浮起绿色泡沫，小火炉烧得正暖。傍晚眼看要下雪了，诗人问朋友，愿意过来喝一杯吗？",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "白居易",
+    "text": "白居易字乐天，是唐代诗人。他常用浅近的语言写生活里的事。读他的诗，有时像听朋友说话，一炉火、一杯新酒就把客人请到了眼前。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32227"
+  }
+}
