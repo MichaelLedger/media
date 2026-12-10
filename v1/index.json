@@ -37,6 +37,10 @@
     "Progrès, beau travail !": {
       "text": "Progrès, beau travail !",
       "file": "female/24794b4a676a7039aa34b18408662acf9b0c55599a6249c9e20f89be426a9bfd.wav"
+    },
+    "increase": {
+      "text": "Progression depuis la dernière fois :",
+      "file": "female/e20a548f23fa36bc8d5ba48237ec3ee4d4f00087841d3614f81749e3c6c1b47e.wav"
     }
   }
 }
