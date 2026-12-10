@@ -8,6 +8,10 @@
       "text": "你",
       "file": "b535ea9d73d4102c6926ec96ccbca363bf5079e6261e7b0bfd78baafa1a5df07.wav"
     },
+    "wǒ": {
+      "text": "我",
+      "file": "2b1edde5803e2d6f3a966f9d27502fd20f64105763895402a9f97825b205a082.wav"
+    },
     "tā": {
       "text": "他",
       "file": "f37ec29b47efa8f6031c7cce801b9645ca3a805e3a6ebd0f9630a8c1a43e71e9.wav"
@@ -84,6 +88,10 @@
       "text": "中",
       "file": "67e4e6a097dae8ebb24cd66701fde418f061a223bc3b469e5e4c9efae788e72d.wav"
     },
+    "kǒu": {
+      "text": "口",
+      "file": "02daa01a00ba70e3e9f60d5f24afadce65d5b3b6ad0cb9782f5a31d3d10dc7a2.wav"
+    },
     "ěr": {
       "text": "耳",
       "file": "9678770aed216e785f7e941b94ea6b6a7eb1d942f66e561d831db1894e3a53b2.wav"
@@ -91,6 +99,42 @@
     "mù": {
       "text": "目",
       "file": "24399f8e29349e44e4562f212cc15ee53d67c3eca37e2106eb03ee7f0a0352c2.wav"
+    },
+    "shǒu": {
+      "text": "手",
+      "file": "68f20abd9ad27f69ac09bcc9fec85f59b68fb9ffb435edb5beee4dd26d7d5d5e.wav"
+    },
+    "zú": {
+      "text": "足",
+      "file": "89b25f41095a2d6aa7b75080b0a1cadf5dec4ee711e1c27c78444371abbe47eb.wav"
+    },
+    "tóu": {
+      "text": "头",
+      "file": "65e33c57ba8de499431885cb6d0ef22e554118ad8336626faf80ecf378f6a338.wav"
+    },
+    "rì": {
+      "text": "日",
+      "file": "8bb59b64440efdd8afe5985872b16e8e2b9e113ed2a6072c8d26f15ed5e8a159.wav"
+    },
+    "yuè": {
+      "text": "月",
+      "file": "2e3621863ceb68be5bf5dca96032247b4b250508562c460d5aed984fb5101d95.wav"
+    },
+    "shuǐ": {
+      "text": "水",
+      "file": "20c5bb55e30270388a21ad097a8647f64086876e1769c002e7c2abe46f76c968.wav"
+    },
+    "tǔ": {
+      "text": "土",
+      "file": "fb5fd135dad92d50b2293b53d7644ad4798bbc0fb68a278ec6cce7606e7c782e.wav"
+    },
+    "shān": {
+      "text": "山",
+      "file": "fa89df9abf8465c21d324649906e5513fda00c5aaa994fa972a05375ec10e9e4.wav"
+    },
+    "tián": {
+      "text": "田",
+      "file": "16e6e7372e8f48f7f1ad49326fdf1c08473f1dea0b38e659c199994e5107924a.wav"
     }
   }
 }
