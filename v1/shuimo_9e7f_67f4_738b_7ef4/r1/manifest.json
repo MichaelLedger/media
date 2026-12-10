@@ -1,0 +1,161 @@
+{
+  "readings": [
+    {
+      "text": "鹿柴",
+      "pinyin": [
+        "lu4",
+        "zhai4"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "空山不见人但闻人语响",
+      "pinyin": [
+        "kong1",
+        "shan1",
+        "bu2",
+        "jian4",
+        "ren2",
+        "dan4",
+        "wen2",
+        "ren2",
+        "yu3",
+        "xiang3"
+      ]
+    },
+    {
+      "text": "返影入深林复照青苔上",
+      "pinyin": [
+        "fan3",
+        "ying3",
+        "ru4",
+        "shen1",
+        "lin2",
+        "fu4",
+        "zhao4",
+        "qing1",
+        "tai2",
+        "shang4"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-b01681a3cc80.wav",
+        "sha256": "b01681a3cc8097b7a70d01444af8005bdfaf1aa86ab47af8266afe563b842014",
+        "starts": [
+          0.08,
+          0.5,
+          1.42,
+          2.2,
+          2.64,
+          3.96,
+          4.38,
+          4.88,
+          5.22,
+          5.6,
+          7.06,
+          7.42,
+          7.98,
+          8.5,
+          8.9,
+          12.12,
+          12.66,
+          13.66,
+          14.38,
+          15.12,
+          17.58,
+          18.08,
+          19.18,
+          20.0,
+          20.98
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-8b6818f28092.wav",
+        "sha256": "8b6818f280922df91aa3fab7ac8aaa29f716dabc425037025dc3c805780ae705",
+        "text": "空山里看不见人，只听见说话声回荡。傍晚的一束阳光照进深林，落在青苔上。声音和光线让山林的幽静变得格外可感。",
+        "starts": [
+          0.5,
+          0.86,
+          1.14,
+          1.46,
+          1.7,
+          1.88,
+          2.1,
+          2.54,
+          2.7,
+          2.88,
+          3.08,
+          3.28,
+          3.46,
+          3.66,
+          3.86,
+          4.44,
+          4.6,
+          4.76,
+          4.86,
+          5.04,
+          5.18,
+          5.38,
+          5.62,
+          5.78,
+          5.96,
+          6.14,
+          6.54,
+          6.7,
+          6.86,
+          7.06,
+          7.24,
+          7.76,
+          7.94,
+          8.1,
+          8.26,
+          8.46,
+          8.62,
+          8.8,
+          8.96,
+          9.1,
+          9.2,
+          9.4,
+          9.58,
+          9.7,
+          9.82,
+          9.98,
+          10.16,
+          10.32
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-507abd054fac.wav",
+        "sha256": "507abd054fac86fff5fafa7a92097515701082094f071a87afea9587b5204632",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "空山里看不见人，只听见说话声回荡。傍晚的一束阳光照进深林，落在青苔上。声音和光线让山林的幽静变得格外可感。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
