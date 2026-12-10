@@ -37,6 +37,10 @@
     "늘었어요, 잘했어요!": {
       "text": "늘었어요, 잘했어요!",
       "file": "female/3fb1d4376377afa4d9a048e956e6eff532012aa89c52c94e840f4ac12a640a53.wav"
+    },
+    "increase": {
+      "text": "지난번보다 오른 점수는",
+      "file": "female/e20a548f23fa36bc8d5ba48237ec3ee4d4f00087841d3614f81749e3c6c1b47e.wav"
     }
   }
 }
