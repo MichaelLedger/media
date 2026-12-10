@@ -33,6 +33,10 @@
     "Gleiche Punktzahl wie beim letzten Mal": {
       "text": "Gleiche Punktzahl wie beim letzten Mal",
       "file": "female/9a5c2cf76696f9370c870594f9456a62d1c76d49439cd1c8ae932d5e46a4dde8.wav"
+    },
+    "Fortschritt, gut gemacht!": {
+      "text": "Fortschritt, gut gemacht!",
+      "file": "female/9af1cf8bc5b1bcd80d6aa3f291e3b3f941791fa021a1aa5fd071f6592018de9c.wav"
     }
   }
 }
