@@ -37,6 +37,10 @@
     "Fortschritt, gut gemacht!": {
       "text": "Fortschritt, gut gemacht!",
       "file": "female/9af1cf8bc5b1bcd80d6aa3f291e3b3f941791fa021a1aa5fd071f6592018de9c.wav"
+    },
+    "increase": {
+      "text": "Verbesserung gegenüber dem letzten Mal:",
+      "file": "female/e20a548f23fa36bc8d5ba48237ec3ee4d4f00087841d3614f81749e3c6c1b47e.wav"
     }
   }
 }
