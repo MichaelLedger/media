@@ -1927,6 +1927,70 @@
     "cuī": {
       "text": "催",
       "file": "eb9b6471ce3f8a42a971fe29b21b76131c26a27dd6d834e8f42412090f58ea7f.wav"
+    },
+    "quē": {
+      "text": "缺",
+      "file": "08e08fccdcd3e53b0369ca8e01afc55904202062ed51d337f4c6ea193a56c112.wav"
+    },
+    "chún": {
+      "text": "纯",
+      "file": "f70330dc87343310d21ae8b7a32d889c9e9b0f415a48105e254bda300bb327d0.wav"
+    },
+    "pén": {
+      "text": "盆",
+      "file": "59feeb7a1f9e13586aea4e41961013708b3de50e7b4473185622218d8012b901.wav"
+    },
+    "chēng": {
+      "text": "称",
+      "file": "bd5626807230b626533455ac2bdaa02ee31a55c28bea85a807100b1e52616105.wav"
+    },
+    "méng": {
+      "text": "蒙",
+      "file": "c88bdf9bf4c1c119fa3ac18ad1cca6a80818c0fb7299948dda1f0ef9c0d2c5ab.wav"
+    },
+    "bǐng": {
+      "text": "柄",
+      "file": "1fb3ed86f6a83122cd0fba1de754abdee65607edafdf4e738afa2878b91234ff.wav"
+    },
+    "zhái": {
+      "text": "宅",
+      "file": "2deb9eeb07a51368fef20449c0f7df5384c64214a34ba45fe26cd040439a9320.wav"
+    },
+    "sōu": {
+      "text": "搜",
+      "file": "a70928d36017f70cb3ceba3197532366b5f907898aeff2094182753dc17d7ed6.wav"
+    },
+    "pāo": {
+      "text": "抛",
+      "file": "1addc6dd6b5fc84a17c1f0b86b61bac7ceffa4b5702b87d0002e61b4d58aee86.wav"
+    },
+    "kù": {
+      "text": "酷",
+      "file": "47878dc641042529977bcf317569ded571dbb62e3b144be350df2b43048c95c7.wav"
+    },
+    "chāi": {
+      "text": "拆",
+      "file": "625df61b5ee9cc2f9b0716d238e3cec0ffa9c23c4f26270e84b867ddead649f5.wav"
+    },
+    "fá": {
+      "text": "伐",
+      "file": "0b7bebd59c0b312d99b6dac0adc309e313a8061eb09399a51674bc3ec3b1094a.wav"
+    },
+    "dūn": {
+      "text": "蹲",
+      "file": "8ff2efcba130e5e5ccb7cf294b13ecfc2a762a977527097eb56a7afbd730ef6f.wav"
+    },
+    "gé": {
+      "text": "格",
+      "file": "89aa6089e5965d8a8f5d2c1d8ad88b3eae0db2d4d7f90395f3bd0b6c157a8a99.wav"
+    },
+    "pì": {
+      "text": "辟",
+      "file": "9f6a5d2d2e76203ee4246a2d828d7310395bf8a1f32ee30d8654f10a7571252c.wav"
+    },
+    "tún": {
+      "text": "屯",
+      "file": "2690f09ccd31f6cf8302110ad3630a5457237c37568cd26e8b8f234f82e22c38.wav"
     }
   }
 }
