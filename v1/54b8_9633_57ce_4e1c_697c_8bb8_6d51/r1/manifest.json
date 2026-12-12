@@ -1,0 +1,257 @@
+{
+  "readings": [
+    {
+      "text": "咸阳城东楼",
+      "pinyin": [
+        "xian2",
+        "yang2",
+        "cheng2",
+        "dong1",
+        "lou2"
+      ]
+    },
+    {
+      "text": "唐许浑",
+      "pinyin": [
+        "tang2",
+        "xu3",
+        "hun2"
+      ]
+    },
+    {
+      "text": "一上高城万里愁蒹葭杨柳似汀洲",
+      "pinyin": [
+        "yi2",
+        "shang4",
+        "gao1",
+        "cheng2",
+        "wan4",
+        "li3",
+        "chou2",
+        "jian1",
+        "jia1",
+        "yang2",
+        "liu3",
+        "si4",
+        "ting1",
+        "zhou1"
+      ]
+    },
+    {
+      "text": "溪云初起日沉阁山雨欲来风满楼",
+      "pinyin": [
+        "xi1",
+        "yun2",
+        "chu1",
+        "qi3",
+        "ri4",
+        "chen2",
+        "ge2",
+        "shan1",
+        "yu3",
+        "yu4",
+        "lai2",
+        "feng1",
+        "man3",
+        "lou2"
+      ]
+    },
+    {
+      "text": "鸟下绿芜秦苑夕蝉鸣黄叶汉宫秋",
+      "pinyin": [
+        "niao3",
+        "xia4",
+        "lü4",
+        "wu2",
+        "qin2",
+        "yuan4",
+        "xi1",
+        "chan2",
+        "ming2",
+        "huang2",
+        "ye4",
+        "han4",
+        "gong1",
+        "qiu1"
+      ]
+    },
+    {
+      "text": "行人莫问当年事故国东来渭水流",
+      "pinyin": [
+        "xing2",
+        "ren2",
+        "mo4",
+        "wen4",
+        "dang1",
+        "nian2",
+        "shi4",
+        "gu4",
+        "guo2",
+        "dong1",
+        "lai2",
+        "wei4",
+        "shui3",
+        "liu2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-b61ffb37e0c0.wav",
+        "sha256": "b61ffb37e0c0c3f392f22feb255340a7dceb75d10d9093db0a7610e267d4afd6",
+        "starts": [
+          0.1,
+          0.38,
+          0.72,
+          1.14,
+          1.48,
+          2.22,
+          2.94,
+          3.3,
+          4.42,
+          4.6,
+          4.86,
+          5.08,
+          5.28,
+          5.52,
+          5.78,
+          6.64,
+          6.96,
+          7.26,
+          7.54,
+          8.14,
+          8.6,
+          9.1,
+          10.3,
+          10.54,
+          10.74,
+          11.08,
+          11.52,
+          11.82,
+          12.14,
+          13.6,
+          14.0,
+          14.02,
+          14.58,
+          15.6,
+          16.14,
+          16.82,
+          18.64,
+          19.08,
+          19.36,
+          19.6,
+          20.1,
+          20.68,
+          21.22,
+          22.62,
+          23.02,
+          23.46,
+          23.78,
+          24.78,
+          25.82,
+          26.76,
+          28.62,
+          28.94,
+          29.16,
+          29.48,
+          30.02,
+          30.48,
+          30.94,
+          32.0,
+          32.46,
+          32.82,
+          33.18,
+          34.2,
+          35.1,
+          36.0
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-7c043ee03d0f.wav",
+        "sha256": "7c043ee03d0f603c53a45f3cb8628957e0e038fdf20fa3b0a048a29bd9df7499",
+        "text": "诗人登上城楼，暮色中溪云涌起，山雨未到，风已吹满楼头。秦汉宫苑早已荒芜，只有渭水依旧向东，眼前的风景牵动了怀古之愁。",
+        "starts": [
+          1.78,
+          1.96,
+          2.24,
+          2.42,
+          2.62,
+          2.84,
+          3.38,
+          3.62,
+          3.8,
+          4.04,
+          4.26,
+          4.46,
+          4.78,
+          5.82,
+          6.06,
+          6.22,
+          6.46,
+          7.06,
+          7.22,
+          7.42,
+          7.6,
+          7.8,
+          8.0,
+          8.68,
+          8.88,
+          9.1,
+          9.3,
+          9.6,
+          9.86,
+          10.08,
+          10.3,
+          10.8,
+          10.92,
+          11.08,
+          11.38,
+          11.68,
+          11.9,
+          12.12,
+          12.34,
+          12.86,
+          13.06,
+          13.24,
+          13.38,
+          13.62,
+          13.88,
+          14.1,
+          14.22,
+          14.38,
+          14.6,
+          14.78,
+          14.96
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-e2e7c7c1c7b7.wav",
+        "sha256": "e2e7c7c1c7b77561198e7b9354d0b0229376816fd63a2490fb81cccdc769c889",
+        "text": "许浑是晚唐诗人，擅长写景怀古。他登上咸阳城楼，把风、云、鸟鸣和旧日宫苑放在一起，让人感觉到风雨将至，也想到历史的变迁。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人登上城楼，暮色中溪云涌起，山雨未到，风已吹满楼头。秦汉宫苑早已荒芜，只有渭水依旧向东，眼前的风景牵动了怀古之愁。",
+    "source": "https://hlxc.lynu.edu.cn/heluomingren/756.html",
+    "sourceName": "洛阳师范学院"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v3.ykt.cbern.com.cn/65/document/69ec38b3e3da416ab984ffd76cdec58e/pdf.pdf#page=155",
+    "explanationSource": "https://hlxc.lynu.edu.cn/heluomingren/756.html"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "许浑",
+    "text": "许浑是晚唐诗人，擅长写景怀古。他登上咸阳城楼，把风、云、鸟鸣和旧日宫苑放在一起，让人感觉到风雨将至，也想到历史的变迁。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=92743"
+  }
+}
