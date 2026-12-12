@@ -339,6 +339,62 @@
     "zuò": {
       "text": "坐",
       "file": "542cb39163796d07a57f4d0eea9a338ec864624336d88d51bf16797eb1b6d469.wav"
+    },
+    "duì": {
+      "text": "对",
+      "file": "874dcc3e4f42a7afd0de7ae579f56b7c7b8d1675742c876b592d0a908b90e02b.wav"
+    },
+    "bù": {
+      "text": "不",
+      "file": "24b7d37580afa4c9b5180269d09df96e490e783c7ce568f62992e137f7fbf6e0.wav"
+    },
+    "huà": {
+      "text": "画",
+      "file": "34abe3bbd5b8bac76c80882abbec9ff3fd98b8516a8aee20d16e3cb3229dfed2.wav"
+    },
+    "dǎ": {
+      "text": "打",
+      "file": "8695dc0393b2cbf5794203f98f8613448569c16af808001c0d4c2c60cdd48fc7.wav"
+    },
+    "qí": {
+      "text": "棋",
+      "file": "cfc764a8b7cf4f8ea14b2d31f258cefd32a09af95a68d56ae2a1625337f07f48.wav"
+    },
+    "jī": {
+      "text": "鸡",
+      "file": "416ae05fea5d69b673053f7a87682b1fafea834b5a6731b1b2f94a296c90aeb5.wav"
+    },
+    "zhǐ": {
+      "text": "纸",
+      "file": "b3943d4b676b714c38d2609531cbe3ec7801f0ca686be392f73bf962da4897c3.wav"
+    },
+    "wén": {
+      "text": "文",
+      "file": "90ca7ff472449b557a4d7c7649c7aeadf0cb2f8c6f92f4a2ef0dd3ef9c0e47c5.wav"
+    },
+    "xué": {
+      "text": "学",
+      "file": "55ebc90acfd4416e6e83d55aaad3eaf05e77d49aa45b61afa3358f95fd1f5cba.wav"
+    },
+    "xiào": {
+      "text": "校",
+      "file": "405fa523acd4ebbac04712d8340589220c79208723492f6d07e0589a0544027b.wav"
+    },
+    "wáng": {
+      "text": "王",
+      "file": "317f84af1fefc089b038caee0139b09cbce75c54e65b8efd14369a6d2bd78bbb.wav"
+    },
+    "míng": {
+      "text": "明",
+      "file": "f23b1f58465207c168a9343687c6fac63ca7b02e5e0e762c3c877fcd3cf68184.wav"
+    },
+    "lì": {
+      "text": "力",
+      "file": "cb8344440c62a1c5994fdcba1d9d016f70740d5d3af1cb10975ef41f3ce0e266.wav"
+    },
+    "chén": {
+      "text": "尘",
+      "file": "b3996d6145afbceedae86c39db816fad573b81f6e6ada182b7d9572811cf2419.wav"
     }
   }
 }
