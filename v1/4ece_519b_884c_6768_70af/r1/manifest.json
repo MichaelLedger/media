@@ -1,0 +1,214 @@
+{
+  "readings": [
+    {
+      "text": "从军行",
+      "pinyin": [
+        "cong2",
+        "jun1",
+        "xing2"
+      ]
+    },
+    {
+      "text": "唐杨炯",
+      "pinyin": [
+        "tang2",
+        "yang2",
+        "jiong3"
+      ]
+    },
+    {
+      "text": "烽火照西京心中自不平",
+      "pinyin": [
+        "feng1",
+        "huo3",
+        "zhao4",
+        "xi1",
+        "jing1",
+        "xin1",
+        "zhong1",
+        "zi4",
+        "bu4",
+        "ping2"
+      ]
+    },
+    {
+      "text": "牙璋辞凤阙铁骑绕龙城",
+      "pinyin": [
+        "ya2",
+        "zhang1",
+        "ci2",
+        "feng4",
+        "que1",
+        "tie3",
+        "qi2",
+        "rao4",
+        "long2",
+        "cheng2"
+      ]
+    },
+    {
+      "text": "雪暗凋旗画风多杂鼓声",
+      "pinyin": [
+        "xue3",
+        "an4",
+        "diao1",
+        "qi2",
+        "hua4",
+        "feng1",
+        "duo1",
+        "za2",
+        "gu3",
+        "sheng1"
+      ]
+    },
+    {
+      "text": "宁为百夫长胜作一书生",
+      "pinyin": [
+        "ning4",
+        "wei2",
+        "bai3",
+        "fu1",
+        "zhang3",
+        "sheng4",
+        "zuo4",
+        "yi4",
+        "shu1",
+        "sheng1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-197cc6f092cf.wav",
+        "sha256": "197cc6f092cfe89de6c3845dec30d121b2b2ae4aa4d1bc2672cce9c64eb2883e",
+        "starts": [
+          0.12,
+          1.02,
+          1.56,
+          2.8,
+          3.84,
+          4.3,
+          5.64,
+          6.1,
+          6.68,
+          7.12,
+          7.5,
+          8.52,
+          8.9,
+          9.54,
+          9.96,
+          10.36,
+          11.94,
+          12.54,
+          13.32,
+          13.86,
+          14.34,
+          15.76,
+          16.24,
+          17.08,
+          17.64,
+          18.28,
+          19.74,
+          20.26,
+          20.86,
+          21.64,
+          22.24,
+          23.86,
+          24.58,
+          25.36,
+          26.0,
+          26.56,
+          29.92,
+          30.18,
+          30.42,
+          30.68,
+          30.92,
+          32.36,
+          32.94,
+          33.7,
+          34.38,
+          35.08
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-2de21842da30.wav",
+        "sha256": "2de21842da30acede4a2d026e0dcce0969cd5457eee51ecb486452d292875925",
+        "text": "边地烽火传到京城，书生也想从军。风雪遮暗军旗，鼓声和风声交织，他宁愿亲身守边，也不甘只在书斋里旁观。",
+        "starts": [
+          0.72,
+          1.06,
+          1.36,
+          1.72,
+          2.4,
+          2.68,
+          2.94,
+          3.26,
+          4.12,
+          4.38,
+          4.88,
+          5.12,
+          5.34,
+          5.64,
+          6.46,
+          6.74,
+          6.96,
+          7.12,
+          7.36,
+          7.62,
+          8.22,
+          8.48,
+          8.74,
+          8.94,
+          9.12,
+          9.3,
+          9.56,
+          10.14,
+          10.32,
+          10.52,
+          10.74,
+          10.92,
+          11.1,
+          11.34,
+          11.76,
+          11.9,
+          12.02,
+          12.24,
+          12.36,
+          12.56,
+          12.74,
+          12.86,
+          13.02,
+          13.3
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-e425e70715d4.wav",
+        "sha256": "e425e70715d4389a52ba55391136bb441e0a4766f75b388036c4017cd54299ca",
+        "text": "杨炯是初唐四杰之一。《从军行》写一位书生听到边地军情后想要从军，让风雪中的旗帜和鼓声表现出人物的志向。"
+      }
+    }
+  },
+  "note": {
+    "text": "边地烽火传到京城，书生也想从军。风雪遮暗军旗，鼓声和风声交织，他宁愿亲身守边，也不甘只在书斋里旁观。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=39",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://gdb.beijing.gov.cn/rf_rfwh/rf_qggb/202404/t20240418_3621458.html",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=39"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "杨炯",
+    "text": "杨炯是初唐四杰之一。《从军行》写一位书生听到边地军情后想要从军，让风雪中的旗帜和鼓声表现出人物的志向。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=31110"
+  }
+}
