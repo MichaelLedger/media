@@ -2652,6 +2652,14 @@
       "text": "摊",
       "file": "aefa8f59cdf50073b77d839fa923fba23790b9cfc9c5064265188f91636532e9.wav"
     },
+    "shuāi": {
+      "text": "摔",
+      "file": "bb0577adb8bf163087baeb69e46fb56b89e90d6c2ddf12270ff5905b9f852cad.wav"
+    },
+    "duān": {
+      "text": "端",
+      "file": "7643449156859a1c145d0077ddca9c656cdf314efba31f5e2428107aa7d0272c.wav"
+    },
     "biāo": {
       "text": "标",
       "file": "89e15b494b9a92bf2eaa17241ebf9fd3bebed93317670a9f751277442cdb1b7a.wav"
@@ -2667,6 +2675,10 @@
     "cuī": {
       "text": "催",
       "file": "eb9b6471ce3f8a42a971fe29b21b76131c26a27dd6d834e8f42412090f58ea7f.wav"
+    },
+    "pēn": {
+      "text": "喷",
+      "file": "8fe4d2b845acfef2358c8303c8fe5bc9956864fc0a8e1bd411b4596a499f8321.wav"
     },
     "quē": {
       "text": "缺",
@@ -2687,6 +2699,18 @@
     "méng": {
       "text": "蒙",
       "file": "c88bdf9bf4c1c119fa3ac18ad1cca6a80818c0fb7299948dda1f0ef9c0d2c5ab.wav"
+    },
+    "càn": {
+      "text": "灿",
+      "file": "7abae229fa36224fb6c07e13cfbeaed95cdd19756913aa4e9259471efa7385e0.wav"
+    },
+    "làn": {
+      "text": "烂",
+      "file": "2c3c2daa7f16f566579b12bd2bd2e36b4e712722c06c20d386aff97d547c587b.wav"
+    },
+    "hún": {
+      "text": "浑",
+      "file": "d94fc19b3c269feeb103257525b0bc4fd365020c3763658260ec19503f1133c9.wav"
     },
     "bǐng": {
       "text": "柄",
