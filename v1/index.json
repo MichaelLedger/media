@@ -880,6 +880,14 @@
       "text": "电",
       "file": "ac1397eb4ff7ba53f7905f32f498315d903d57cdb706676ff570a06a5e5859e0.wav"
     },
+    "yě": {
+      "text": "也",
+      "file": "7d79418b084f8a6e2e775ad9e35d967591dc4cb25219d801be12faf2421f0acc.wav"
+    },
+    "máo": {
+      "text": "毛",
+      "file": "3623f5672d2f6a9c1cb198e99e624dc06106d04394798b374af9fe52a158ea29.wav"
+    },
     "guǎng": {
       "text": "广",
       "file": "6b7ddd36e4eb4acd2555bb32bb51a52a1b15027f258855330448fa4a6772795a.wav"
@@ -916,6 +924,14 @@
       "text": "丁",
       "file": "98dd6c26330d037fa2f152ee0692efa07a054230160b051a942313f41a0bc196.wav"
     },
+    "suì": {
+      "text": "岁",
+      "file": "08e4defb82c3c1e48d658b0c67a2e7f891565ca148a6d1c889c59abe481e1d9e.wav"
+    },
+    "qīn": {
+      "text": "亲",
+      "file": "1b64a4b3ef5882d6b6dd88962f44264297fea3309fe4b1c395361cc972475f2b.wav"
+    },
     "xíng": {
       "text": "行",
       "file": "cb4dbb8fbe5ea66da62e460cf040b93d856f3eda0175084824055a2a58a51cf4.wav"
@@ -923,6 +939,18 @@
     "gǔ": {
       "text": "古",
       "file": "798d86b36790806f6857d6940d27407a2ebbec94ff006091425c9d1a3bd1f429.wav"
+    },
+    "rèn": {
+      "text": "认",
+      "file": "b0ff23b54578c38c10d8e04ad667c3bf7ebe08020b90f485d630ba61f0bccf06.wav"
+    },
+    "sǎo": {
+      "text": "扫",
+      "file": "b848ddc1d3115f1aecaa7f97a49249ccaf256cb0b5cbd2c36daba6e550c7d868.wav"
+    },
+    "zhēn": {
+      "text": "真",
+      "file": "48317fc697532fbd1083e5eecf943e4e489b55081e008a6f4c12437dc9728b6d.wav"
     },
     "fù": {
       "text": "父",
@@ -943,6 +971,10 @@
     "shōu": {
       "text": "收",
       "file": "32eaa31189ea8ee3939b669b662afab301dd28fc19cda55ff9380db25a36947e.wav"
+    },
+    "tài": {
+      "text": "太",
+      "file": "007904183083cac0c1e17950e4b3458b4c893bbc2f9f8544232bf6356dfa184c.wav"
     },
     "liàng": {
       "text": "亮",
@@ -2319,6 +2351,10 @@
     "shá": {
       "text": "啥",
       "file": "a1e9266ad5a82bdc9830a86d0d9c4501d892c5678dbe5de579b0d17efd3b4807.wav"
+    },
+    "piáo": {
+      "text": "嫖",
+      "file": "3211fc2cd24a136e2e7ce60c408928ec1c801e4e2968459c4b42acd170c632d0.wav"
     }
   }
 }
