@@ -2924,6 +2924,14 @@
       "text": "妙",
       "file": "39a48c98966cb1ecac91aa24d610b42e369385e3b60dc6adcf1add06b179083b.wav"
     },
+    "zhuì": {
+      "text": "坠",
+      "file": "b076b42bb499c7962600a4c19470d87768543594a17caf6128da04c008bec30e.wav"
+    },
+    "hèn": {
+      "text": "恨",
+      "file": "8ff6a37062da31fb599ef78243e1d4f45bfc9080c2bc46fa812ffcaee89b8541.wav"
+    },
     "zòu": {
       "text": "奏",
       "file": "5e76b16b7a548c9bb736f4f3db6179cf9819cce5a61ae79b5d7ed8e86c6d8bdd.wav"
@@ -2935,6 +2943,10 @@
     "xuàn": {
       "text": "渲",
       "file": "9f49150d2f9cdca37405448c05136edacb8eda541f6c3fa98d5fb419d08577b7.wav"
+    },
+    "zhē": {
+      "text": "遮",
+      "file": "17d643c67676eebfc0994028b6465d9ea9bf4252408d5b3c584eb4bdf9bf286a.wav"
     },
     "nuò": {
       "text": "诺",
