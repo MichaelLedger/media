@@ -1,0 +1,172 @@
+{
+  "readings": [
+    {
+      "text": "画",
+      "pinyin": [
+        "hua4"
+      ]
+    },
+    {
+      "text": "古代佚名",
+      "pinyin": [
+        "gu3",
+        "dai4",
+        "yi4",
+        "ming2"
+      ],
+      "spoken": "古代译名"
+    },
+    {
+      "text": "远看山有色",
+      "pinyin": [
+        "yuan3",
+        "kan4",
+        "shan1",
+        "you3",
+        "se4"
+      ]
+    },
+    {
+      "text": "近听水无声",
+      "pinyin": [
+        "jin4",
+        "ting1",
+        "shui3",
+        "wu2",
+        "sheng1"
+      ]
+    },
+    {
+      "text": "春去花还在",
+      "pinyin": [
+        "chun1",
+        "qu4",
+        "hua1",
+        "hai2",
+        "zai4"
+      ]
+    },
+    {
+      "text": "人来鸟不惊",
+      "pinyin": [
+        "ren2",
+        "lai2",
+        "niao3",
+        "bu4",
+        "jing1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-f589246fcf79.wav",
+        "sha256": "f589246fcf79331cb232f6cfe64448239a6ccb0ddc26780290b4ce84178eba97",
+        "starts": [
+          0.1,
+          1.06,
+          1.46,
+          2.2,
+          2.36,
+          4.14,
+          4.66,
+          5.36,
+          5.9,
+          6.4,
+          7.76,
+          8.38,
+          9.28,
+          9.88,
+          10.36,
+          11.92,
+          12.5,
+          13.14,
+          13.74,
+          14.34,
+          16.0,
+          16.68,
+          17.44,
+          18.34,
+          19.32
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-cf249f3cf413.wav",
+        "sha256": "cf249f3cf4132ce2700f6a3739b46708b24780238f0dee83824d0a2413784377",
+        "text": "远山有颜色，近水却听不见声响。春天过去花还开着，人走近了鸟也不飞。猜到了吗？眼前的山水原来在画里。",
+        "starts": [
+          1.2,
+          1.46,
+          1.68,
+          1.84,
+          2.16,
+          2.6,
+          2.82,
+          3.04,
+          3.26,
+          3.48,
+          3.58,
+          3.78,
+          4.04,
+          4.96,
+          5.16,
+          5.36,
+          5.58,
+          5.96,
+          6.1,
+          6.26,
+          6.48,
+          7.0,
+          7.2,
+          7.38,
+          7.6,
+          7.9,
+          8.14,
+          8.26,
+          8.46,
+          9.18,
+          9.32,
+          9.46,
+          9.54,
+          9.94,
+          10.12,
+          10.24,
+          10.38,
+          10.64,
+          10.88,
+          11.02,
+          11.18,
+          11.38,
+          11.58
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-02a307250fdb.wav",
+        "sha256": "02a307250fdbe2110e2e31d4c31d82f22a9dc4dc6993c78af3451639f6c0e1b0",
+        "text": "这首诗的作者没有留下姓名。"
+      }
+    }
+  },
+  "note": {
+    "text": "远山有颜色，近水却听不见声响。春天过去花还开着，人走近了鸟也不飞。猜到了吗？眼前的山水原来在画里。",
+    "source": "https://gz.people.com.cn/n2/2022/1117/c194831-40197918.html",
+    "sourceName": "gz.people.com.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.pep.com.cn/rjdt/rjdt/201803/t20180302_1922893.shtml",
+    "explanationSource": "https://gz.people.com.cn/n2/2022/1117/c194831-40197918.html"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "佚名",
+    "text": "这首诗的作者没有留下姓名。",
+    "sourceName": "人民教育出版社",
+    "source": "https://www.pep.com.cn/rjdt/rjdt/201803/t20180302_1922893.shtml"
+  }
+}
