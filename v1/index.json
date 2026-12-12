@@ -2039,6 +2039,58 @@
     "shuǎi": {
       "text": "甩",
       "file": "866b8aad9c53e947c28da288baf63e4db2599ed6032e58c5edecfb352a786ea1.wav"
+    },
+    "kǎi": {
+      "text": "凯",
+      "file": "c0897531c844a074875a011a1e6a9c3c537750dbe3b23291b546c48cdd97bba2.wav"
+    },
+    "kāng": {
+      "text": "康",
+      "file": "152a66c273f77fa70c078cfcf1b180a165771ab2dfca346281449ca5fa31d9ee.wav"
+    },
+    "rǎo": {
+      "text": "扰",
+      "file": "982e485492800c72e3e9ef3b76f133bc2f079516958fa2787b0d6172b4838d3a.wav"
+    },
+    "cán": {
+      "text": "蚕",
+      "file": "7a433114fca7a0baedc3e6a09e40ec920724446af2d6f62ebdc1afd83846e594.wav"
+    },
+    "sāng": {
+      "text": "桑",
+      "file": "c82d472b0e556abf424ffb4dc04caeeb4f780cafd7b7c9fe08e9f9ba40086f89.wav"
+    },
+    "xuān": {
+      "text": "宣",
+      "file": "79ba577c5468dcf39cd8228760788632a1ac24d2113639d62b681af34b51864b.wav"
+    },
+    "tāng": {
+      "text": "汤",
+      "file": "172ef0385d23f2337ffe5ff32a1c3ae8463815d0501421d3355ae97f92d3df8c.wav"
+    },
+    "guō": {
+      "text": "锅",
+      "file": "7c62b206863dbe00ea16ee698fd4a945cd5fe5eb9de4d0a819e040e1a272ac85.wav"
+    },
+    "shèn": {
+      "text": "甚",
+      "file": "d41d460f4387d15da1f05357cac366ea3ee571523ab2497f71e7dda6ee9d01b7.wav"
+    },
+    "hùn": {
+      "text": "混",
+      "file": "3f3d8a5b6b43ed8804b0de3b7a33b2a5305427095c0bc6a88c9e25cc86a39ae4.wav"
+    },
+    "miào": {
+      "text": "妙",
+      "file": "39a48c98966cb1ecac91aa24d610b42e369385e3b60dc6adcf1add06b179083b.wav"
+    },
+    "zòu": {
+      "text": "奏",
+      "file": "5e76b16b7a548c9bb736f4f3db6179cf9819cce5a61ae79b5d7ed8e86c6d8bdd.wav"
+    },
+    "niǔ": {
+      "text": "钮",
+      "file": "483aa8e38c44b5ea7a9e151d485c1e853a4a6eb6211f3c9cc9166848227b59cf.wav"
     }
   }
 }
