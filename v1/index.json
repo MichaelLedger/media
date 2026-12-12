@@ -2080,6 +2080,14 @@
       "text": "桩",
       "file": "aeebdefec8b63b047f9ff9c279c191e6e5aaf95dc076d986ff57fec56b7cb641.wav"
     },
+    "féi": {
+      "text": "肥",
+      "file": "6c6ce008b552d02c1e4bcdb3220b8956f767292417c684e7242e41265267f529.wav"
+    },
+    "tǎo": {
+      "text": "讨",
+      "file": "50d81f95c1f8bbf86f3dd24cff5290f427a696caaaf40826c7e0d49d78567d01.wav"
+    },
     "bīng": {
       "text": "冰",
       "file": "af6d4f2ab3ab063011ed57f4936aaba2fb409e753603fc5a121444fcfd06f91d.wav"
@@ -2087,6 +2095,10 @@
     "é": {
       "text": "鹅",
       "file": "4a99557e4033c3539de2eb65472017cad5f9557f7a0625a09f1c3f6e2ba69c4c.wav"
+    },
+    "chì": {
+      "text": "翅",
+      "file": "20afde5ab15e9e87aee361f4f15b8277014ad973a70a9a4aa866902ebaab953b.wav"
     },
     "bǎng": {
       "text": "膀",
@@ -2115,6 +2127,10 @@
     "kuā": {
       "text": "夸",
       "file": "5df623efa209a93b0928837f155fa908ab30e6db5db4172c0f604d09be3d715a.wav"
+    },
+    "zhāo": {
+      "text": "招",
+      "file": "105b7a59eb08bc45632c169be786ce15eb3a7df9b018370fa5cda546900f3b1f.wav"
     },
     "kǒng": {
       "text": "孔",
