@@ -184,6 +184,10 @@
       "text": "妈",
       "file": "d08ca6bdb02d16f6de7d5c8851814bfefd9a38c6226313f635d7405726c4fe1e.wav"
     },
+    "yé": {
+      "text": "爷",
+      "file": "5ab1e6ecd04cf2c4d5a034d6797121be230359d2f6b2e3cbaa6c2e034c0ec474.wav"
+    },
     "nǎi": {
       "text": "奶",
       "file": "7afa432f691dfac4212ae473246ee017865508b7c2d0a09a5e0a442a718713b7.wav"
@@ -191,6 +195,10 @@
     "gē": {
       "text": "哥",
       "file": "e2e79b2b3c28d210b70ed053300add603f18c7b5f3d297442a8ceaa7b1ab3190.wav"
+    },
+    "jiě": {
+      "text": "姐",
+      "file": "f7db0ef237ec976720d7ea748f77eece87454bddf3c043311c61d41c15d43646.wav"
     },
     "mèi": {
       "text": "妹",
@@ -216,6 +224,10 @@
       "text": "船",
       "file": "2e2d0ef32cecb4a651cdec0af1a3ec95880a98b1193c0e0b7435a9578632b5cd.wav"
     },
+    "dà": {
+      "text": "大",
+      "file": "62353b1245a5c9c6b85d42c743cc933b2b843c0ccfc57c5565392bc1e0c0d84b.wav"
+    },
     "xiǎo": {
       "text": "小",
       "file": "ceb89c282c00c2f73bd88d842fc13638366721d7354f419c997d6d11ebbc68d8.wav"
@@ -232,6 +244,10 @@
       "text": "短",
       "file": "a1fb795d95df86282fbefbb23db05bf371a240b0e2e9fbb39ce8d65ad977555e.wav"
     },
+    "bái": {
+      "text": "白",
+      "file": "b6c5d5ae6e37d7603ce5808b7cf8635927609f53c21af145d6e7d4cbb5d911f9.wav"
+    },
     "hóng": {
       "text": "红",
       "file": "93debfc953263705e361b64f37be4c031918d24ea9cfa70dbcde1ac2c2b197f1.wav"
@@ -247,6 +263,10 @@
     "shū": {
       "text": "书",
       "file": "c021d89bd88aee73486027058a3c2b095e1b23bf35a0a74de11bf6b712983269.wav"
+    },
+    "běn": {
+      "text": "本",
+      "file": "d5d194d0abe208859aafda766f1a79a63207c479d72792167c269ff5ae49d22a.wav"
     },
     "kāi": {
       "text": "开",
