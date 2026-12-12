@@ -2836,6 +2836,14 @@
       "text": "甩",
       "file": "866b8aad9c53e947c28da288baf63e4db2599ed6032e58c5edecfb352a786ea1.wav"
     },
+    "guǐ": {
+      "text": "鬼",
+      "file": "a7bd71208b9476084b20a7f3ef9e2ba3ab8ee276f995a52ff12317a84d361648.wav"
+    },
+    "gǔn": {
+      "text": "滚",
+      "file": "82788160502094332506091d67fe5c5625cd098c2cc5c2ca667c375aab70c2ac.wav"
+    },
     "kǎi": {
       "text": "凯",
       "file": "c0897531c844a074875a011a1e6a9c3c537750dbe3b23291b546c48cdd97bba2.wav"
@@ -2844,9 +2852,17 @@
       "text": "康",
       "file": "152a66c273f77fa70c078cfcf1b180a165771ab2dfca346281449ca5fa31d9ee.wav"
     },
+    "xiáng": {
+      "text": "翔",
+      "file": "8bf088fd00bf8257ebda703a2cc0be8766138783f6f5c6cd388137919f4323cc.wav"
+    },
     "rǎo": {
       "text": "扰",
       "file": "982e485492800c72e3e9ef3b76f133bc2f079516958fa2787b0d6172b4838d3a.wav"
+    },
+    "sǒng": {
+      "text": "耸",
+      "file": "0141cf8d3161f6cf401bdb167794b5a00120f6f6ffb7863aa106d715b159c7a7.wav"
     },
     "cán": {
       "text": "蚕",
@@ -2859,6 +2875,14 @@
     "xuān": {
       "text": "宣",
       "file": "79ba577c5468dcf39cd8228760788632a1ac24d2113639d62b681af34b51864b.wav"
+    },
+    "gǎng": {
+      "text": "港",
+      "file": "06a5d6a2fdbe9c8e1c704a1eb2b89b4e14ddff5051b60f9419a73bcfb492a4da.wav"
+    },
+    "yǎ": {
+      "text": "哑",
+      "file": "5b246656f6108a9d1d9bcc094af3f5b2ea9af4b1274d37e2f346e119aedd1003.wav"
     },
     "tāng": {
       "text": "汤",
