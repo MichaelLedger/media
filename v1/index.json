@@ -1603,6 +1603,58 @@
     "shè": {
       "text": "社",
       "file": "b00e3fd794115789f6a63aad0bad04246b45ea99c4ce97c4a875219c6dc35521.wav"
+    },
+    "cáng": {
+      "text": "藏",
+      "file": "13fe9d7000174907587559205ccb8334efa8e39940d857b843bcddf61e72b922.wav"
+    },
+    "lǚ": {
+      "text": "旅",
+      "file": "797f3d5df0a570ff5bc5e07f8e8647b5a72fdff5c1003e76bc5af25235e2f73a.wav"
+    },
+    "pīn": {
+      "text": "拼",
+      "file": "8cbefc5f54757bae82f0178eb7783e54a2e8f3cf8af37dd104e1e3ba84db6d2c.wav"
+    },
+    "bēn": {
+      "text": "奔",
+      "file": "0102cf19efab827576ee19dca61af78fdfb9cfa2a94f370e9b1df4eb1596f03f.wav"
+    },
+    "cūn": {
+      "text": "村",
+      "file": "181ed828a3632e9d5c6bb6f9e6a4ed27e0ba808ddc6aba0555a39f88d34f888f.wav"
+    },
+    "mó": {
+      "text": "磨",
+      "file": "ee65b23ee96eee120792f827d6018d1c6adce484a739c85407fa1b89b95eaa18.wav"
+    },
+    "shàn": {
+      "text": "扇",
+      "file": "bf01ec5c13ece5541d215ea438d60af977874eae3711254adf475b7ea55f3f93.wav"
+    },
+    "shuǎng": {
+      "text": "爽",
+      "file": "fe8851573987e6d40694ac310b28c3c15d39dafe5ae158f2c074b8275b1cc01e.wav"
+    },
+    "luó": {
+      "text": "萝",
+      "file": "e45d164c9c9d969b030abd405164e5f33dc42b03db0892e8b69cd3bf79829cf0.wav"
+    },
+    "mèng": {
+      "text": "梦",
+      "file": "386e8bda98e1fe76ae3e554747a5cdf715d1dc4793d58267b1a56e7f9fc27180.wav"
+    },
+    "sū": {
+      "text": "苏",
+      "file": "2b800d26d314cd25947e2aaf4d47ff8dd7dce10530160676c874a64123b5fcc2.wav"
+    },
+    "qiáng": {
+      "text": "强",
+      "file": "597355a26d431e5e1afb8b2382cc363c31071b358c02f51e9cb5b14865cc4e40.wav"
+    },
+    "kūn": {
+      "text": "昆",
+      "file": "205c3479bb60f2c29de9eeec56f953cd90586aed39848c77932945116a8c10fc.wav"
     }
   }
 }
