@@ -2115,6 +2115,26 @@
     "kuí": {
       "text": "魁",
       "file": "84459b1bf172d9dd38d03bf8de9905e175dee4b203f78878dcc0915885c51aac.wav"
+    },
+    "tào": {
+      "text": "套",
+      "file": "0038e0f3018f3032e958747e2b7affd4b18ef2383fe28202fc102582eb15fce3.wav"
+    },
+    "kòu": {
+      "text": "寇",
+      "file": "bca08f443d8167ea554c1a5d68489e7e0b8398a8de07d35a8a5e5f6a1ebe6e7d.wav"
+    },
+    "pàng": {
+      "text": "胖",
+      "file": "df33859a045d92450d11080831f4139c2809903105603f0d0d39b10d0a8d91b0.wav"
+    },
+    "piē": {
+      "text": "撇",
+      "file": "f094307cc0f7d16ae04289dc5d6663db2e0ec86d796749ee2cfcf37e6f701cff.wav"
+    },
+    "nì": {
+      "text": "逆",
+      "file": "8bf454ba927e3a402ea54d5bdf260e03f2e5333b858c28389bbb796229a2467e.wav"
     }
   }
 }
