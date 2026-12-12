@@ -963,6 +963,62 @@
     "yóu": {
       "text": "尤",
       "file": "e5df3958b7a02c37de94a393afa81010fe99808bed65d762c70f8bfdc249767c.wav"
+    },
+    "jiǎ": {
+      "text": "甲",
+      "file": "8a96aeab036dabeb929b91c18d1048b9ab5d9c3322d4a0d6f3d145623202f675.wav"
+    },
+    "jīng": {
+      "text": "经",
+      "file": "970f0ca61cf3b24ae36ae92c028451281bdcc55f88d3bccb2b61dea41ca9a2b8.wav"
+    },
+    "liú": {
+      "text": "刘",
+      "file": "a266cbdb6b30b6a304ac7fb8ac1593d0135ac70f908ce48f9ae839724e4da1dc.wav"
+    },
+    "xì": {
+      "text": "戏",
+      "file": "acce5de356724d28d3eb2cd01990099b03ee08c713fb6d9a6c0b540987f8bff4.wav"
+    },
+    "qín": {
+      "text": "琴",
+      "file": "d0a9a7a877939490e98f266fbe00c148f35abe935a0e9873b7a456413f038fdc.wav"
+    },
+    "yǎng": {
+      "text": "养",
+      "file": "ee816f6a3a47d5c4f340af1ec1e8dfde281279be95aa3756f039c817c2c016e7.wav"
+    },
+    "xiū": {
+      "text": "休",
+      "file": "bf938c1d281ac369d0d53a416a8e490cb4439d8866a351f6209853a4f5388b86.wav"
+    },
+    "shēn": {
+      "text": "伸",
+      "file": "3b735269929538027c3f3d4b58c03ccb653b2f3a4904bb23760f5d2372b634e9.wav"
+    },
+    "chú": {
+      "text": "除",
+      "file": "869a72bb4b4b0be087cb12759ad419c142a488eefcf15739b5d5e34ef1cb06b2.wav"
+    },
+    "kùn": {
+      "text": "困",
+      "file": "f2b54ddeac21c7b73eaee6828b0c261a07dbbc7bc45da3b858a0e001e5d70857.wav"
+    },
+    "níng": {
+      "text": "宁",
+      "file": "acb7365a49de72fd8c0a026835d1ec9e4d23e3a05c44b82605e7d34a49afff97.wav"
+    },
+    "bān": {
+      "text": "班",
+      "file": "141da4764fef70e18865a97a2abdc5830a154c63c4b9f56ccab030b48d3707a9.wav"
+    },
+    "tàn": {
+      "text": "叹",
+      "file": "dbe25b7ab3466938596814b2699f7cc5364210a541b7b7909139cdc8d120bfd1.wav"
+    },
+    "chí": {
+      "text": "迟",
+      "file": "9031b3acd31ff81d80a5cb0ed612c16d346ea3296156d9de919a62fe79e1a67a.wav"
     }
   }
 }
