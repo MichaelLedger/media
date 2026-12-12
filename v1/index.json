@@ -2884,17 +2884,37 @@
       "text": "哑",
       "file": "5b246656f6108a9d1d9bcc094af3f5b2ea9af4b1274d37e2f346e119aedd1003.wav"
     },
+    "biǎn": {
+      "text": "扁",
+      "file": "f27e40d17c90869ef2371f03ad7c02adeb1e57ad4b4cb8d0bdfcd881147c0577.wav"
+    },
     "tāng": {
       "text": "汤",
       "file": "172ef0385d23f2337ffe5ff32a1c3ae8463815d0501421d3355ae97f92d3df8c.wav"
+    },
+    "kàng": {
+      "text": "抗",
+      "file": "a6df0d699975039b6f25737ec66aeebbf74135006ace9eae75ed3977b20530e5.wav"
     },
     "guō": {
       "text": "锅",
       "file": "7c62b206863dbe00ea16ee698fd4a945cd5fe5eb9de4d0a819e040e1a272ac85.wav"
     },
+    "suān": {
+      "text": "酸",
+      "file": "d423698bcd2bd1f0cc18702f23f7de9c0110865e3fe77bb0ef741bfa6d1f8700.wav"
+    },
+    "mǒu": {
+      "text": "某",
+      "file": "c9680072ebf439d38f686fe92a6c3c72a15572235cef2f2d5b76b76ff82bcac9.wav"
+    },
     "shèn": {
       "text": "甚",
       "file": "d41d460f4387d15da1f05357cac366ea3ee571523ab2497f71e7dda6ee9d01b7.wav"
+    },
+    "tāi": {
+      "text": "胎",
+      "file": "38283ce4f0eb94a9fdf1c1a7f186c0618fe3a3ad39e58c2ae60e48695fa17cdc.wav"
     },
     "hùn": {
       "text": "混",
