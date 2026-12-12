@@ -499,6 +499,74 @@
     "liǎng": {
       "text": "两",
       "file": "1be2a8902b29160271f662d4e72a0a5d4f6a24b7600ee70009ffa57fec480220.wav"
+    },
+    "zài": {
+      "text": "在",
+      "file": "a7d48f859f2532eff3c393770d9a799ab00462e3cb2300abdef17cd7f0d4e9fb.wav"
+    },
+    "jiàn": {
+      "text": "见",
+      "file": "d59fc77e9e092e73407d778b0967867ae74bc198a0ea9ea36c5a50539ee42c1d.wav"
+    },
+    "wū": {
+      "text": "乌",
+      "file": "ad9c95c2046a59aa6a3366e9b4436fafcf1da9286ab60960bf82bf2e87c163d0.wav"
+    },
+    "zhǎo": {
+      "text": "找",
+      "file": "a829920830657e7254c4084392fd5acebdaeb978465bac818fbb675570db0e29.wav"
+    },
+    "fǎ": {
+      "text": "法",
+      "file": "772573c03e1b783de7419229c7b8e6af2e31d08befe28c97d455e1c3521a9dcb.wav"
+    },
+    "jìn": {
+      "text": "进",
+      "file": "2577ab83c1d4c824f4536ffca031c1a46e036888262419e2455ff1b5e16aea8e.wav"
+    },
+    "gāo": {
+      "text": "高",
+      "file": "d862ae0d86a987140071e3958bb5f7829f87fa0a7386e68dd1935f33a083765c.wav"
+    },
+    "jīn": {
+      "text": "今",
+      "file": "bd80c13e12bd63bae2069e11ff364329befe86c94199fd7232d73f11f4dc7ebb.wav"
+    },
+    "nián": {
+      "text": "年",
+      "file": "158645d59e5ad8d053bf8772b951c2b393b0af12232ec2dba47fcbdbd203c22a.wav"
+    },
+    "wěi": {
+      "text": "尾",
+      "file": "f59b255211d80540fb67bbe229cf11f13c8a544cf5df19645d820b4c7310c992.wav"
+    },
+    "shuí": {
+      "text": "谁",
+      "file": "eb1102951ea1c16ab9bbfd6347dd56b4d7b0d30953a430a6359ea324d66aa474.wav"
+    },
+    "táo": {
+      "text": "桃",
+      "file": "fbb00865dc8cb04f3d109fdfd74790f549bfe2ff8fcc00cc9e240c8e16977b47.wav"
+    },
+    "tú": {
+      "text": "图",
+      "file": "022f7e9f9b475da94ae9f08eb36f5342fd01b81b7562986c7203c9f039c01032.wav"
+    },
+    "chūn": {
+      "text": "春",
+      "file": "054c5e4e65043d5a8432bb82f8d973cab354d2a67bf53c12c655ad8907ad2ee4.wav"
+    },
+    "dōng": {
+      "text": "冬",
+      "file": "bbb77f5e3c438a686758cae0ce6cdefbe212e82f0ed4294cc94503a0e930d773.wav"
+    },
+    "xuě": {
+      "text": "雪",
+      "file": "ec582d53365b79c819f29e0284269cd609ec125b3e8329a1d6286cb63fd28a7e.wav"
+    },
+    "rù": {
+      "text": "入",
+      "file": "748242212f7f8cbefd06ab71fb5cee3321fc02e2867abf7ffcbbb63cf921ae9d.wav"
     }
   }
 }
