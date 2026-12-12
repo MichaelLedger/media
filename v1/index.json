@@ -732,6 +732,10 @@
       "text": "生",
       "file": "5328dc75341d020cb9dce1ac91eba3861ceaad245382b685a53521ff4fdd6397.wav"
     },
+    "chī": {
+      "text": "吃",
+      "file": "64c6d156319cb6604304d7bbb2285590215c0a5ff017e3566ef34caa33fc4022.wav"
+    },
     "fēn": {
       "text": "分",
       "file": "fe226386de34c5ce86ed154cd78af4dbc4278be4e4273a9fb6d73a472470dc16.wav"
@@ -751,6 +755,10 @@
     "huí": {
       "text": "回",
       "file": "6fb46fa05734ba5ef1d0a0ac475e170a11af97e732afeb14b34369539aa3ed83.wav"
+    },
+    "zěn": {
+      "text": "怎",
+      "file": "58a5317b6b14ce2b630ab73e1ecf8dbbe0906fe4aaaf6e71258f4376795e5e97.wav"
     },
     "hěn": {
       "text": "很",
@@ -819,6 +827,10 @@
     "gēn": {
       "text": "跟",
       "file": "ea1f815ef3f209ffc21ae9a68644d26a2ed5ad22375bea51571e3d5959764d35.wav"
+    },
+    "ān": {
+      "text": "安",
+      "file": "da1cda0110e7089587973b91107d82c8ac1b79e7308dbf6253163b54fcc11019.wav"
     },
     "tái": {
       "text": "台",
