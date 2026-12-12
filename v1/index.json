@@ -1760,6 +1760,10 @@
       "text": "掉",
       "file": "f7d7eb41ad4e663cdbeccb0166a5bfe2ee8552620ab435b05ce2828f8c7d8f38.wav"
     },
+    "yǎn": {
+      "text": "眼",
+      "file": "658739374ce030be05d939ec80c672985644f8d5af88255a9625fef50d245835.wav"
+    },
     "hū": {
       "text": "乎",
       "file": "569e8ffc3aad240f733961aab1f890fa35072af96e74b629daa8d48212bc80db.wav"
@@ -1804,6 +1808,14 @@
       "text": "岸",
       "file": "2b70ea3acfc3902b3c146cd0d7b2527f2d42d8c15ffc0b2f99641dc509e6a70d.wav"
     },
+    "yǐng": {
+      "text": "影",
+      "file": "b61faa3801a5adaf051cc5c1f80d048d1dfd99f4b2a4df5d959234f5964b5ecd.wav"
+    },
+    "wéi": {
+      "text": "围",
+      "file": "2e6c7309f0848c60a59360b52b0b78c346758146e6588df957275dd6319ba61d.wav"
+    },
     "bēi": {
       "text": "杯",
       "file": "0e7577fed744a951e4b7cd1fbc08ed019041a213715645a68d5cc8654614d10c.wav"
@@ -1823,6 +1835,10 @@
     "nóng": {
       "text": "农",
       "file": "c52e2ae0afba82fe754b4e1b8b82a859bb26907c3b962b69fed62df570a3fb91.wav"
+    },
+    "fǎng": {
+      "text": "纺",
+      "file": "1818d9b8b606f996d0fbb213e62bf4156d60ba52fa9cd41f4c403a9fa8c7ce11.wav"
     },
     "tuō": {
       "text": "脱",
