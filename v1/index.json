@@ -2152,13 +2152,29 @@
       "text": "苍",
       "file": "f1ac89a7ac5809d21c1b0d4442007ae37f1d3b56cddd4ebdf28d87d4ec4db412.wav"
     },
+    "zán": {
+      "text": "咱",
+      "file": "ef758e073d8e6e6d372fb11143aa55a78472c2dc8f09e38c3279ecf43656ab99.wav"
+    },
     "yǒng": {
       "text": "勇",
       "file": "9eef212130912ed5a026616ae363dcd982fc6d2dca6d3a5976908198e5670c13.wav"
     },
+    "jū": {
+      "text": "居",
+      "file": "29a130d40fa0c691d58dc2d2398948da9b5c574c2758ed9fbee10f309ddd6f6f.wav"
+    },
+    "sàn": {
+      "text": "散",
+      "file": "8ed8a6bc27a75794fb4c34647b970422061cfb3f20892269186c791f6b75a764.wav"
+    },
     "huò": {
       "text": "或",
       "file": "d2273a1728b4ac3b262e66e2991810d450b1042c62fe25de3b75f927b78b75d2.wav"
+    },
+    "zhě": {
+      "text": "者",
+      "file": "046fe20e635c6931a39aa2f8754e52074de256081bd91def858dbf01647e7224.wav"
     },
     "tū": {
       "text": "突",
@@ -2167,6 +2183,10 @@
     "zhǔn": {
       "text": "准",
       "file": "f5edc70d35e4a9b596254a23ecbde8866f4723a2ea3efee6b1d7a9252b9fbdbd.wav"
+    },
+    "juǎn": {
+      "text": "卷",
+      "file": "573c13e08dd610ae8834e0698f2afbe07ac509d625403ea4196e2de1ae71b983.wav"
     },
     "zá": {
       "text": "杂",
@@ -2179,6 +2199,10 @@
     "cáng": {
       "text": "藏",
       "file": "13fe9d7000174907587559205ccb8334efa8e39940d857b843bcddf61e72b922.wav"
+    },
+    "kēng": {
+      "text": "坑",
+      "file": "f344eadea36a7fa130effce59f0268dc003102843237d615cf8d5d61f91f77ec.wav"
     },
     "lǚ": {
       "text": "旅",
