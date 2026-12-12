@@ -1891,6 +1891,42 @@
     "fán": {
       "text": "烦",
       "file": "42e4b60368f7d8b6ba04bf53d0d1afa2910f246c8089f46b3a07e79f75a2fc33.wav"
+    },
+    "chà": {
+      "text": "差",
+      "file": "8af0897cf26df50136d00a330761f9b1896083a05c9ee469903837ef90b4ba55.wav"
+    },
+    "má": {
+      "text": "麻",
+      "file": "e909e5498202090f9fd213e8347d3551299c34c03dc931fe15b0e8b821fa22de.wav"
+    },
+    "péi": {
+      "text": "陪",
+      "file": "63928a4f391ec705b3aa16ac4dc37451652c7fb5df4faaf0e8f87cbc7c29d25d.wav"
+    },
+    "zōng": {
+      "text": "踪",
+      "file": "049af306e1c17d1c081b4c82e2431b92ea7554bdc5d2f1a1828e5f5b6bd93544.wav"
+    },
+    "tān": {
+      "text": "摊",
+      "file": "aefa8f59cdf50073b77d839fa923fba23790b9cfc9c5064265188f91636532e9.wav"
+    },
+    "biāo": {
+      "text": "标",
+      "file": "89e15b494b9a92bf2eaa17241ebf9fd3bebed93317670a9f751277442cdb1b7a.wav"
+    },
+    "qiǎo": {
+      "text": "巧",
+      "file": "4a0fba92ae39924fc11c635f6adb02c92fbdedc8599068b179097cfa99686d15.wav"
+    },
+    "tōu": {
+      "text": "偷",
+      "file": "db0a7e4309609b8304e41b9f0ba02366e76384edcefcd02caeadd579e9e46cf9.wav"
+    },
+    "cuī": {
+      "text": "催",
+      "file": "eb9b6471ce3f8a42a971fe29b21b76131c26a27dd6d834e8f42412090f58ea7f.wav"
     }
   }
 }
