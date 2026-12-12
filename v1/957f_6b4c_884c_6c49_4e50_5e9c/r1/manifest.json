@@ -1,0 +1,249 @@
+{
+  "readings": [
+    {
+      "text": "长歌行",
+      "pinyin": [
+        "chang2",
+        "ge1",
+        "xing2"
+      ]
+    },
+    {
+      "text": "汉汉乐府",
+      "pinyin": [
+        "han4",
+        "han4",
+        "yue4",
+        "fu3"
+      ]
+    },
+    {
+      "text": "青青园中葵朝露待日晞",
+      "pinyin": [
+        "qing1",
+        "qing1",
+        "yuan2",
+        "zhong1",
+        "kui2",
+        "zhao1",
+        "lu4",
+        "dai4",
+        "ri4",
+        "xi1"
+      ]
+    },
+    {
+      "text": "阳春布德泽万物生光辉",
+      "pinyin": [
+        "yang2",
+        "chun1",
+        "bu4",
+        "de2",
+        "ze2",
+        "wan4",
+        "wu4",
+        "sheng1",
+        "guang1",
+        "hui1"
+      ]
+    },
+    {
+      "text": "常恐秋节至焜黄华叶衰",
+      "pinyin": [
+        "chang2",
+        "kong3",
+        "qiu1",
+        "jie2",
+        "zhi4",
+        "kun1",
+        "huang2",
+        "hua2",
+        "ye4",
+        "shuai1"
+      ]
+    },
+    {
+      "text": "百川东到海何时复西归",
+      "pinyin": [
+        "bai3",
+        "chuan1",
+        "dong1",
+        "dao4",
+        "hai3",
+        "he2",
+        "shi2",
+        "fu4",
+        "xi1",
+        "gui1"
+      ]
+    },
+    {
+      "text": "少壮不努力老大徒伤悲",
+      "pinyin": [
+        "shao3",
+        "zhuang4",
+        "bu4",
+        "nu3",
+        "li4",
+        "lao3",
+        "da4",
+        "tu2",
+        "shang1",
+        "bei1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-d4d0c4213ae5.wav",
+        "sha256": "d4d0c4213ae55b1a98719874ef2d95ed2d9633cd5b561687bfc566de3253dc55",
+        "starts": [
+          0.06,
+          0.6,
+          1.02,
+          4.56,
+          4.6,
+          4.82,
+          5.12,
+          7.14,
+          7.44,
+          8.14,
+          8.54,
+          8.94,
+          10.12,
+          10.48,
+          11.42,
+          11.92,
+          12.44,
+          14.46,
+          14.88,
+          15.48,
+          15.92,
+          16.26,
+          17.4,
+          17.84,
+          18.7,
+          19.3,
+          19.94,
+          21.84,
+          22.36,
+          23.02,
+          23.52,
+          23.94,
+          25.64,
+          26.56,
+          27.46,
+          28.08,
+          28.96,
+          31.6,
+          32.12,
+          32.82,
+          33.84,
+          34.76,
+          37.82,
+          38.22,
+          39.24,
+          39.9,
+          40.46,
+          42.48,
+          42.74,
+          43.26,
+          43.52,
+          43.78,
+          44.86,
+          45.48,
+          46.56,
+          47.38,
+          48.32
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-26595d44eec0.wav",
+        "sha256": "26595d44eec0c798153bd6723d2c839da4734fdc3f4e65b84727eaf750748790",
+        "text": "园中的葵菜沐浴晨光，万物在春天蓬勃生长，却也会在秋天衰落。江河流向大海，岁月同样不会倒流，歌中劝人珍惜年轻时的光阴。",
+        "starts": [
+          2.38,
+          2.68,
+          2.84,
+          3.04,
+          3.28,
+          3.88,
+          4.12,
+          4.32,
+          4.62,
+          5.52,
+          5.82,
+          6.32,
+          6.52,
+          6.76,
+          7.02,
+          7.28,
+          7.48,
+          7.76,
+          8.46,
+          8.62,
+          8.8,
+          9.04,
+          9.36,
+          9.64,
+          9.92,
+          10.18,
+          10.98,
+          11.28,
+          11.46,
+          11.66,
+          11.86,
+          12.08,
+          12.62,
+          12.8,
+          13.02,
+          13.22,
+          13.42,
+          13.54,
+          13.7,
+          13.92,
+          14.74,
+          14.94,
+          15.18,
+          15.4,
+          15.72,
+          15.94,
+          16.1,
+          16.36,
+          16.56,
+          16.66,
+          16.82,
+          17.06
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-69e6bc2a1679.wav",
+        "sha256": "69e6bc2a1679c3e6ce2342f614ea6ad8c5320943654bf2225f9d335d57477b5d",
+        "text": "汉乐府是这首歌辞的归类，作者姓名没有传下来。乐府原与采集、演奏乐曲有关，乐府歌辞保留了许多古人的生活感受。《长歌行》借草木和流水劝人惜时。"
+      }
+    }
+  },
+  "note": {
+    "text": "园中的葵菜沐浴晨光，万物在春天蓬勃生长，却也会在秋天衰落。江河流向大海，岁月同样不会倒流，歌中劝人珍惜年轻时的光阴。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_003.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E5%85%AD%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=23",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_003.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "汉乐府",
+    "text": "汉乐府是这首歌辞的归类，作者姓名没有传下来。乐府原与采集、演奏乐曲有关，乐府歌辞保留了许多古人的生活感受。《长歌行》借草木和流水劝人惜时。",
+    "sourceName": "宜宾学院",
+    "source": "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf#page=22"
+  }
+}
