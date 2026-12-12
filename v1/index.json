@@ -1752,6 +1752,14 @@
       "text": "微",
       "file": "9701a0ad18db192579193195c460b3cac6a693e002a6493edbb3ed8cf1182d1d.wav"
     },
+    "rán": {
+      "text": "然",
+      "file": "3170993ed83fc5a5565d42f1543149184d750213346a7ecb11a19a49e4f284e1.wav"
+    },
+    "cuì": {
+      "text": "脆",
+      "file": "007c72cb9abdf68b3c44d3671e9faa3f9bf0acc42d67048632cc6d58c9835c35.wav"
+    },
     "tǎ": {
       "text": "塔",
       "file": "c90c4bcc6c66c5db294d32c201ec4e3bcaa1b45ee91022fea0d5f17713c82813.wav"
@@ -1764,6 +1772,14 @@
       "text": "鹃",
       "file": "7705d45334539328f8826ee64f7736006cf0fb96699b829674246f156b0d2c8e.wav"
     },
+    "mào": {
+      "text": "冒",
+      "file": "d897bc3483fa7b46270d0da3e31d296ba68ec17ccf61aee87df6ba16a8bbdcbd.wav"
+    },
+    "léi": {
+      "text": "雷",
+      "file": "29a8a420ca3b974a8ad9f8a967b35ee4c63880c5749bc2915c253dcc6333584c.wav"
+    },
     "mài": {
       "text": "迈",
       "file": "0023417248f0056d9e020fe1b1bf6fb24eef361572cf67353eef85b57eb28774.wav"
@@ -1771,6 +1787,10 @@
     "sǎ": {
       "text": "洒",
       "file": "c945786ca8112466e5c7cdd223460efbf8928fb629e865b074b56d8970cdb542.wav"
+    },
+    "ruò": {
+      "text": "弱",
+      "file": "bd2a425691ab0756dad5378fb1c17cd1b3dca7d825e9c0e9b54f564ac7cd8f99.wav"
     },
     "gāi": {
       "text": "该",
