@@ -1,0 +1,256 @@
+{
+  "readings": [
+    {
+      "text": "山园小梅",
+      "pinyin": [
+        "shan1",
+        "yuan2",
+        "xiao3",
+        "mei2"
+      ]
+    },
+    {
+      "text": "宋林逋",
+      "pinyin": [
+        "song4",
+        "lin2",
+        "bu1"
+      ]
+    },
+    {
+      "text": "众芳摇落独暄妍占尽风情向小园",
+      "pinyin": [
+        "zhong4",
+        "fang1",
+        "yao2",
+        "luo4",
+        "du2",
+        "xuan1",
+        "yan2",
+        "zhan4",
+        "jin3",
+        "feng1",
+        "qing2",
+        "xiang4",
+        "xiao3",
+        "yuan2"
+      ]
+    },
+    {
+      "text": "疏影横斜水清浅暗香浮动月黄昏",
+      "pinyin": [
+        "shu1",
+        "ying3",
+        "heng2",
+        "xie2",
+        "shui3",
+        "qing1",
+        "qian3",
+        "an4",
+        "xiang1",
+        "fu2",
+        "dong4",
+        "yue4",
+        "huang2",
+        "hun1"
+      ]
+    },
+    {
+      "text": "霜禽欲下先偷眼粉蝶如知合断魂",
+      "pinyin": [
+        "shuang1",
+        "qin2",
+        "yu4",
+        "xia4",
+        "xian1",
+        "tou1",
+        "yan3",
+        "fen3",
+        "die2",
+        "ru2",
+        "zhi1",
+        "he2",
+        "duan4",
+        "hun2"
+      ]
+    },
+    {
+      "text": "幸有微吟可相狎不须檀板共金樽",
+      "pinyin": [
+        "xing4",
+        "you3",
+        "wei1",
+        "yin2",
+        "ke3",
+        "xiang1",
+        "xia2",
+        "bu4",
+        "xu1",
+        "tan2",
+        "ban3",
+        "gong4",
+        "jin1",
+        "zun1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-dbd7a3f2fdce.wav",
+        "sha256": "dbd7a3f2fdce51cebbd19c1ccb1fcc2e70688cb1c72b11fbfbbdeb99706c663a",
+        "starts": [
+          0.16,
+          0.62,
+          1.16,
+          1.56,
+          3.36,
+          4.08,
+          4.42,
+          5.52,
+          5.88,
+          6.14,
+          6.4,
+          6.9,
+          7.24,
+          7.56,
+          8.5,
+          8.88,
+          9.26,
+          9.6,
+          10.44,
+          10.92,
+          11.44,
+          13.58,
+          13.86,
+          14.12,
+          14.46,
+          15.36,
+          15.8,
+          16.18,
+          17.62,
+          18.02,
+          18.52,
+          18.78,
+          19.92,
+          20.42,
+          20.9,
+          22.38,
+          22.7,
+          22.98,
+          23.26,
+          23.8,
+          24.12,
+          24.44,
+          25.82,
+          26.18,
+          26.56,
+          26.86,
+          27.16,
+          27.9,
+          28.42,
+          29.5,
+          29.8,
+          30.04,
+          30.28,
+          30.82,
+          31.16,
+          31.52,
+          32.68,
+          33.06,
+          33.62,
+          34.08,
+          34.78,
+          35.3,
+          35.7
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-48c47f5ea511.wav",
+        "sha256": "48c47f5ea5111f122492804982bccb5bd268adb90deece1d140d42bb10251632",
+        "text": "别的花凋谢时，小园的梅花正盛开。几枝疏影斜映在浅水上，淡淡的香气浮动在黄昏月色里。诗人觉得轻声吟诗就足以与花相伴。",
+        "starts": [
+          1.66,
+          1.88,
+          2.06,
+          2.38,
+          2.64,
+          2.86,
+          3.48,
+          3.7,
+          3.86,
+          3.94,
+          4.18,
+          4.46,
+          4.64,
+          4.9,
+          5.7,
+          5.96,
+          6.24,
+          6.46,
+          6.7,
+          6.9,
+          7.14,
+          7.34,
+          7.62,
+          7.88,
+          8.58,
+          8.86,
+          9.02,
+          9.16,
+          9.5,
+          9.98,
+          10.22,
+          10.44,
+          10.62,
+          10.88,
+          11.1,
+          11.34,
+          11.58,
+          12.18,
+          12.32,
+          12.52,
+          12.66,
+          12.84,
+          13.08,
+          13.26,
+          13.52,
+          13.84,
+          14.06,
+          14.32,
+          14.44,
+          14.68,
+          14.92,
+          15.2
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-11e909b27474.wav",
+        "sha256": "11e909b274746399fcda41f844da48238c0ab1c90458c9dcfd4cfc7eb4ccdda4",
+        "text": "林逋字君复，是北宋诗人，曾隐居杭州西湖孤山。他爱梅花，写梅时捕捉水中稀疏的枝影和黄昏飘来的淡香，让人既能看见也仿佛能闻见。"
+      }
+    }
+  },
+  "note": {
+    "text": "别的花凋谢时，小园的梅花正盛开。几枝疏影斜映在浅水上，淡淡的香气浮动在黄昏月色里。诗人觉得轻声吟诗就足以与花相伴。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=81",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=99",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=81"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "林逋",
+    "text": "林逋字君复，是北宋诗人，曾隐居杭州西湖孤山。他爱梅花，写梅时捕捉水中稀疏的枝影和黄昏飘来的淡香，让人既能看见也仿佛能闻见。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=29845"
+  }
+}
