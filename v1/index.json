@@ -895,6 +895,74 @@
     "lěng": {
       "text": "冷",
       "file": "71bb9f39db01d386ac663547578a91c0ba7b23398d185a74b7691797493bab80.wav"
+    },
+    "dàn": {
+      "text": "淡",
+      "file": "838b0dd7ad7c232bdae721876f6dbe240aaabc6cf08009d7f3b9f76c368199f1.wav"
+    },
+    "rè": {
+      "text": "热",
+      "file": "0942ebda43875cfc090350cf86d6bee5d6e1c13df2ee6d4234fc45e0e1805f16.wav"
+    },
+    "lā": {
+      "text": "拉",
+      "file": "d34ac6cf2ccc97646bcdcb26b362baeb20143ddcedc6f806d5f7335d99c4a0f8.wav"
+    },
+    "gěi": {
+      "text": "给",
+      "file": "3e1099d869874c9877a10d0ae875ce4a1394463766d53769e4faf4e097949927.wav"
+    },
+    "liàn": {
+      "text": "练",
+      "file": "fbe96e842f0d8bfd3744986ade5db16869fc80b9537e81004be3483ea098732e.wav"
+    },
+    "cháng": {
+      "text": "常",
+      "file": "f17a052c466a33cf68ddf18d28ed4d6f1c8bc7a530b401bdc4d62560525ca879.wav"
+    },
+    "méi": {
+      "text": "没",
+      "file": "332eeee4dfd59da8844db9991f5a0b11b64df47b5d3da47491d0f5eb9c4dec95.wav"
+    },
+    "xuǎn": {
+      "text": "选",
+      "file": "29c72d80ed9fdaa8da12df2de82bcb602aa60c966844b992852cd90dbc1125f8.wav"
+    },
+    "jiāng": {
+      "text": "江",
+      "file": "8df933f2f7eb484f94ed58276d914ea758ecc9f71a32e0d62d97ac5b672d9633.wav"
+    },
+    "qiú": {
+      "text": "球",
+      "file": "5fe54f2a4e22ace017cf734e59e313dfb9fc5698f7e429b530d84d5367c63104.wav"
+    },
+    "tiào": {
+      "text": "跳",
+      "file": "43dbdf091bfd87151649b83a2f85411f3597cc28b97e19e3238a7432118397e5.wav"
+    },
+    "lán": {
+      "text": "兰",
+      "file": "97395b0da295655074221b76968bb21761a7ecd59afbcf0f5511711fd72fb9af.wav"
+    },
+    "céng": {
+      "text": "层",
+      "file": "d5c28e0344d98b610c693e8f751fa979d4d84625f554f7fcb410d677cf142eed.wav"
+    },
+    "zhuàng": {
+      "text": "壮",
+      "file": "7f2e3b2db0d5b1670e94b4f3282948788947bf5cf0d899b3799d066c06dc197a.wav"
+    },
+    "bō": {
+      "text": "波",
+      "file": "f5495192664d5c2754d493a4439b2ffb3b92eae8a8c13a84bab2f71cda893c07.wav"
+    },
+    "làng": {
+      "text": "浪",
+      "file": "d6ee27bf4812f51527985e317c72ff2fcb0b6ef6bad8fd04802156258a171ab1.wav"
+    },
+    "yóu": {
+      "text": "尤",
+      "file": "e5df3958b7a02c37de94a393afa81010fe99808bed65d762c70f8bfdc249767c.wav"
     }
   }
 }
