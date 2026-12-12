@@ -1,0 +1,226 @@
+{
+  "readings": [
+    {
+      "text": "登岳阳楼",
+      "pinyin": [
+        "deng1",
+        "yue4",
+        "yang2",
+        "lou2"
+      ]
+    },
+    {
+      "text": "唐杜甫",
+      "pinyin": [
+        "tang2",
+        "du4",
+        "fu3"
+      ]
+    },
+    {
+      "text": "昔闻洞庭水今上岳阳楼",
+      "pinyin": [
+        "xi1",
+        "wen2",
+        "dong4",
+        "ting2",
+        "shui3",
+        "jin1",
+        "shang4",
+        "yue4",
+        "yang2",
+        "lou2"
+      ]
+    },
+    {
+      "text": "吴楚东南坼乾坤日夜浮",
+      "pinyin": [
+        "wu2",
+        "chu3",
+        "dong1",
+        "nan2",
+        "che4",
+        "qian2",
+        "kun1",
+        "ri4",
+        "ye4",
+        "fu2"
+      ]
+    },
+    {
+      "text": "亲朋无一字老病有孤舟",
+      "pinyin": [
+        "qin1",
+        "peng2",
+        "wu2",
+        "yi2",
+        "zi4",
+        "lao3",
+        "bing4",
+        "you3",
+        "gu1",
+        "zhou1"
+      ]
+    },
+    {
+      "text": "戎马关山北凭轩涕泗流",
+      "pinyin": [
+        "rong2",
+        "ma3",
+        "guan1",
+        "shan1",
+        "bei3",
+        "ping2",
+        "xuan1",
+        "ti4",
+        "si4",
+        "liu2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-b8fc44799db3.wav",
+        "sha256": "b8fc44799db38ae391769d0967c724dba39eed7683b26a23e52956670d6c0841",
+        "starts": [
+          0.04,
+          0.56,
+          1.06,
+          1.46,
+          3.3,
+          5.12,
+          5.82,
+          7.7,
+          8.28,
+          8.8,
+          9.32,
+          9.88,
+          10.84,
+          11.36,
+          11.92,
+          12.4,
+          12.8,
+          14.1,
+          14.56,
+          15.14,
+          15.64,
+          16.18,
+          17.24,
+          18.0,
+          18.64,
+          19.2,
+          19.7,
+          20.92,
+          21.6,
+          22.52,
+          23.08,
+          23.86,
+          25.54,
+          26.4,
+          27.04,
+          27.64,
+          28.64,
+          30.08,
+          31.08,
+          31.74,
+          32.52,
+          33.52,
+          34.86,
+          35.7,
+          36.4,
+          36.42,
+          38.24
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-3988faa56844.wav",
+        "sha256": "3988faa5684456622e1703b59e1720788d6165a150f93acd136965cc246fb2de",
+        "text": "诗人终于登上向往已久的岳阳楼。洞庭湖浩瀚得仿佛托起天地，他却年老多病，孤舟漂泊，收不到亲友消息，想到北方战事便倚窗流泪。",
+        "starts": [
+          2.48,
+          3.12,
+          3.7,
+          4.28,
+          4.7,
+          5.18,
+          5.9,
+          6.38,
+          7.04,
+          7.08,
+          7.48,
+          7.74,
+          8.1,
+          8.52,
+          10.2,
+          10.22,
+          10.76,
+          11.24,
+          11.64,
+          11.98,
+          12.36,
+          12.72,
+          12.98,
+          13.34,
+          13.64,
+          13.98,
+          14.74,
+          15.06,
+          15.32,
+          15.6,
+          15.92,
+          16.18,
+          16.78,
+          17.02,
+          17.28,
+          17.54,
+          18.02,
+          18.2,
+          18.34,
+          18.56,
+          18.78,
+          19.0,
+          19.26,
+          19.82,
+          20.02,
+          20.2,
+          20.4,
+          20.6,
+          20.78,
+          20.96,
+          21.08,
+          21.26,
+          21.42,
+          21.58
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-4b11fff4fb5b.wav",
+        "sha256": "4b11fff4fb5b1358a1cd0be50abff0d872bf0a978bebcc0780dfc5f5bc54b2bf",
+        "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人终于登上向往已久的岳阳楼。洞庭湖浩瀚得仿佛托起天地，他却年老多病，孤舟漂泊，收不到亲友消息，想到北方战事便倚窗流泪。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=55",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.pkg/pdf.pdf#page=162",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=55"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "杜甫",
+    "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3915"
+  }
+}
