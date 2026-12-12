@@ -1356,6 +1356,14 @@
       "text": "如",
       "file": "0d279b2f3988a3a7cd80b70568c85c2df70d98fff2aee034b0cc6fe5e1a338b2.wav"
     },
+    "wá": {
+      "text": "娃",
+      "file": "b4eda32b1f5ef103ebf4acf70b0e961708161a513a24836663f2c0b6124d25d2.wav"
+    },
+    "wā": {
+      "text": "洼",
+      "file": "fa3cb4d4fa1740ebfb804beb50aae73cb5620f5865ac26abeaa80db38e5422e6.wav"
+    },
     "liú": {
       "text": "刘",
       "file": "a266cbdb6b30b6a304ac7fb8ac1593d0135ac70f908ce48f9ae839724e4da1dc.wav"
@@ -1412,9 +1420,17 @@
       "text": "迟",
       "file": "9031b3acd31ff81d80a5cb0ed612c16d346ea3296156d9de919a62fe79e1a67a.wav"
     },
+    "nào": {
+      "text": "闹",
+      "file": "4e283076066526be33400bd8fbccfa20b261c6e25ac0297e0e4f5bdfb8520149.wav"
+    },
     "wài": {
       "text": "外",
       "file": "bcbbbe8e8e036c52586fa1d8448c7db10dfd51c7a07562b7da37926d76d5d1d1.wav"
+    },
+    "pēng": {
+      "text": "怦",
+      "file": "78b1df71daee8a58a9e99b42ff805738dda9f25309d25a041d57cd477c58412f.wav"
     },
     "zhōu": {
       "text": "州",
@@ -1432,6 +1448,10 @@
       "text": "欢",
       "file": "0895986d895f234cf8f67f36f1f87dcc1fc54c173c3324e7947f4ff5c39a5cba.wav"
     },
+    "zǔ": {
+      "text": "祖",
+      "file": "c4ca04405829ceac591462587dbed40b30e3525998b552a05dd93121a97b405b.wav"
+    },
     "zhì": {
       "text": "帜",
       "file": "3b2cf70c38023910b1352ad9030c64a5d6f456c9f626bbbe1d52fb45f5503b3c.wav"
@@ -1447,6 +1467,10 @@
     "jiāo": {
       "text": "交",
       "file": "2853b0a8d8cb068c24be840f8d0148030f2cfb475b07b43a1f90b7b31260aaa8.wav"
+    },
+    "yōu": {
+      "text": "优",
+      "file": "9dd703a85b8e0e11030c6e059ed213b3e3e8000bb296871f0a6c3c160c95dbbf.wav"
     },
     "tán": {
       "text": "坛",
@@ -1527,6 +1551,10 @@
     "guà": {
       "text": "挂",
       "file": "f2831f8e05ad6e2c5489b785d5fadbf7d03af2077041f54336f1a93f47253933.wav"
+    },
+    "wa": {
+      "text": "哇",
+      "file": "87b810070b7c739690268360ea392429368787010a558a1837643058d2437dce.wav"
     },
     "guài": {
       "text": "怪",
