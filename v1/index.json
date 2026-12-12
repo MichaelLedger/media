@@ -1083,6 +1083,50 @@
     "xìn": {
       "text": "信",
       "file": "0621087bfdace2ff4b9b2ca667961a89a1bac0e0cde98c12f31f1c365deed9c0.wav"
+    },
+    "cuò": {
+      "text": "错",
+      "file": "126158db2b561c4b8edf161d2b65d03251734e6a07a82b4590d9eba995a90bfe.wav"
+    },
+    "dá": {
+      "text": "答",
+      "file": "63b3f3435f08a5752022c1bd28fbeb74ba3328276c0541ef1f12fc5c0331f16a.wav"
+    },
+    "kē": {
+      "text": "棵",
+      "file": "6455597affe18f575b1e47bc441c85541b4a36dda209ff04fb0cb1983faaf103.wav"
+    },
+    "guài": {
+      "text": "怪",
+      "file": "aba13445659497113f38ded9fb97e922fea9005fd10a5c688b21e4960f87a6fc.wav"
+    },
+    "màn": {
+      "text": "慢",
+      "file": "27a0ca51fe8db56e5cd499c0a91aa12018bf24a5e12b397030a534eef6da10d0.wav"
+    },
+    "sī": {
+      "text": "思",
+      "file": "3c02271e5e7c5daddb4f8e9198fd7b1b1782aeb3ee7f206bb0d7d3c24bf41be1.wav"
+    },
+    "la": {
+      "text": "啦",
+      "file": "b737ca7ee563ae80e457bb3d1dfe64edd2b4c015a8f88b6f87d5c113b68897fd.wav"
+    },
+    "a": {
+      "text": "啊",
+      "file": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb.wav"
+    },
+    "biǎo": {
+      "text": "表",
+      "file": "a0fc37b3e73d4068e4e5301ab767e292afbda963941907b9b5a7251c4121bde8.wav"
+    },
+    "shāng": {
+      "text": "伤",
+      "file": "f9b2a2788b29fe09204c3ecf208d16b4ccd415f5ddd853fb85dcaa350746de6c.wav"
+    },
+    "zhé": {
+      "text": "折",
+      "file": "1f36aca9cb438dd79bb93c7deba9ea22b9810a897dbff874428dfafc89909f6d.wav"
     }
   }
 }
