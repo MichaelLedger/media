@@ -1247,6 +1247,58 @@
     "diào": {
       "text": "掉",
       "file": "f7d7eb41ad4e663cdbeccb0166a5bfe2ee8552620ab435b05ce2828f8c7d8f38.wav"
+    },
+    "yāo": {
+      "text": "腰",
+      "file": "c964e22a4c4fb1a907a5a5ccf7dbe04314d0e9ef27a506139eccd5ca7ba67a9b.wav"
+    },
+    "jiǎn": {
+      "text": "捡",
+      "file": "9fd1f0f151a806ad2a1cbd498aa73e7f96ffd65ef21cb2dccdd2aa7ed1cac0ee.wav"
+    },
+    "zhòu": {
+      "text": "宙",
+      "file": "be099b525000111e39e5886456e52292cc2da44a74fc416fc3b5e7b5d9d9069c.wav"
+    },
+    "háng": {
+      "text": "航",
+      "file": "39c3e3d2ed32d357db90f38deb4f2cc0ae4454b99e2b10658ea5fa2b22e40828.wav"
+    },
+    "chōng": {
+      "text": "冲",
+      "file": "0a5007cb09ab966cdf5d152b25ececccdb0103d0f1658309c7488ee9dab5734e.wav"
+    },
+    "shài": {
+      "text": "晒",
+      "file": "edef44453118071a4442e37ad2e190d9bf0087cd31471d0f17fb2ffce1bdc10c.wav"
+    },
+    "àn": {
+      "text": "岸",
+      "file": "2b70ea3acfc3902b3c146cd0d7b2527f2d42d8c15ffc0b2f99641dc509e6a70d.wav"
+    },
+    "néng": {
+      "text": "能",
+      "file": "c068df414df5e6866a56656e7191cc7ca9c5e1d8dc6b4463926f4186642c57b4.wav"
+    },
+    "chǎn": {
+      "text": "产",
+      "file": "976d0217140cdcb566ea2eec1be56da28c837771f7f7bdaed6050471d254da8f.wav"
+    },
+    "nóng": {
+      "text": "农",
+      "file": "c52e2ae0afba82fe754b4e1b8b82a859bb26907c3b962b69fed62df570a3fb91.wav"
+    },
+    "tuō": {
+      "text": "脱",
+      "file": "ec55bb58a9fb2dcd2a9b99f757f58491192eede7c431a0f9b755439e4a3321ce.wav"
+    },
+    "shāo": {
+      "text": "烧",
+      "file": "e14eaa2fe0e801d29b2ce99860c05ffb7cd90b8bb18e87087d91812c44560569.wav"
+    },
+    "cài": {
+      "text": "菜",
+      "file": "b28d97a0fa5082c986f5d3f7072b96b40fd934e67a691e88ad160b8ddeae8402.wav"
     }
   }
 }
