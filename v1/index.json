@@ -2316,6 +2316,18 @@
       "text": "丈",
       "file": "f89cffc05a58594847ce6879d77fb78c337e063f253067842aed7d73b49aca4a.wav"
     },
+    "liáo": {
+      "text": "辽",
+      "file": "597b7e0c32d8dba3fdf26ff9084d10e5e06213815e3ca5ca218f9696c3bf4cac.wav"
+    },
+    "zī": {
+      "text": "滋",
+      "file": "bd04d5c0135b0f4c4a03f00aa841ef2fe9c95542365bea6a3de49f2788e7842d.wav"
+    },
+    "rùn": {
+      "text": "润",
+      "file": "34c1fcb54e241c4c092deb5e5d98c9200d3b5378842626fc3028aed729691143.wav"
+    },
     "chuàng": {
       "text": "创",
       "file": "d34efa8fc868fca76edce392bd1c712f8555a4c9912229ec30bbe6afa05c2bdf.wav"
@@ -2348,6 +2360,14 @@
       "text": "帆",
       "file": "ce8c97b44cbf5287790db6a67fafad6d26cabd14388d2c6892b4c15265fe96f5.wav"
     },
+    "lǎn": {
+      "text": "懒",
+      "file": "645fa9b06edae7991fc3e1c3536b176331dc2be7b6cc8a0d64059afb2f7b55ba.wav"
+    },
+    "liào": {
+      "text": "料",
+      "file": "2b05d0d1dfa63d1ca4a173f3ece968fd7f8608a8d778b0cf66bdbf1a96c4ad6c.wav"
+    },
     "shǎng": {
       "text": "赏",
       "file": "fd7e7c468461895929168ef71f135c57d7e8e083a8e17d5879595cc3f59fc281.wav"
@@ -2372,6 +2392,10 @@
       "text": "龟",
       "file": "0401f2b86dc474037100358c83cf87e6a46b8fdaf13771fccbf7ded573e5e325.wav"
     },
+    "pào": {
+      "text": "炮",
+      "file": "cc907739b5bfee3084f2e10dc336ec8753269db3857738550562a136943cf344.wav"
+    },
     "tuì": {
       "text": "退",
       "file": "90410c3369505f0d24919d28cd83c0f7efe285f57506b2a1031d3402399aea63.wav"
@@ -2387,6 +2411,10 @@
     "dǒng": {
       "text": "懂",
       "file": "fe896a5863b7ae30b3e2f46622ebda840089e3e8ad4492b80ff949365966070f.wav"
+    },
+    "zuǐ": {
+      "text": "嘴",
+      "file": "e902a8b6897ff46b30daf5a6216fc5dc69580339d32edb58894c0898f19c25ec.wav"
     },
     "nù": {
       "text": "怒",
