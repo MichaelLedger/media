@@ -1427,6 +1427,70 @@
     "tāo": {
       "text": "涛",
       "file": "a2a740d47f1951cb8f0fbebf95d5f76850e0e69f37b746149646a8ececb94f1a.wav"
+    },
+    "hán": {
+      "text": "含",
+      "file": "630cc0d01ead3422422834ad1cb36fce4cf744f4756d1d45b975c9b064831d96.wav"
+    },
+    "lú": {
+      "text": "炉",
+      "file": "54fba418131a909cde9e45ae94de9087e15ae3479d5f713fe43ca2c70b12362c.wav"
+    },
+    "chuí": {
+      "text": "垂",
+      "file": "8a4cf99aad8f3baaba08ba22b79a580b1676013571868aae0593bbae4b8863ec.wav"
+    },
+    "luàn": {
+      "text": "乱",
+      "file": "774a3f6aeb4d0e4532363432ca165cc085e7591d7fdb17c841131feb11ea1bb8.wav"
+    },
+    "chán": {
+      "text": "蝉",
+      "file": "755a7b3e5b3d7cedeff6dcceca489b6762e8a9f6b0fb2fafea09c80aecf8f865.wav"
+    },
+    "zhū": {
+      "text": "蛛",
+      "file": "b5c0102103300b57de3b1ec6222a874a079c80cadb74cefeed0ae06c5dbc6590.wav"
+    },
+    "tiě": {
+      "text": "铁",
+      "file": "c847e16352358b80a7d0bb389d46b2de5cd2cc26f9f1654e2cd36a6feaee99bd.wav"
+    },
+    "chóu": {
+      "text": "稠",
+      "file": "85fbd74a9df8210d8518032a2bd0ce96a57533246faeb8559a4420628503c3cb.wav"
+    },
+    "huāng": {
+      "text": "慌",
+      "file": "1f3331924fc9fdd29ddd859a6fd99b8c9bcd1adf6bb6da6ad8c2d9e5fd516e9e.wav"
+    },
+    "dāi": {
+      "text": "呆",
+      "file": "cb6451aa6ce0775fac122d4d550738859a9eb39e550b06fb60003bb90c29278c.wav"
+    },
+    "pī": {
+      "text": "批",
+      "file": "f0e067a02226204740227f805d19fbed71538ad019f0abc158b8110e49faac8a.wav"
+    },
+    "pò": {
+      "text": "破",
+      "file": "6b95d0a32276c07bbc4adf2eab56d14e1dd738f3bb4bb495ca648f016282698d.wav"
+    },
+    "ào": {
+      "text": "傲",
+      "file": "621fb359897a7108d06d09f683a5aff0418ebe495b71df82ebc39fcc6a8cd297.wav"
+    },
+    "tíng": {
+      "text": "停",
+      "file": "6ed38c475ccd66fb371e44b444822010837c62fc8cc7fcc522e1a710770b96c8.wav"
+    },
+    "cōng": {
+      "text": "聪",
+      "file": "56003090511be8ee2adbe091b349dfaa64f79c6cecd26dea4b3cb5b3e712a67a.wav"
+    },
+    "bó": {
+      "text": "膊",
+      "file": "068a18ffe839862b729b3a05e6888e569f1e86a58ffe3af64f80a426e325adb8.wav"
     }
   }
 }
