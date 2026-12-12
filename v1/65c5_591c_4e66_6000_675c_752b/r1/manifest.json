@@ -1,0 +1,222 @@
+{
+  "readings": [
+    {
+      "text": "旅夜书怀",
+      "pinyin": [
+        "lü3",
+        "ye4",
+        "shu1",
+        "huai2"
+      ]
+    },
+    {
+      "text": "唐杜甫",
+      "pinyin": [
+        "tang2",
+        "du4",
+        "fu3"
+      ]
+    },
+    {
+      "text": "细草微风岸危樯独夜舟",
+      "pinyin": [
+        "xi4",
+        "cao3",
+        "wei1",
+        "feng1",
+        "an4",
+        "wei1",
+        "qiang2",
+        "du2",
+        "ye4",
+        "zhou1"
+      ]
+    },
+    {
+      "text": "星垂平野阔月涌大江流",
+      "pinyin": [
+        "xing1",
+        "chui2",
+        "ping2",
+        "ye3",
+        "kuo4",
+        "yue4",
+        "yong3",
+        "da4",
+        "jiang1",
+        "liu2"
+      ]
+    },
+    {
+      "text": "名岂文章著官应老病休",
+      "pinyin": [
+        "ming2",
+        "qi3",
+        "wen2",
+        "zhang1",
+        "zhu4",
+        "guan1",
+        "ying1",
+        "lao3",
+        "bing4",
+        "xiu1"
+      ]
+    },
+    {
+      "text": "飘飘何所似天地一沙鸥",
+      "pinyin": [
+        "piao1",
+        "piao1",
+        "he2",
+        "suo3",
+        "si4",
+        "tian1",
+        "de5",
+        "yi4",
+        "sha1",
+        "ou1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-f3722cf9ef85.wav",
+        "sha256": "f3722cf9ef853c37f15917258c6a03d702dbda8cda4e6262ac09fbe5a3496270",
+        "starts": [
+          0.06,
+          0.46,
+          1.04,
+          1.5,
+          2.64,
+          3.94,
+          4.7,
+          6.22,
+          6.74,
+          7.28,
+          7.92,
+          8.36,
+          9.68,
+          10.26,
+          11.06,
+          11.94,
+          12.62,
+          13.68,
+          14.16,
+          14.68,
+          15.26,
+          15.74,
+          16.86,
+          17.48,
+          18.28,
+          19.08,
+          19.82,
+          21.04,
+          21.38,
+          21.54,
+          21.8,
+          22.12,
+          23.12,
+          23.58,
+          24.28,
+          24.8,
+          25.34,
+          26.66,
+          27.14,
+          28.2,
+          29.0,
+          29.6,
+          30.8,
+          31.44,
+          32.54,
+          33.62,
+          34.68
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-1aaf03487a03.wav",
+        "sha256": "1aaf03487a03017fcc33ce94a10a57649a387c1d83f0804eece520606b5dcd28",
+        "text": "夜风吹着岸边细草，高高的桅杆旁只有一条孤舟。星空和江面越显开阔，诗人越觉得漂泊无依，就像天地间一只孤单的沙鸥。",
+        "starts": [
+          1.62,
+          1.92,
+          2.16,
+          2.3,
+          2.44,
+          2.64,
+          2.9,
+          3.2,
+          3.96,
+          4.14,
+          4.3,
+          4.42,
+          4.58,
+          4.78,
+          5.12,
+          5.24,
+          5.36,
+          5.5,
+          5.78,
+          6.0,
+          6.92,
+          7.18,
+          7.4,
+          7.56,
+          7.78,
+          7.98,
+          8.2,
+          8.4,
+          8.66,
+          9.56,
+          9.68,
+          9.86,
+          10.02,
+          10.16,
+          10.3,
+          10.52,
+          10.68,
+          10.86,
+          11.44,
+          11.54,
+          11.74,
+          11.96,
+          12.14,
+          12.34,
+          12.46,
+          12.64,
+          12.8,
+          12.92,
+          13.06,
+          13.32
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-4b11fff4fb5b.wav",
+        "sha256": "4b11fff4fb5b1358a1cd0be50abff0d872bf0a978bebcc0780dfc5f5bc54b2bf",
+        "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。"
+      }
+    }
+  },
+  "note": {
+    "text": "夜风吹着岸边细草，高高的桅杆旁只有一条孤舟。星空和江面越显开阔，诗人越觉得漂泊无依，就像天地间一只孤单的沙鸥。",
+    "source": "https://jiwei.lzu.edu.cn/meiriyishi/2020/1204/150090.html",
+    "sourceName": "jiwei.lzu.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://jiwei.lzu.edu.cn/meiriyishi/2020/1204/150090.html",
+    "explanationSource": "https://jiwei.lzu.edu.cn/meiriyishi/2020/1204/150090.html"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "杜甫",
+    "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3915"
+  }
+}
