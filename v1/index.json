@@ -1432,6 +1432,10 @@
       "text": "棵",
       "file": "6455597affe18f575b1e47bc441c85541b4a36dda209ff04fb0cb1983faaf103.wav"
     },
+    "guà": {
+      "text": "挂",
+      "file": "f2831f8e05ad6e2c5489b785d5fadbf7d03af2077041f54336f1a93f47253933.wav"
+    },
     "guài": {
       "text": "怪",
       "file": "aba13445659497113f38ded9fb97e922fea9005fd10a5c688b21e4960f87a6fc.wav"
@@ -1452,6 +1456,10 @@
       "text": "啊",
       "file": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb.wav"
     },
+    "fū": {
+      "text": "夫",
+      "file": "25758985577ba6f26b92c8f041a795438a15f76844a2129e0795729ba0aee510.wav"
+    },
     "biǎo": {
       "text": "表",
       "file": "a0fc37b3e73d4068e4e5301ab767e292afbda963941907b9b5a7251c4121bde8.wav"
@@ -1459,6 +1467,26 @@
     "shāng": {
       "text": "伤",
       "file": "f9b2a2788b29fe09204c3ecf208d16b4ccd415f5ddd853fb85dcaa350746de6c.wav"
+    },
+    "chuàn": {
+      "text": "串",
+      "file": "bfef610f657504f49ce652f80193713f57b9a38a54cdef48ccd807a64e92076f.wav"
+    },
+    "miǎn": {
+      "text": "免",
+      "file": "1f11de1ea9d943253aa2f5743f3b8c1c4d7c99cbdc6696342073c652e555df57.wav"
+    },
+    "gào": {
+      "text": "告",
+      "file": "28ce4795162c1fb80df727a243bef829e4683909d17525f82831e9a963b68717.wav"
+    },
+    "sù": {
+      "text": "诉",
+      "file": "179d15cf282cf1c2722d142c990c7575af4c962632ff624b768bfd8062a2ea67.wav"
+    },
+    "lí": {
+      "text": "狸",
+      "file": "770e1890e2c0bd513d6cf056fc1c9f17c54b083592c6b79ee241f1c561abcf78.wav"
     },
     "zhé": {
       "text": "折",
@@ -1480,6 +1508,10 @@
       "text": "采",
       "file": "c2d7e680ddaa2d9e3906dfb75947a1eb05d6a99bed13b47dde45344b860f77d3.wav"
     },
+    "bǎn": {
+      "text": "板",
+      "file": "cf86b5808641b426f5b08c871ed6ac900a4a89998d051c22d9d6ad6fea0e52c4.wav"
+    },
     "bàng": {
       "text": "傍",
       "file": "a0a95d9c5f58259106a173acbb5bd23332a2c223b9410831d55783a0d04e4da8.wav"
@@ -1495,6 +1527,10 @@
     "ná": {
       "text": "拿",
       "file": "08a8d803a10188a37368ede16a33a113d8d31f2896bb16305380918e49f05f5c.wav"
+    },
+    "huài": {
+      "text": "坏",
+      "file": "eb2684d0f55a9bd2601807c524769e84ca328941b983552bddd3fe9467f93af4.wav"
     },
     "sōng": {
       "text": "松",
