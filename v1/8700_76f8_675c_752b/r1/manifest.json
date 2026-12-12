@@ -1,0 +1,247 @@
+{
+  "readings": [
+    {
+      "text": "蜀相",
+      "pinyin": [
+        "shu3",
+        "xiang4"
+      ]
+    },
+    {
+      "text": "唐杜甫",
+      "pinyin": [
+        "tang2",
+        "du4",
+        "fu3"
+      ]
+    },
+    {
+      "text": "丞相祠堂何处寻锦官城外柏森森",
+      "pinyin": [
+        "cheng2",
+        "xiang4",
+        "ci2",
+        "tang2",
+        "he2",
+        "chu4",
+        "xun2",
+        "jin3",
+        "guan1",
+        "cheng2",
+        "wai4",
+        "bai3",
+        "sen1",
+        "sen1"
+      ]
+    },
+    {
+      "text": "映阶碧草自春色隔叶黄鹂空好音",
+      "pinyin": [
+        "ying4",
+        "jie1",
+        "bi4",
+        "cao3",
+        "zi4",
+        "chun1",
+        "se4",
+        "ge2",
+        "ye4",
+        "huang2",
+        "li2",
+        "kong1",
+        "hao3",
+        "yin1"
+      ]
+    },
+    {
+      "text": "三顾频烦天下计两朝开济老臣心",
+      "pinyin": [
+        "san1",
+        "gu4",
+        "pin2",
+        "fan2",
+        "tian1",
+        "xia4",
+        "ji4",
+        "liang3",
+        "chao2",
+        "kai1",
+        "ji4",
+        "lao3",
+        "chen2",
+        "xin1"
+      ]
+    },
+    {
+      "text": "出师未捷身先死长使英雄泪满襟",
+      "pinyin": [
+        "chu1",
+        "shi1",
+        "wei4",
+        "jie2",
+        "shen1",
+        "xian1",
+        "si3",
+        "zhang3",
+        "shi3",
+        "ying1",
+        "xiong2",
+        "lei4",
+        "man3",
+        "jin1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-7aff17bcaf46.wav",
+        "sha256": "7aff17bcaf46a2882d91d560ec3bed5760f241f453115a773b2ceb6f48174bd1",
+        "starts": [
+          0.24,
+          0.66,
+          1.62,
+          2.8,
+          3.18,
+          4.68,
+          5.06,
+          5.4,
+          5.62,
+          5.94,
+          6.22,
+          6.48,
+          7.3,
+          7.64,
+          7.9,
+          8.16,
+          8.56,
+          8.96,
+          9.3,
+          10.56,
+          11.06,
+          11.38,
+          11.66,
+          12.0,
+          12.2,
+          12.54,
+          13.42,
+          13.76,
+          14.08,
+          14.4,
+          14.94,
+          15.36,
+          15.8,
+          17.64,
+          17.98,
+          18.24,
+          18.62,
+          19.04,
+          19.5,
+          19.92,
+          21.02,
+          21.46,
+          21.86,
+          22.28,
+          23.02,
+          23.64,
+          24.26,
+          26.04,
+          26.48,
+          26.82,
+          27.2,
+          27.96,
+          28.5,
+          29.06,
+          30.46,
+          31.12,
+          31.6,
+          32.22,
+          33.4,
+          34.46,
+          35.58
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-b30932fca7b7.wav",
+        "sha256": "b30932fca7b78c9948316a5ce1e9c36d38a6cfefcae35cec270b6fa5aded9c14",
+        "text": "诗人在成都拜访诸葛亮的祠堂，看到翠柏、碧草，听到黄鹂鸣唱。他追念诸葛亮辅佐两代君主，叹惜他出师未捷便离世。",
+        "starts": [
+          1.66,
+          1.84,
+          2.1,
+          2.28,
+          2.58,
+          2.76,
+          3.0,
+          3.22,
+          3.38,
+          3.5,
+          3.64,
+          3.84,
+          4.04,
+          4.78,
+          4.96,
+          5.18,
+          5.36,
+          5.56,
+          5.8,
+          6.54,
+          6.72,
+          6.94,
+          7.12,
+          7.26,
+          7.54,
+          8.38,
+          8.58,
+          8.76,
+          8.96,
+          9.12,
+          9.24,
+          9.72,
+          9.9,
+          10.04,
+          10.28,
+          10.44,
+          10.72,
+          11.26,
+          11.54,
+          11.7,
+          11.94,
+          12.18,
+          12.34,
+          12.6,
+          12.84,
+          13.02,
+          13.34
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-4b11fff4fb5b.wav",
+        "sha256": "4b11fff4fb5b1358a1cd0be50abff0d872bf0a978bebcc0780dfc5f5bc54b2bf",
+        "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人在成都拜访诸葛亮的祠堂，看到翠柏、碧草，听到黄鹂鸣唱。他追念诸葛亮辅佐两代君主，叹惜他出师未捷便离世。",
+    "source": "https://stkw.pep.com.cn/xzzq/ckda/gyxxrwdy/202309/P020250822429338327062.pdf#page=8",
+    "sourceName": "stkw.pep.com.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.pkg/pdf.pdf#page=21",
+    "explanationSource": "https://stkw.pep.com.cn/xzzq/ckda/gyxxrwdy/202309/P020250822429338327062.pdf#page=8"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "杜甫",
+    "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3915"
+  }
+}
