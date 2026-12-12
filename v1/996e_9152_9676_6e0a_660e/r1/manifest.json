@@ -1,0 +1,248 @@
+{
+  "readings": [
+    {
+      "text": "饮酒",
+      "pinyin": [
+        "yin3",
+        "jiu3"
+      ]
+    },
+    {
+      "text": "晋陶渊明",
+      "pinyin": [
+        "jin4",
+        "tao2",
+        "yuan1",
+        "ming2"
+      ]
+    },
+    {
+      "text": "结庐在人境而无车马喧",
+      "pinyin": [
+        "jie2",
+        "lu2",
+        "zai4",
+        "ren2",
+        "jing4",
+        "er2",
+        "wu2",
+        "che1",
+        "ma3",
+        "xuan1"
+      ]
+    },
+    {
+      "text": "问君何能尔心远地自偏",
+      "pinyin": [
+        "wen4",
+        "jun1",
+        "he2",
+        "neng2",
+        "er3",
+        "xin1",
+        "yuan3",
+        "di4",
+        "zi4",
+        "pian1"
+      ]
+    },
+    {
+      "text": "采菊东篱下悠然见南山",
+      "pinyin": [
+        "cai3",
+        "ju2",
+        "dong1",
+        "li2",
+        "xia4",
+        "you1",
+        "ran2",
+        "jian4",
+        "nan2",
+        "shan1"
+      ]
+    },
+    {
+      "text": "山气日夕佳飞鸟相与还",
+      "pinyin": [
+        "shan1",
+        "qi4",
+        "ri4",
+        "xi1",
+        "jia1",
+        "fei1",
+        "niao3",
+        "xiang1",
+        "yu3",
+        "huan2"
+      ]
+    },
+    {
+      "text": "此中有真意欲辨已忘言",
+      "pinyin": [
+        "ci3",
+        "zhong1",
+        "you3",
+        "zhen1",
+        "yi4",
+        "yu4",
+        "bian4",
+        "yi3",
+        "wang4",
+        "yan2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-b97f0012e5f9.wav",
+        "sha256": "b97f0012e5f9f39ec9ff80bbbc089a313d94e0fc3fe7926b187d3d1f85ec1da1",
+        "starts": [
+          0.04,
+          0.36,
+          1.24,
+          2.38,
+          2.78,
+          3.12,
+          4.96,
+          5.24,
+          5.54,
+          5.78,
+          6.12,
+          6.9,
+          7.08,
+          7.3,
+          7.54,
+          7.84,
+          9.12,
+          9.42,
+          9.74,
+          9.94,
+          10.24,
+          11.18,
+          11.52,
+          11.88,
+          12.16,
+          12.38,
+          13.56,
+          13.92,
+          14.2,
+          14.46,
+          14.78,
+          15.64,
+          15.96,
+          16.34,
+          16.64,
+          17.0,
+          18.34,
+          18.72,
+          19.04,
+          19.34,
+          19.58,
+          20.56,
+          20.94,
+          21.4,
+          21.74,
+          22.12,
+          23.94,
+          24.2,
+          24.54,
+          24.82,
+          25.08,
+          26.78,
+          27.18,
+          28.42,
+          28.94,
+          29.4
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-662707af4e0a.wav",
+        "sha256": "662707af4e0a14036cb7eb03aeab13ef81ce23d378ff05a6781fc4bf7e526bd6",
+        "text": "虽然住在人间，诗人心里宁静，便觉得远离喧闹。他在东篱下采菊，抬眼看见南山，望着傍晚结伴归来的鸟，感到一种难以说尽的自在。",
+        "starts": [
+          0.34,
+          0.48,
+          0.68,
+          0.78,
+          0.94,
+          1.2,
+          1.98,
+          2.14,
+          2.38,
+          2.58,
+          2.76,
+          3.04,
+          3.7,
+          3.9,
+          4.06,
+          4.2,
+          4.36,
+          4.62,
+          4.92,
+          5.8,
+          5.98,
+          6.1,
+          6.28,
+          6.48,
+          6.66,
+          6.92,
+          7.52,
+          7.74,
+          7.94,
+          8.1,
+          8.22,
+          8.5,
+          9.28,
+          9.46,
+          9.62,
+          9.8,
+          10.02,
+          10.16,
+          10.34,
+          10.48,
+          10.62,
+          10.76,
+          11.62,
+          11.78,
+          11.92,
+          12.08,
+          12.24,
+          12.4,
+          12.58,
+          12.8,
+          12.98,
+          13.18,
+          13.42
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-d061efd24c8e.wav",
+        "sha256": "d061efd24c8e4558e83eb9ef44c684aa2d284b6039f1a723e525f27bbadd5c51",
+        "text": "陶渊明是东晋诗人，曾辞官归田。他写采菊、饮酒和傍晚归巢的鸟，用平常的生活讲述内心的自在。"
+      }
+    }
+  },
+  "note": {
+    "text": "虽然住在人间，诗人心里宁静，便觉得远离喧闹。他在东篱下采菊，抬眼看见南山，望着傍晚结伴归来的鸟，感到一种难以说尽的自在。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS4_11.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/4f64356a-8df7-4579-9400-e32c9a7f6718.pkg/pdf.pdf#page=153",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS4_11.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "陶渊明",
+    "text": "陶渊明是东晋诗人，曾辞官归田。他写采菊、饮酒和傍晚归巢的鸟，用平常的生活讲述内心的自在。",
+    "sourceName": "香港教育局",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS4_11.pdf"
+  }
+}
