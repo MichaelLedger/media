@@ -1892,6 +1892,14 @@
       "text": "朗",
       "file": "46fb889ca64c4164fb7c49d4199d9bf8680a194554ee646f750531b30ac0a56b.wav"
     },
+    "hǒng": {
+      "text": "哄",
+      "file": "ddb2b55df6b879548922256253197e07cf6844599681a1d94cf092d17f5ecfac.wav"
+    },
+    "hē": {
+      "text": "喝",
+      "file": "b0023070e2230ae46518e1bf39f4823ce1f6b49aaa549f34036d2f1af602c5bb.wav"
+    },
     "dāo": {
       "text": "刀",
       "file": "5b3273cf78312f5897ac19584b71c3061c891b9178aeb4c9f7cfd0e8a9d3139d.wav"
@@ -1928,9 +1936,17 @@
       "text": "含",
       "file": "630cc0d01ead3422422834ad1cb36fce4cf744f4756d1d45b975c9b064831d96.wav"
     },
+    "chuāng": {
+      "text": "窗",
+      "file": "eda56377939d9438d2dc1adcefd522e8c041e97f5c7c76cc50e0f03166501e58.wav"
+    },
     "lú": {
       "text": "炉",
       "file": "54fba418131a909cde9e45ae94de9087e15ae3479d5f713fe43ca2c70b12362c.wav"
+    },
+    "yān": {
+      "text": "烟",
+      "file": "c9518fad6f497741bcf98aca4f80332f23a4cc9dfdba10940742bb5b3148b288.wav"
     },
     "chuí": {
       "text": "垂",
@@ -1939,6 +1955,10 @@
     "luàn": {
       "text": "乱",
       "file": "774a3f6aeb4d0e4532363432ca165cc085e7591d7fdb17c841131feb11ea1bb8.wav"
+    },
+    "zhèn": {
+      "text": "阵",
+      "file": "dc69deb8e43edd7cde955cd5dc510004fae535b5af46e9a68a992cd1920b570e.wav"
     },
     "chán": {
       "text": "蝉",
