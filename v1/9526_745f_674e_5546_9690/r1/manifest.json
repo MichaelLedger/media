@@ -1,0 +1,254 @@
+{
+  "readings": [
+    {
+      "text": "锦瑟",
+      "pinyin": [
+        "jin3",
+        "se4"
+      ]
+    },
+    {
+      "text": "唐李商隐",
+      "pinyin": [
+        "tang2",
+        "li3",
+        "shang1",
+        "yin3"
+      ]
+    },
+    {
+      "text": "锦瑟无端五十弦一弦一柱思华年",
+      "pinyin": [
+        "jin3",
+        "se4",
+        "wu2",
+        "duan1",
+        "wu3",
+        "shi2",
+        "xian2",
+        "yi4",
+        "xian2",
+        "yi2",
+        "zhu4",
+        "si1",
+        "hua2",
+        "nian2"
+      ]
+    },
+    {
+      "text": "庄生晓梦迷蝴蝶望帝春心托杜鹃",
+      "pinyin": [
+        "zhuang1",
+        "sheng1",
+        "xiao3",
+        "meng4",
+        "mi2",
+        "hu2",
+        "die2",
+        "wang4",
+        "di4",
+        "chun1",
+        "xin1",
+        "tuo1",
+        "du4",
+        "juan1"
+      ]
+    },
+    {
+      "text": "沧海月明珠有泪蓝田日暖玉生烟",
+      "pinyin": [
+        "cang1",
+        "hai3",
+        "yue4",
+        "ming2",
+        "zhu1",
+        "you3",
+        "lei4",
+        "lan2",
+        "tian2",
+        "ri4",
+        "nuan3",
+        "yu4",
+        "sheng1",
+        "yan1"
+      ]
+    },
+    {
+      "text": "此情可待成追忆只是当时已惘然",
+      "pinyin": [
+        "ci3",
+        "qing2",
+        "ke3",
+        "dai4",
+        "cheng2",
+        "zhui1",
+        "yi4",
+        "zhi3",
+        "shi4",
+        "dang1",
+        "shi2",
+        "yi3",
+        "wang3",
+        "ran2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-d1cd07da65c1.wav",
+        "sha256": "d1cd07da65c17b5fcc9e2e5b10cae7316547c186eadb7cf6001e7cf283a2a1e1",
+        "starts": [
+          0.06,
+          0.54,
+          1.66,
+          2.52,
+          2.84,
+          3.18,
+          4.54,
+          4.98,
+          5.28,
+          5.52,
+          5.9,
+          6.22,
+          6.54,
+          7.9,
+          8.28,
+          8.58,
+          8.88,
+          9.92,
+          10.44,
+          10.84,
+          12.88,
+          13.32,
+          13.7,
+          14.04,
+          15.12,
+          15.68,
+          16.14,
+          17.38,
+          17.76,
+          18.06,
+          18.52,
+          19.54,
+          20.06,
+          20.62,
+          22.58,
+          23.0,
+          23.46,
+          23.78,
+          24.18,
+          24.54,
+          24.96,
+          26.44,
+          26.94,
+          27.36,
+          27.8,
+          29.08,
+          29.84,
+          30.38,
+          33.3,
+          33.78,
+          34.64,
+          35.0,
+          35.38,
+          35.82,
+          36.2,
+          38.34,
+          38.76,
+          39.02,
+          39.52,
+          40.78,
+          41.22,
+          41.82
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-5959987d02a8.wav",
+        "sha256": "5959987d02a80c601a7dbd5bcce1cf180bcc62c7a28e6fe125822ce645b75830",
+        "text": "听到锦瑟的弦音，诗人想起年轻时的往事。蝴蝶、杜鹃、海月和玉烟一一浮现，美得像梦，也难以把握。那些感情在当时就已令人惘然。",
+        "starts": [
+          1.42,
+          1.62,
+          1.84,
+          2.12,
+          2.28,
+          2.46,
+          2.72,
+          3.36,
+          3.52,
+          3.76,
+          3.96,
+          4.12,
+          4.28,
+          4.48,
+          4.58,
+          4.68,
+          4.96,
+          5.92,
+          6.16,
+          6.68,
+          6.92,
+          7.38,
+          7.62,
+          7.8,
+          7.94,
+          8.12,
+          8.38,
+          8.52,
+          8.72,
+          8.94,
+          9.5,
+          9.68,
+          9.82,
+          9.98,
+          10.44,
+          10.56,
+          10.7,
+          10.86,
+          11.08,
+          11.74,
+          11.86,
+          11.98,
+          12.16,
+          12.32,
+          12.48,
+          12.72,
+          12.82,
+          12.98,
+          13.08,
+          13.24,
+          13.4,
+          13.6
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-a526b5c7dbf2.wav",
+        "sha256": "a526b5c7dbf2cf62c85e9b944c895f2d435496ddb528a5c774d03d87619743b4",
+        "text": "李商隐字义山，是晚唐诗人。他常用月亮、灯烛和旧日传说写难以说清的心事。读他的诗，可以先留意眼前的景物，再体会它带来的情绪。"
+      }
+    }
+  },
+  "note": {
+    "text": "听到锦瑟的弦音，诗人想起年轻时的往事。蝴蝶、杜鹃、海月和玉烟一一浮现，美得像梦，也难以把握。那些感情在当时就已令人惘然。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=62",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://dxyw0831.yibinu.edu.cn/__local/D/0E/D5/EA71BEF3739BF8CA5518DE97EC2_9EF997CA_C6919.pdf#page=44",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=62"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李商隐",
+    "text": "李商隐字义山，是晚唐诗人。他常用月亮、灯烛和旧日传说写难以说清的心事。读他的诗，可以先留意眼前的景物，再体会它带来的情绪。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=24412"
+  }
+}
