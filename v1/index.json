@@ -663,6 +663,86 @@
     "pán": {
       "text": "盘",
       "file": "69469fe4d619bf314c9d87b93c78e4bc07d8ae760d95c017b0affd35e8c25620.wav"
+    },
+    "piāo": {
+      "text": "飘",
+      "file": "d883aaf7c77d8101b68ddafc700a3aad1d9e5a3065d238960d29c10ba9600f17.wav"
+    },
+    "shèng": {
+      "text": "盛",
+      "file": "4742319aeefb1b7102609ee560c2a4ee7f28ce14e211de85fd1bd800e31f5941.wav"
+    },
+    "wàng": {
+      "text": "望",
+      "file": "ee1edcaf4dca95ca4418aa6bc2da81b96fcb987eac56e28b4f498fa52fdeb93c.wav"
+    },
+    "bào": {
+      "text": "抱",
+      "file": "4770a2f68f788a5300bd21d0d95f2289af212d5389a200f00e17c47c59a48009.wav"
+    },
+    "biàn": {
+      "text": "辫",
+      "file": "94bf4f0722d1bd52595b13ded4358c5afae8c7e99b4962b4091f6b64a81ee73e.wav"
+    },
+    "zhuī": {
+      "text": "追",
+      "file": "90ab841b4c5345563bfc43b1de0ecfd442218f3c6166fdb297a0e1994c41d166.wav"
+    },
+    "gǎn": {
+      "text": "赶",
+      "file": "c7a1dc348db94cf689d5d18d0c179896a5ca1314cb378d289482f98251f36097.wav"
+    },
+    "guò": {
+      "text": "过",
+      "file": "4e6e37b5c85b7c629c51882f667029f44e3d2463ca04e4383728a508179b20da.wav"
+    },
+    "biān": {
+      "text": "边",
+      "file": "582bc44095201f126f7779d5dda9820895fefb940382d6104395920abc209c8a.wav"
+    },
+    "pá": {
+      "text": "爬",
+      "file": "650319fbfde7424276768738d606680cfa50cefc1dcc28cf5829f6b02b2114c2.wav"
+    },
+    "diàn": {
+      "text": "电",
+      "file": "ac1397eb4ff7ba53f7905f32f498315d903d57cdb706676ff570a06a5e5859e0.wav"
+    },
+    "guǎng": {
+      "text": "广",
+      "file": "6b7ddd36e4eb4acd2555bb32bb51a52a1b15027f258855330448fa4a6772795a.wav"
+    },
+    "fāng": {
+      "text": "方",
+      "file": "5fc04a91edb54b5625aef08755f9ed7c6457121beb26e131c03650ff154e2b05.wav"
+    },
+    "píng": {
+      "text": "平",
+      "file": "901957fd09eef8f789624519a88a487219d367e353003bdd5a55aaac79d836c3.wav"
+    },
+    "xī": {
+      "text": "西",
+      "file": "84d6de577a9346c8f29bf712e152ea282e1ad25408caeb5590440a4882fba8d8.wav"
+    },
+    "pí": {
+      "text": "皮",
+      "file": "aef008014f8248aff7baffb042a1775385e86ee932ce9fe84878eee651a07ca9.wav"
+    },
+    "yòng": {
+      "text": "用",
+      "file": "9b2cef062a1219429849ea8311cd79200f88c6fa6afa83d2d8ee933733e97949.wav"
+    },
+    "zhèng": {
+      "text": "正",
+      "file": "d4f2480904b6ce33c42c24dfde0582cd0c678261d8bd2182728b443183fed88a.wav"
+    },
+    "wàn": {
+      "text": "万",
+      "file": "53d5110c8a7a8dfd0928de0f663ee766fb05493de4b3d8498f62efc7c33e9082.wav"
+    },
+    "dīng": {
+      "text": "丁",
+      "file": "98dd6c26330d037fa2f152ee0692efa07a054230160b051a942313f41a0bc196.wav"
     }
   }
 }
