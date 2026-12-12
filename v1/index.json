@@ -452,6 +452,10 @@
       "text": "办",
       "file": "45d7da35b3dbe7af280893b5e1aa37fea3700e04f465f520f0b5178f47d563e6.wav"
     },
+    "zào": {
+      "text": "造",
+      "file": "c1351c7c916da1be2a73851717ac03da0e627a120d4f4e3f77f882413d331d84.wav"
+    },
     "zhī": {
       "text": "知",
       "file": "68405f23185715c23076e68596fd07c35578518f5bb441123e6de59cdd375610.wav"
@@ -464,6 +468,10 @@
       "text": "果",
       "file": "4a9c78061ab4c344aa3ac3a68475298277bdce97e5bb2fc89bb49b34a34e2456.wav"
     },
+    "zǎo": {
+      "text": "早",
+      "file": "932f19748f3cc449d2341af926ec184d43e8793ad7ce0b56d8e644c59911b7ef.wav"
+    },
     "bāo": {
       "text": "包",
       "file": "e39559e82ac2e453aded27764c1af80d6b85484b89aabb01f29680c4e6a08090.wav"
@@ -471,6 +479,10 @@
     "xīn": {
       "text": "心",
       "file": "46ac43929582356533a2e8a2caa8639057a274630c1a8f309a118d6823fad0ba.wav"
+    },
+    "jǐ": {
+      "text": "己",
+      "file": "965f62b76b8856c2923e3c1382958307eac6f6bc55793c4d56dbe2c6ed7a06d4.wav"
     },
     "hòu": {
       "text": "后",
@@ -488,6 +500,10 @@
       "text": "牙",
       "file": "4f8c6e98b578d26f253e1944bb0c9d35915d9cb5770009f899591df7b6a8f60c.wav"
     },
+    "chuān": {
+      "text": "穿",
+      "file": "2899e10a3f1de443475d70f672cae38ef3ee73c1be202e54b2fcea295cea8ccd.wav"
+    },
     "sè": {
       "text": "色",
       "file": "aa88cfd4e3bd77c77239732a41ded67400e02cea1b6d656989cb3d26c114d422.wav"
@@ -499,6 +515,10 @@
     "péng": {
       "text": "朋",
       "file": "4ae03c52602d1fefbd74e79bde7bfdcfd86ceb18de18429c13a41567ad298ab0.wav"
+    },
+    "jiào": {
+      "text": "叫",
+      "file": "f506c3cbf1b4c225fa0919e5b44c5d93d55ccda0c5b1a2937f281509162e49b7.wav"
     },
     "chuáng": {
       "text": "床",
@@ -516,6 +536,10 @@
       "text": "低",
       "file": "33f93531da57bca3eb391f07916fba31c89d85d966ed614dbdbf57b896a4c194.wav"
     },
+    "yí": {
+      "text": "疑",
+      "file": "73d173c5d7f196d54a9b466c0c9435768631b4704167f2b5bff5d6fdf6bfc8e9.wav"
+    },
     "gù": {
       "text": "故",
       "file": "57544d7e8974ca89d10e96b297599e66df89f43d6a2f1688bc61b315b2d38e03.wav"
@@ -527,6 +551,14 @@
     "qiū": {
       "text": "秋",
       "file": "301ddd2a3037ff851e907c49a204225c62886b329988470fdcd30f7d1da87c84.wav"
+    },
+    "qì": {
+      "text": "气",
+      "file": "b9eb316bf94b8e0024b5abb2e5b1f7fcae637d4b66ae179150d8a0c2dfdf9beb.wav"
+    },
+    "le": {
+      "text": "了",
+      "file": "61098a4bf2a5e216533e5f2994d8f290308b310f2efa046548a96302afe412ea.wav"
     },
     "piàn": {
       "text": "片",
