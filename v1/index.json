@@ -2748,6 +2748,10 @@
       "text": "格",
       "file": "89aa6089e5965d8a8f5d2c1d8ad88b3eae0db2d4d7f90395f3bd0b6c157a8a99.wav"
     },
+    "diē": {
+      "text": "跌",
+      "file": "f66fd7c3f976fabf2f9a80ef9cf9e148c8e25f29bb3daae76381d4ac7f0c915d.wav"
+    },
     "pì": {
       "text": "辟",
       "file": "9f6a5d2d2e76203ee4246a2d828d7310395bf8a1f32ee30d8654f10a7571252c.wav"
@@ -2759,6 +2763,10 @@
     "měng": {
       "text": "猛",
       "file": "2383c6ce7fdb3d3a0457f11278e04fbdc90e055ca37de9bfe76986e29ea4f0da.wav"
+    },
+    "wěn": {
+      "text": "稳",
+      "file": "e300bf68a9ba9bffa2b4718b8f277146ef05ec41f3f4a0d06d74cc807b359576.wav"
     },
     "sú": {
       "text": "俗",
@@ -2775,6 +2783,10 @@
     "wò": {
       "text": "握",
       "file": "5d26bf850f85df459cede24183107b46145f72e40aa07d616478379e1e0ce803.wav"
+    },
+    "hūn": {
+      "text": "昏",
+      "file": "97717cfbc8e2ef450ccc0cb673de953cc8b0f42e7a03eabdd84592d6b21e5295.wav"
     },
     "gǎi": {
       "text": "改",
