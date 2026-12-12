@@ -1,0 +1,219 @@
+{
+  "readings": [
+    {
+      "text": "过故人庄",
+      "pinyin": [
+        "guo4",
+        "gu4",
+        "ren2",
+        "zhuang1"
+      ]
+    },
+    {
+      "text": "唐孟浩然",
+      "pinyin": [
+        "tang2",
+        "meng4",
+        "hao4",
+        "ran2"
+      ]
+    },
+    {
+      "text": "故人具鸡黍邀我至田家",
+      "pinyin": [
+        "gu4",
+        "ren2",
+        "ju4",
+        "ji1",
+        "shu3",
+        "yao1",
+        "wo3",
+        "zhi4",
+        "tian2",
+        "jia1"
+      ]
+    },
+    {
+      "text": "绿树村边合青山郭外斜",
+      "pinyin": [
+        "lü4",
+        "shu4",
+        "cun1",
+        "bian1",
+        "he2",
+        "qing1",
+        "shan1",
+        "guo1",
+        "wai4",
+        "xie2"
+      ]
+    },
+    {
+      "text": "开轩面场圃把酒话桑麻",
+      "pinyin": [
+        "kai1",
+        "xuan1",
+        "mian4",
+        "chang3",
+        "pu3",
+        "ba3",
+        "jiu3",
+        "hua4",
+        "sang1",
+        "ma2"
+      ]
+    },
+    {
+      "text": "待到重阳日还来就菊花",
+      "pinyin": [
+        "dai4",
+        "dao4",
+        "chong2",
+        "yang2",
+        "ri4",
+        "huan2",
+        "lai2",
+        "jiu4",
+        "ju2",
+        "hua1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-531b300f4668.wav",
+        "sha256": "531b300f4668b921cadad7ba48a72983ff8c6e70c16257772eda0d84355a8ce7",
+        "starts": [
+          0.06,
+          0.54,
+          0.86,
+          1.28,
+          3.12,
+          4.58,
+          5.06,
+          5.48,
+          7.02,
+          7.48,
+          7.98,
+          8.48,
+          9.12,
+          10.16,
+          10.76,
+          11.32,
+          11.78,
+          12.34,
+          14.44,
+          14.98,
+          15.44,
+          15.84,
+          16.26,
+          17.58,
+          18.18,
+          18.86,
+          19.44,
+          20.06,
+          21.86,
+          22.46,
+          23.02,
+          23.6,
+          24.12,
+          25.38,
+          25.96,
+          26.54,
+          27.24,
+          27.72,
+          29.34,
+          29.84,
+          30.9,
+          31.5,
+          32.04,
+          33.26,
+          33.92,
+          34.52,
+          35.14,
+          35.86
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-1b370738dfa4.wav",
+        "sha256": "1b370738dfa4463d9a8148bba633f85f848059e3bfc0db37912273268d37c1c3",
+        "text": "老朋友备好饭菜，请诗人来到绿树环绕的村庄。两人推窗对着菜园，端起酒杯聊庄稼，还约好重阳节再一起赏菊。",
+        "starts": [
+          2.3,
+          2.48,
+          2.68,
+          2.82,
+          2.96,
+          3.14,
+          3.34,
+          3.96,
+          4.18,
+          4.3,
+          4.46,
+          4.6,
+          4.74,
+          4.92,
+          5.1,
+          5.24,
+          5.36,
+          5.46,
+          5.66,
+          6.32,
+          6.46,
+          6.62,
+          6.82,
+          7.06,
+          7.16,
+          7.3,
+          7.48,
+          7.88,
+          8.06,
+          8.18,
+          8.34,
+          8.48,
+          8.68,
+          8.84,
+          9.34,
+          9.46,
+          9.6,
+          9.74,
+          9.86,
+          10.04,
+          10.22,
+          10.38,
+          10.5,
+          10.62,
+          10.82
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-4b4736c3241e.wav",
+        "sha256": "4b4736c3241ecb96cf25537aa68e4158d49bd42de94ac735d45f2375f68befb4",
+        "text": "孟浩然是唐代襄阳诗人，常写田园和旅途。他能从清晨的一阵鸟鸣想到夜雨，也能把旅人眼中的江月写得像身边的朋友。"
+      }
+    }
+  },
+  "note": {
+    "text": "老朋友备好饭菜，请诗人来到绿树环绕的村庄。两人推窗对着菜园，端起酒杯聊庄稼，还约好重阳节再一起赏菊。",
+    "source": "https://paper.people.com.cn/rmrbwap/html/2024-05/14/nw.D110000renmrb_20240514_1-20.htm",
+    "sourceName": "paper.people.com.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E5%85%AD%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=19",
+    "explanationSource": "https://paper.people.com.cn/rmrbwap/html/2024-05/14/nw.D110000renmrb_20240514_1-20.htm"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "孟浩然",
+    "text": "孟浩然是唐代襄阳诗人，常写田园和旅途。他能从清晨的一阵鸟鸣想到夜雨，也能把旅人眼中的江月写得像身边的朋友。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93956"
+  }
+}
