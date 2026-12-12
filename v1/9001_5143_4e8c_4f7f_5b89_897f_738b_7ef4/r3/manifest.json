@@ -1,0 +1,203 @@
+{
+  "readings": [
+    {
+      "text": "送元二使安西",
+      "pinyin": [
+        "song4",
+        "yuan2",
+        "er4",
+        "shi3",
+        "an1",
+        "xi1"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "渭城朝雨浥轻尘",
+      "pinyin": [
+        "wei4",
+        "cheng2",
+        "chao2",
+        "yu3",
+        "yi4",
+        "qing1",
+        "chen2"
+      ]
+    },
+    {
+      "text": "客舍青青柳色新",
+      "pinyin": [
+        "ke4",
+        "she3",
+        "qing1",
+        "qing1",
+        "liu3",
+        "se4",
+        "xin1"
+      ]
+    },
+    {
+      "text": "劝君更尽一杯酒",
+      "pinyin": [
+        "quan4",
+        "jun1",
+        "geng4",
+        "jin3",
+        "yi4",
+        "bei1",
+        "jiu3"
+      ]
+    },
+    {
+      "text": "西出阳关无故人",
+      "pinyin": [
+        "xi1",
+        "chu1",
+        "yang2",
+        "guan1",
+        "wu2",
+        "gu4",
+        "ren2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-bab5f33a4d86.wav",
+        "sha256": "bab5f33a4d86e9ef6108dfaeceea53a84970a1ffc11c874a38fd2964f6dd8e73",
+        "starts": [
+          0.14,
+          0.4,
+          0.66,
+          1.0,
+          1.36,
+          1.7,
+          2.72,
+          3.52,
+          3.84,
+          5.42,
+          5.7,
+          6.0,
+          6.32,
+          6.68,
+          6.94,
+          7.24,
+          8.12,
+          8.38,
+          8.7,
+          8.98,
+          9.36,
+          9.76,
+          10.08,
+          11.28,
+          11.58,
+          11.84,
+          12.1,
+          12.54,
+          12.86,
+          13.16,
+          14.18,
+          14.54,
+          14.84,
+          15.2,
+          15.68,
+          16.12,
+          16.44
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-790294fc0991.wav",
+        "sha256": "790294fc0991ac8c59fcec474c16ed6a6c59f19377672f1cdd6d1c5de882fbe3",
+        "text": "清晨的小雨洗净路上尘土，客舍边的柳树格外清新。朋友即将西行，诗人劝他再喝一杯，因为向西出了阳关，就见不到老朋友了。",
+        "starts": [
+          0.54,
+          0.74,
+          0.84,
+          0.96,
+          1.22,
+          1.46,
+          1.66,
+          2.1,
+          2.4,
+          2.66,
+          2.96,
+          3.52,
+          3.74,
+          3.92,
+          4.06,
+          4.16,
+          4.48,
+          4.82,
+          5.02,
+          5.3,
+          5.58,
+          6.14,
+          6.3,
+          6.46,
+          6.58,
+          6.8,
+          7.02,
+          7.56,
+          7.7,
+          7.88,
+          8.08,
+          8.34,
+          8.56,
+          8.74,
+          8.9,
+          9.6,
+          9.72,
+          9.9,
+          10.16,
+          10.36,
+          10.48,
+          10.58,
+          10.88,
+          11.32,
+          11.44,
+          11.62,
+          11.74,
+          11.92,
+          12.1,
+          12.3,
+          12.48
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-507abd054fac.wav",
+        "sha256": "507abd054fac86fff5fafa7a92097515701082094f071a87afea9587b5204632",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "清晨的小雨洗净路上尘土，客舍边的柳树格外清新。朋友即将西行，诗人劝他再喝一杯，因为向西出了阳关，就见不到老朋友了。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=43",
+    "sourceName": "张家界学院文学院"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E5%85%AD%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=117",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=43"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
