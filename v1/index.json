@@ -1827,6 +1827,70 @@
     "chái": {
       "text": "柴",
       "file": "4c34ce3998187e081af77b5897560ddd8d37224d23d495404e9bf2604c69462f.wav"
+    },
+    "láng": {
+      "text": "狼",
+      "file": "2fd8ab75ec0c761362366ebf67a699a1044d853813056f5b50c4ccccf1dc5f73.wav"
+    },
+    "huǐ": {
+      "text": "悔",
+      "file": "ef6c519a4bc63fa5bb096ce265d6e004c979fa38a8771fe3d7eb35f1da3f0f7a.wav"
+    },
+    "pái": {
+      "text": "排",
+      "file": "451c900ec2ceada26e8cb2cdf5d8c5627d01826f93b4d95fb420b94ee5a9afa0.wav"
+    },
+    "kào": {
+      "text": "靠",
+      "file": "72281b792aee4ace563f88eee9095f19936e5e124b640e4a74a588d4620696c0.wav"
+    },
+    "shěn": {
+      "text": "审",
+      "file": "c37ca57163031159d0c3f8696eb2c063054cf445e13bb21e71d4db2ec01c290c.wav"
+    },
+    "shú": {
+      "text": "熟",
+      "file": "2b1a05d67b564b0cf391876efb2d6c93c22a005a86a68c7f10a5f403171899a4.wav"
+    },
+    "sài": {
+      "text": "赛",
+      "file": "65932f3805b95e4053e781f0e4c085a18615324b6f5922bb8d94d3d564227086.wav"
+    },
+    "téng": {
+      "text": "疼",
+      "file": "8a50fbb27bbe1becfcad3e83c7e774fbc2d0abf6e4456ba5ae1e449e5e7ce435.wav"
+    },
+    "suī": {
+      "text": "虽",
+      "file": "38c3cf3b880e891b98ffb51f2872062004197476c53702a7c99792fb5b48f0ac.wav"
+    },
+    "kuáng": {
+      "text": "狂",
+      "file": "537206eb9b0bb20797332127915a07e454f4f1c5dde46115bde9a86ab500f461.wav"
+    },
+    "qióng": {
+      "text": "穷",
+      "file": "8434c41dde9fe905589d4fd78a08a00d500f6b12aa75c06279322c24f811bbe2.wav"
+    },
+    "jú": {
+      "text": "局",
+      "file": "79332f42bec1712d60fe1a8333731f6d012608cf68e2e856b31abcdc95a963b7.wav"
+    },
+    "káng": {
+      "text": "扛",
+      "file": "79837488d4f058a167bb8c9a24a17c9d5fac9342ce9e720cfc7f8ae57539003a.wav"
+    },
+    "xùn": {
+      "text": "迅",
+      "file": "21fd10d4a8a62a9a1262983b00802d163e5d1217365af2313a8afabd44fe7544.wav"
+    },
+    "pó": {
+      "text": "婆",
+      "file": "48603dc6c53171ea559e0d4d344c41299966bba13f41d4d266ae2392248fdd60.wav"
+    },
+    "fán": {
+      "text": "烦",
+      "file": "42e4b60368f7d8b6ba04bf53d0d1afa2910f246c8089f46b3a07e79f75a2fc33.wav"
     }
   }
 }
