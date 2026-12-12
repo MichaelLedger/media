@@ -140,6 +140,10 @@
       "text": "田",
       "file": "16e6e7372e8f48f7f1ad49326fdf1c08473f1dea0b38e659c199994e5107924a.wav"
     },
+    "hé": {
+      "text": "禾",
+      "file": "7dfbe0eab96510b11c9a2671d83019cd52953211294db5f917ffa0b7cc84f534.wav"
+    },
     "yún": {
       "text": "云",
       "file": "ebbe2137a3d583aa1b8340172f7deda6d43d62a7c60cf93da7a61ae3dec03904.wav"
@@ -216,6 +220,10 @@
       "text": "羊",
       "file": "6211bfdd6962636aa6675e8292abc7e277e17cd6f00e40db89aecce67d55795b.wav"
     },
+    "mén": {
+      "text": "门",
+      "file": "2a0a40926e27b36ddae3577b843a6307bf0ba74f1a5cd124c8153765a892ba2c.wav"
+    },
     "chē": {
       "text": "车",
       "file": "d9e38cef71bae8de5bdbe436c2a465005abb316332b68949f606047aa032942d.wav"
@@ -240,6 +248,10 @@
       "text": "少",
       "file": "78e10bdc492e46e5bda7c0090a266f76d716074c6f67c5dad08654724b6f104b.wav"
     },
+    "zhǎng": {
+      "text": "长",
+      "file": "07ad1c48379bdc7c24d7225021eb41d9e4a501d63ee8bb2f836c7f993777215b.wav"
+    },
     "duǎn": {
       "text": "短",
       "file": "a1fb795d95df86282fbefbb23db05bf371a240b0e2e9fbb39ce8d65ad977555e.wav"
@@ -251,6 +263,10 @@
     "hóng": {
       "text": "红",
       "file": "93debfc953263705e361b64f37be4c031918d24ea9cfa70dbcde1ac2c2b197f1.wav"
+    },
+    "hēi": {
+      "text": "黑",
+      "file": "94373954162e3cd8c323ca82d4f4d558b1dcba7140068977dc36cf948f90056c.wav"
     },
     "lǜ": {
       "text": "绿",
