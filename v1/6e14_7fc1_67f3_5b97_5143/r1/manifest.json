@@ -1,0 +1,217 @@
+{
+  "readings": [
+    {
+      "text": "渔翁",
+      "pinyin": [
+        "yu2",
+        "weng1"
+      ]
+    },
+    {
+      "text": "唐柳宗元",
+      "pinyin": [
+        "tang2",
+        "liu3",
+        "zong1",
+        "yuan2"
+      ]
+    },
+    {
+      "text": "渔翁夜傍西岩宿晓汲清湘燃楚竹",
+      "pinyin": [
+        "yu2",
+        "weng1",
+        "ye4",
+        "bang4",
+        "xi1",
+        "yan2",
+        "su4",
+        "xiao3",
+        "ji2",
+        "qing1",
+        "xiang1",
+        "ran2",
+        "chu3",
+        "zhu2"
+      ]
+    },
+    {
+      "text": "烟销日出不见人欸乃一声山水绿",
+      "pinyin": [
+        "yan1",
+        "xiao1",
+        "ri4",
+        "chu1",
+        "bu2",
+        "jian4",
+        "ren2",
+        "ai3",
+        "nai3",
+        "yi4",
+        "sheng1",
+        "shan1",
+        "shui3",
+        "lü4"
+      ]
+    },
+    {
+      "text": "回看天际下中流岩上无心云相逐",
+      "pinyin": [
+        "hui2",
+        "kan4",
+        "tian1",
+        "ji4",
+        "xia4",
+        "zhong1",
+        "liu2",
+        "yan2",
+        "shang4",
+        "wu2",
+        "xin1",
+        "yun2",
+        "xiang1",
+        "zhu2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-f33b0c55d8f1.wav",
+        "sha256": "f33b0c55d8f1858b81e4a75057736df44006eed017b8f0e4ac8884a237100851",
+        "starts": [
+          0.04,
+          0.26,
+          1.26,
+          2.22,
+          2.52,
+          2.78,
+          4.26,
+          4.46,
+          4.72,
+          4.98,
+          5.42,
+          5.64,
+          5.92,
+          6.96,
+          7.36,
+          7.6,
+          7.9,
+          8.54,
+          9.02,
+          9.34,
+          11.0,
+          11.3,
+          11.56,
+          11.78,
+          11.98,
+          12.12,
+          12.32,
+          13.24,
+          13.64,
+          13.96,
+          14.22,
+          14.76,
+          15.22,
+          15.54,
+          16.72,
+          16.98,
+          17.22,
+          17.52,
+          17.9,
+          18.26,
+          18.48,
+          20.52,
+          21.08,
+          21.7,
+          22.2,
+          22.62,
+          23.44,
+          24.08
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-d4012bf678c9.wav",
+        "sha256": "d4012bf678c9f3b7f2f1815986f0f2efd45165dac5327c0cc74aca55cb972f7a",
+        "text": "渔翁夜宿山边，天亮汲水、烧竹做饭。日出烟散，还未看清人影，水上忽然响起一声渔歌。小船顺流远去，山间白云自在追逐。",
+        "starts": [
+          1.1,
+          1.24,
+          1.46,
+          1.66,
+          1.8,
+          2.02,
+          2.56,
+          2.8,
+          3.06,
+          3.3,
+          3.74,
+          3.98,
+          4.14,
+          4.4,
+          5.06,
+          5.28,
+          5.44,
+          5.74,
+          6.22,
+          6.4,
+          6.56,
+          6.76,
+          6.94,
+          7.12,
+          7.92,
+          8.14,
+          8.4,
+          8.52,
+          8.72,
+          8.96,
+          9.06,
+          9.18,
+          9.38,
+          9.6,
+          10.46,
+          10.74,
+          11.0,
+          11.22,
+          11.44,
+          11.66,
+          12.48,
+          12.74,
+          12.98,
+          13.2,
+          13.64,
+          13.84,
+          14.08,
+          14.34
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-c9e8d9a38e60.wav",
+        "sha256": "c9e8d9a38e607f7c0c3e7196dd0faaa797e80661133dcd1efaecd534fa76ad68",
+        "text": "柳宗元字子厚，是唐代文学家。他在永州生活时写下许多山水诗文。《江雪》里的小船和《渔翁》里的渔歌，都把人带进安静的山水间。"
+      }
+    }
+  },
+  "note": {
+    "text": "渔翁夜宿山边，天亮汲水、烧竹做饭。日出烟散，还未看清人影，水上忽然响起一声渔歌。小船顺流远去，山间白云自在追逐。",
+    "source": "https://dsfz.yzcity.gov.cn/yzdqw/jzjz/202004/8b6a084e598d4376b68a0df2b92c59e8/files/a6dc9114c2f94047840b132aed901888.pdf#page=360",
+    "sourceName": "dsfz.yzcity.gov.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://dsfz.yzcity.gov.cn/yzdqw/jzjz/202004/8b6a084e598d4376b68a0df2b92c59e8/files/a6dc9114c2f94047840b132aed901888.pdf#page=360",
+    "explanationSource": "https://dsfz.yzcity.gov.cn/yzdqw/jzjz/202004/8b6a084e598d4376b68a0df2b92c59e8/files/a6dc9114c2f94047840b132aed901888.pdf#page=360"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "柳宗元",
+    "text": "柳宗元字子厚，是唐代文学家。他在永州生活时写下许多山水诗文。《江雪》里的小船和《渔翁》里的渔歌，都把人带进安静的山水间。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3605"
+  }
+}
