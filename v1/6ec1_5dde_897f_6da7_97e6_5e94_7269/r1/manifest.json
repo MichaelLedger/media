@@ -1,0 +1,191 @@
+{
+  "readings": [
+    {
+      "text": "滁州西涧",
+      "pinyin": [
+        "chu2",
+        "zhou1",
+        "xi1",
+        "jian4"
+      ]
+    },
+    {
+      "text": "唐韦应物",
+      "pinyin": [
+        "tang2",
+        "wei2",
+        "ying4",
+        "wu4"
+      ]
+    },
+    {
+      "text": "独怜幽草涧边生",
+      "pinyin": [
+        "du2",
+        "lian2",
+        "you1",
+        "cao3",
+        "jian4",
+        "bian1",
+        "sheng1"
+      ]
+    },
+    {
+      "text": "上有黄鹂深树鸣",
+      "pinyin": [
+        "shang4",
+        "you3",
+        "huang2",
+        "li2",
+        "shen1",
+        "shu4",
+        "ming2"
+      ]
+    },
+    {
+      "text": "春潮带雨晚来急",
+      "pinyin": [
+        "chun1",
+        "chao2",
+        "dai4",
+        "yu3",
+        "wan3",
+        "lai2",
+        "ji2"
+      ]
+    },
+    {
+      "text": "野渡无人舟自横",
+      "pinyin": [
+        "ye3",
+        "du4",
+        "wu2",
+        "ren2",
+        "zhou1",
+        "zi4",
+        "heng2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-ca96af691b61.wav",
+        "sha256": "ca96af691b613c53509cbed108acf588cb0d3564ec107b5de20db1e874c574fa",
+        "starts": [
+          0.08,
+          0.34,
+          0.62,
+          0.92,
+          1.8,
+          2.64,
+          2.9,
+          3.22,
+          4.42,
+          4.74,
+          5.08,
+          5.44,
+          5.78,
+          6.18,
+          6.52,
+          7.76,
+          8.06,
+          8.38,
+          8.7,
+          9.18,
+          9.58,
+          9.86,
+          11.02,
+          11.4,
+          11.72,
+          12.02,
+          12.34,
+          12.72,
+          13.12,
+          14.54,
+          14.96,
+          15.3,
+          15.6,
+          16.42,
+          16.94,
+          17.36
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-3d6c8f31be99.wav",
+        "sha256": "3d6c8f31be99161f08f4b8a413b293199390fc5d1ddd8bac7ea196c911f542d0",
+        "text": "诗人喜欢涧边安静的小草和深树里黄鹂的歌声。傍晚春潮带着雨水涌来，荒郊渡口空无一人，只有小船横在水面。",
+        "starts": [
+          1.52,
+          1.76,
+          2.1,
+          2.28,
+          2.48,
+          2.74,
+          2.96,
+          3.2,
+          3.36,
+          3.48,
+          3.82,
+          4.2,
+          4.42,
+          4.72,
+          4.92,
+          5.14,
+          5.38,
+          5.52,
+          5.66,
+          5.92,
+          7.04,
+          7.34,
+          7.64,
+          7.94,
+          8.24,
+          8.36,
+          8.5,
+          8.76,
+          8.94,
+          9.26,
+          10.14,
+          10.4,
+          10.64,
+          10.9,
+          11.16,
+          11.44,
+          11.62,
+          11.9,
+          12.68,
+          12.82,
+          13.0,
+          13.28,
+          13.54,
+          13.76,
+          13.96,
+          14.26
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-ad8e96a1c770.wav",
+        "sha256": "ad8e96a1c7704028db61c5459d4a39eb045a1f511f52d6afd7920f9d1691bdaa",
+        "text": "韦应物是唐代诗人，曾任苏州刺史。他的山水诗常从寻常景物写起，涧边的小草、无人照看的渡船，都能写得安静而生动。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人喜欢涧边安静的小草和深树里黄鹂的歌声。傍晚春潮带着雨水涌来，荒郊渡口空无一人，只有小船横在水面。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "韦应物",
+    "text": "韦应物是唐代诗人，曾任苏州刺史。他的山水诗常从寻常景物写起，涧边的小草、无人照看的渡船，都能写得安静而生动。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32822"
+  }
+}
