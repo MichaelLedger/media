@@ -1168,6 +1168,10 @@
       "text": "练",
       "file": "fbe96e842f0d8bfd3744986ade5db16869fc80b9537e81004be3483ea098732e.wav"
     },
+    "kǔ": {
+      "text": "苦",
+      "file": "20ae4263bf88a9887d354a9beb147c944a25048619226d6d788dcad30708015f.wav"
+    },
     "cháng": {
       "text": "常",
       "file": "f17a052c466a33cf68ddf18d28ed4d6f1c8bc7a530b401bdc4d62560525ca879.wav"
@@ -1180,9 +1184,17 @@
       "text": "选",
       "file": "29c72d80ed9fdaa8da12df2de82bcb602aa60c966844b992852cd90dbc1125f8.wav"
     },
+    "běi": {
+      "text": "北",
+      "file": "bf273f5435deb97bbe441e0b0be610a233d452ca937476ff9295efce653d3e55.wav"
+    },
     "jiāng": {
       "text": "江",
       "file": "8df933f2f7eb484f94ed58276d914ea758ecc9f71a32e0d62d97ac5b672d9633.wav"
+    },
+    "bāng": {
+      "text": "帮",
+      "file": "c087f2246139150f40f6ae7811fcacd30fee42da0b98c6527040e3aea59b8ec3.wav"
     },
     "qiú": {
       "text": "球",
@@ -1192,9 +1204,21 @@
       "text": "跳",
       "file": "43dbdf091bfd87151649b83a2f85411f3597cc28b97e19e3238a7432118397e5.wav"
     },
+    "gāng": {
+      "text": "刚",
+      "file": "42eaeaa02dd64a55ff7ac1d6d0ca462898e21fb6a9803564dfbeb2ad94f9fba2.wav"
+    },
     "lán": {
       "text": "兰",
       "file": "97395b0da295655074221b76968bb21761a7ecd59afbcf0f5511711fd72fb9af.wav"
+    },
+    "wǎn": {
+      "text": "晚",
+      "file": "50c3b22818429f55cfd52697d1060f5a9c7209389af883835187e117ea6dc282.wav"
+    },
+    "huá": {
+      "text": "华",
+      "file": "cc52f6dd6b081d0d17cd8946c04f3dff6379ce6d8dd7b201939d5c24608ef145.wav"
     },
     "céng": {
       "text": "层",
