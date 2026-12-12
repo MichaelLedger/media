@@ -1355,6 +1355,78 @@
     "pō": {
       "text": "坡",
       "file": "4af064d8a746a91c04fe48fe765f7496c8cdc20884554c722ecca629bd61e2c0.wav"
+    },
+    "zhāi": {
+      "text": "摘",
+      "file": "af51f385b2ec813f113cbe161ff4be180973555605255f6a7d66d5bb8dbb0958.wav"
+    },
+    "gōu": {
+      "text": "沟",
+      "file": "5e73e5dd0ec4a4ea72a6195c97ef3abb171af5329539a3cbbe57af43e211694d.wav"
+    },
+    "gòu": {
+      "text": "够",
+      "file": "bd4450a79ac8551c64303f3d61733b8fd23f06c9d503472e7f5aeccd4f7fbfd5.wav"
+    },
+    "lóng": {
+      "text": "龙",
+      "file": "8633b6d075d142b5a591753806959bb31850d2f98aca92dad0bc5caf03665a46.wav"
+    },
+    "tè": {
+      "text": "特",
+      "file": "860b6238c334b384c454ef176ed7fa49decabf7c508a6705322b90b88dfc5d97.wav"
+    },
+    "fèng": {
+      "text": "凤",
+      "file": "ebd67fdbcc696ba3810f69a5d11559e7e96c1a134288e0a28fbc06661a7e1592.wav"
+    },
+    "fǔ": {
+      "text": "府",
+      "file": "24f0258120300924e7b23baae3513d96d7fdb333dadfd63c0d046fd45e990316.wav"
+    },
+    "dān": {
+      "text": "单",
+      "file": "6575138ccbb9977b201d0c8fc95ca1024ae93248b10a9506607967a87510cae9.wav"
+    },
+    "duó": {
+      "text": "夺",
+      "file": "fc7b5f2879bae8219017398564a21b2799e2296d93d6894a1ae32bd5009a45d8.wav"
+    },
+    "lǎng": {
+      "text": "朗",
+      "file": "46fb889ca64c4164fb7c49d4199d9bf8680a194554ee646f750531b30ac0a56b.wav"
+    },
+    "dāo": {
+      "text": "刀",
+      "file": "5b3273cf78312f5897ac19584b71c3061c891b9178aeb4c9f7cfd0e8a9d3139d.wav"
+    },
+    "réng": {
+      "text": "仍",
+      "file": "f6d473d902f2f8b1db7621ae1a470dcc006b5f1d84cffd10122519d2ad9c1ef4.wav"
+    },
+    "piào": {
+      "text": "票",
+      "file": "e6e301770b4d22b4945162d905fe917199adca182cea641d784a975d7645a35c.wav"
+    },
+    "zhěng": {
+      "text": "整",
+      "file": "0fca78f6cc220fdc8521e7c6fa707ebe763d95900f6e9b1dd58a4abfd57b7783.wav"
+    },
+    "qiě": {
+      "text": "且",
+      "file": "39476a2d6aaa7c8e2bc07b07b44836525b7b18c60d392e75420388f3be110550.wav"
+    },
+    "xiǎn": {
+      "text": "显",
+      "file": "dad059599f40eadab79292fc02d61253f7bdf2a994b4f7f15679c3914f9f94b0.wav"
+    },
+    "gān": {
+      "text": "杆",
+      "file": "29b1a8175532e31313b176f1f52900574880fa09309550850ab5f3e80dc97ebe.wav"
+    },
+    "tāo": {
+      "text": "涛",
+      "file": "a2a740d47f1951cb8f0fbebf95d5f76850e0e69f37b746149646a8ececb94f1a.wav"
     }
   }
 }
