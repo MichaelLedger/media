@@ -1187,6 +1187,66 @@
     "lù": {
       "text": "路",
       "file": "620f85f273bdaca1f4a50acc83029e0b0d05030c9031027574d971cc141a768d.wav"
+    },
+    "jiǎo": {
+      "text": "角",
+      "file": "c83ede9e398c6e5eb63240576726e7644fcbf6db6a974ea32c591b1581a0ce0a.wav"
+    },
+    "bìng": {
+      "text": "病",
+      "file": "cac3d5e76bcedc1f15108f3acd6c3441a7c06763d41fc79750412e41ee941f22.wav"
+    },
+    "shǐ": {
+      "text": "始",
+      "file": "2a419beefd836ba606afec46901da557c4383f63251b061999f3f31128dc86ad.wav"
+    },
+    "zhāng": {
+      "text": "张",
+      "file": "13c78bfbc8a87cef462a094d6121dbe3918eada6d698485604e92f7031521577.wav"
+    },
+    "xún": {
+      "text": "寻",
+      "file": "601b28f7a8b229f1eb048dde65f1394a12ceecfd02caec591dcdc729c64f310f.wav"
+    },
+    "cāo": {
+      "text": "操",
+      "file": "db63308671ef1585b374ed8ed2e289d08eadd4bb3c7d40fc0a525c08fb3fe1bb.wav"
+    },
+    "fèn": {
+      "text": "份",
+      "file": "0ac08c3e2aec5c5a76ba634c0b9aa53e849baf6cdd54ec6ed47187cbddde0e63.wav"
+    },
+    "fěn": {
+      "text": "粉",
+      "file": "a656f2317e7469f8f781ea7882937d3a29eb96240d749a662d72fad09525dfe5.wav"
+    },
+    "gū": {
+      "text": "姑",
+      "file": "5c7419681c1131abadf0c7181e77f38546c73203d562748ba87f5fd7d0008751.wav"
+    },
+    "niáng": {
+      "text": "娘",
+      "file": "8a58799dc95d12e988e45e1ba823e609f34ae5c6501f89be3e487ec0cc680b81.wav"
+    },
+    "wāng": {
+      "text": "汪",
+      "file": "20ab735eba5fd30d0aa0798343fa11760ac68ed33795e8015a0713285c27481b.wav"
+    },
+    "bǎo": {
+      "text": "保",
+      "file": "e378fcc2a31a93f9f9d75ca1a0d5b0f7dc51c51d483ffb77714aa1c20883c8a0.wav"
+    },
+    "māo": {
+      "text": "猫",
+      "file": "773d5c0b273913d611a0ffd3177287e16ad1e9376ba61db8e62ad5d1a500cbc8.wav"
+    },
+    "líng": {
+      "text": "灵",
+      "file": "23f308422f3ba906eaddfec39f85850495fe726ac057c3e7d5d3a7772847487d.wav"
+    },
+    "diào": {
+      "text": "掉",
+      "file": "f7d7eb41ad4e663cdbeccb0166a5bfe2ee8552620ab435b05ce2828f8c7d8f38.wav"
     }
   }
 }
