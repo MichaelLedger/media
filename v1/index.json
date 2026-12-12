@@ -2424,6 +2424,14 @@
       "text": "吵",
       "file": "45c96b4f554712373e57393b9b3da91879e0c1f832e4b4a0cbd444c067d60215.wav"
     },
+    "pǔ": {
+      "text": "朴",
+      "file": "32385bc05efa118d5191c6f2686c2656db2661a60ed166d2e0014e317084da2c.wav"
+    },
+    "kuàng": {
+      "text": "况",
+      "file": "572746a1b07fb6e5486696de965be3acb29bff73e36ae93b8f98ad67b927d4b4.wav"
+    },
     "tūn": {
       "text": "吞",
       "file": "487201652ad183be63b9b11bbec4ebcdc375d67a46cd0a3782492cb6578d368f.wav"
@@ -2435,6 +2443,14 @@
     "shùn": {
       "text": "顺",
       "file": "8a35b6379bda97628fa3a6a81a7b7c00c25c444ed5e837309c2e7787ae952a70.wav"
+    },
+    "liǎ": {
+      "text": "俩",
+      "file": "1b4ac89f1709462a30d463ad3b706206b5a257bb0d0a00e4470233b0286038e8.wav"
+    },
+    "kuān": {
+      "text": "宽",
+      "file": "c081d8e6dbda2d9b385a4881cd283b59277600dae0c0b0736ae6895d221cd54e.wav"
     },
     "mǎi": {
       "text": "买",
@@ -2459,6 +2475,14 @@
     "zhān": {
       "text": "沾",
       "file": "472767caa17919bd561e90649d58b4defa923fe5ce5781f3ae5c384429448e35.wav"
+    },
+    "quān": {
+      "text": "圈",
+      "file": "b06c41cdb67bb4c1939a4e89a934b320919d1fa19fe594662f09aef1002482b8.wav"
+    },
+    "zàn": {
+      "text": "赞",
+      "file": "b7a2f94e81b0ed960923cd1188af3f836cd1abefb37083a10487af73fd458629.wav"
     },
     "piān": {
       "text": "翩",
