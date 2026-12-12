@@ -407,6 +407,98 @@
     "bàn": {
       "text": "办",
       "file": "45d7da35b3dbe7af280893b5e1aa37fea3700e04f465f520f0b5178f47d563e6.wav"
+    },
+    "zhī": {
+      "text": "知",
+      "file": "68405f23185715c23076e68596fd07c35578518f5bb441123e6de59cdd375610.wav"
+    },
+    "dào": {
+      "text": "道",
+      "file": "a73117ff40705bccf0014bce0b835d918620f22ba2b4cb750926da021711785d.wav"
+    },
+    "guǒ": {
+      "text": "果",
+      "file": "4a9c78061ab4c344aa3ac3a68475298277bdce97e5bb2fc89bb49b34a34e2456.wav"
+    },
+    "bāo": {
+      "text": "包",
+      "file": "e39559e82ac2e453aded27764c1af80d6b85484b89aabb01f29680c4e6a08090.wav"
+    },
+    "xīn": {
+      "text": "心",
+      "file": "46ac43929582356533a2e8a2caa8639057a274630c1a8f309a118d6823fad0ba.wav"
+    },
+    "hòu": {
+      "text": "后",
+      "file": "bdde98d06db572b1bafd0dc017ead7b7700dce932b8351cc49422945bed8aad2.wav"
+    },
+    "miàn": {
+      "text": "面",
+      "file": "cf9d05de29275f7f20819c7e1b26ca647eb506f2dc30b0e80e5b47f2c24ea2e9.wav"
+    },
+    "fā": {
+      "text": "发",
+      "file": "c51a0f6af9fee93e5faef7dff734f64dafef38c8ea9927df3b89969cb3231cc1.wav"
+    },
+    "yá": {
+      "text": "牙",
+      "file": "4f8c6e98b578d26f253e1944bb0c9d35915d9cb5770009f899591df7b6a8f60c.wav"
+    },
+    "sè": {
+      "text": "色",
+      "file": "aa88cfd4e3bd77c77239732a41ded67400e02cea1b6d656989cb3d26c114d422.wav"
+    },
+    "wèn": {
+      "text": "问",
+      "file": "4e36bf20f31179761a8f011d650a86be3b5bf5d2d985be42d52938b9f4fa4950.wav"
+    },
+    "péng": {
+      "text": "朋",
+      "file": "4ae03c52602d1fefbd74e79bde7bfdcfd86ceb18de18429c13a41567ad298ab0.wav"
+    },
+    "chuáng": {
+      "text": "床",
+      "file": "758cd74f39db5d2714c61c829f989ca5f8764b09f92e27888a28da713929b20d.wav"
+    },
+    "qián": {
+      "text": "前",
+      "file": "384904faaa081ba652d310d07624f6a0ef2cc9279f8b96ea1e65da92a153b66e.wav"
+    },
+    "guāng": {
+      "text": "光",
+      "file": "7b731d90f0d0690ab520c5994300cc56679cf29c49c5709e2a40fe801f218f17.wav"
+    },
+    "dī": {
+      "text": "低",
+      "file": "33f93531da57bca3eb391f07916fba31c89d85d966ed614dbdbf57b896a4c194.wav"
+    },
+    "gù": {
+      "text": "故",
+      "file": "57544d7e8974ca89d10e96b297599e66df89f43d6a2f1688bc61b315b2d38e03.wav"
+    },
+    "xiāng": {
+      "text": "乡",
+      "file": "0c115765a4d8836fbb3f4b8f10caff5b86ca98276fd8c7632b53c54f5246ddac.wav"
+    },
+    "qiū": {
+      "text": "秋",
+      "file": "301ddd2a3037ff851e907c49a204225c62886b329988470fdcd30f7d1da87c84.wav"
+    },
+    "piàn": {
+      "text": "片",
+      "file": "fdbe35bec5dec346fe1c7a7874482312ed57273c3785c32b3300501c09819539.wav"
+    },
+    "fēi": {
+      "text": "飞",
+      "file": "70d9b61d5c661d1aaf508510f2488cfb097b4e17829f5d91d4acf226fac1a74a.wav"
+    },
+    "huì": {
+      "text": "会",
+      "file": "f394b0f2b11d30ddf88844181137013cc5f488b1cf351a7d458686cad1d86631.wav"
+    },
+    "liǎng": {
+      "text": "两",
+      "file": "1be2a8902b29160271f662d4e72a0a5d4f6a24b7600ee70009ffa57fec480220.wav"
     }
   }
 }
