@@ -1,0 +1,261 @@
+{
+  "readings": [
+    {
+      "text": "钱塘湖春行",
+      "pinyin": [
+        "qian2",
+        "tang2",
+        "hu2",
+        "chun1",
+        "xing2"
+      ]
+    },
+    {
+      "text": "唐白居易",
+      "pinyin": [
+        "tang2",
+        "bai2",
+        "ju1",
+        "yi4"
+      ]
+    },
+    {
+      "text": "孤山寺北贾亭西水面初平云脚低",
+      "pinyin": [
+        "gu1",
+        "shan1",
+        "si4",
+        "bei3",
+        "jia3",
+        "ting2",
+        "xi1",
+        "shui3",
+        "mian4",
+        "chu1",
+        "ping2",
+        "yun2",
+        "jiao3",
+        "di1"
+      ]
+    },
+    {
+      "text": "几处早莺争暖树谁家新燕啄春泥",
+      "pinyin": [
+        "ji3",
+        "chu4",
+        "zao3",
+        "ying1",
+        "zheng1",
+        "nuan3",
+        "shu4",
+        "shei2",
+        "jia1",
+        "xin1",
+        "yan4",
+        "zhuo2",
+        "chun1",
+        "ni2"
+      ]
+    },
+    {
+      "text": "乱花渐欲迷人眼浅草才能没马蹄",
+      "pinyin": [
+        "luan4",
+        "hua1",
+        "jian4",
+        "yu4",
+        "mi2",
+        "ren2",
+        "yan3",
+        "qian3",
+        "cao3",
+        "cai2",
+        "neng2",
+        "mei2",
+        "ma3",
+        "ti2"
+      ]
+    },
+    {
+      "text": "最爱湖东行不足绿杨阴里白沙堤",
+      "pinyin": [
+        "zui4",
+        "ai4",
+        "hu2",
+        "dong1",
+        "xing2",
+        "bu4",
+        "zu2",
+        "lü4",
+        "yang2",
+        "yin1",
+        "li3",
+        "bai2",
+        "sha1",
+        "di1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-882f58d11e3b.wav",
+        "sha256": "882f58d11e3b41df977e1ba89f3fa829a78c14e24a1eb1d89107d3d59da5d00d",
+        "starts": [
+          0.08,
+          0.6,
+          1.24,
+          1.8,
+          2.3,
+          3.78,
+          5.22,
+          5.88,
+          6.38,
+          8.48,
+          8.88,
+          9.72,
+          10.26,
+          11.14,
+          11.86,
+          12.54,
+          14.26,
+          14.86,
+          15.58,
+          16.2,
+          17.22,
+          18.06,
+          18.98,
+          20.98,
+          21.66,
+          22.4,
+          22.94,
+          23.94,
+          24.64,
+          25.26,
+          27.68,
+          28.4,
+          29.04,
+          29.7,
+          30.76,
+          31.46,
+          32.16,
+          34.64,
+          35.46,
+          36.16,
+          36.62,
+          37.46,
+          38.24,
+          38.8,
+          40.86,
+          41.68,
+          42.56,
+          43.28,
+          44.18,
+          44.84,
+          45.62,
+          48.98,
+          50.42,
+          51.3,
+          52.02,
+          52.88,
+          53.92,
+          54.8,
+          57.36,
+          58.06,
+          58.84,
+          59.64,
+          60.68,
+          61.64,
+          62.62
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-5668e42a3d77.wav",
+        "sha256": "5668e42a3d77bb16df0b7e4fc2883d22f91b07c8767a472987b331aa4c624c34",
+        "text": "诗人在西湖边看到早莺争着飞上向阳的树，新燕正衔着春泥。野花才开，浅草刚能盖住马蹄，绿杨下的白沙堤让他怎么走也走不够。",
+        "starts": [
+          2.28,
+          2.52,
+          2.78,
+          2.98,
+          3.18,
+          3.32,
+          3.52,
+          3.68,
+          3.84,
+          4.02,
+          4.2,
+          4.36,
+          4.52,
+          4.66,
+          4.84,
+          5.0,
+          5.18,
+          5.3,
+          5.9,
+          6.1,
+          6.26,
+          6.42,
+          6.56,
+          6.68,
+          6.86,
+          7.52,
+          7.72,
+          7.9,
+          8.06,
+          8.58,
+          8.76,
+          8.9,
+          9.04,
+          9.16,
+          9.28,
+          9.38,
+          9.58,
+          10.22,
+          10.38,
+          10.56,
+          10.66,
+          10.76,
+          10.9,
+          11.1,
+          11.46,
+          11.62,
+          11.82,
+          12.0,
+          12.14,
+          12.3,
+          12.42,
+          12.58,
+          12.7
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-7a140a7330c7.wav",
+        "sha256": "7a140a7330c7f93cefb3816a9fd4fc4cbc06eac980a11aad81f261dc1f5866f9",
+        "text": "白居易字乐天，是唐代诗人。他常用浅近的语言写生活里的事。读他的诗，有时像听朋友说话，一炉火、一杯新酒就把客人请到了眼前。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人在西湖边看到早莺争着飞上向阳的树，新燕正衔着春泥。野花才开，浅草刚能盖住马蹄，绿杨下的白沙堤让他怎么走也走不够。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=60",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/d991fb92-f1f5-4b63-9489-48936afd041f.pkg/pdf.pdf#page=101",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=60"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "白居易",
+    "text": "白居易字乐天，是唐代诗人。他常用浅近的语言写生活里的事。读他的诗，有时像听朋友说话，一炉火、一杯新酒就把客人请到了眼前。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32227"
+  }
+}
