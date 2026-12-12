@@ -1019,6 +1019,46 @@
     "chí": {
       "text": "迟",
       "file": "9031b3acd31ff81d80a5cb0ed612c16d346ea3296156d9de919a62fe79e1a67a.wav"
+    },
+    "wài": {
+      "text": "外",
+      "file": "bcbbbe8e8e036c52586fa1d8448c7db10dfd51c7a07562b7da37926d76d5d1d1.wav"
+    },
+    "zhōu": {
+      "text": "州",
+      "file": "2eb23f78a84ad5ed1ca8425e4fa164b624b1c4a72d1c95895d58b582637d3841.wav"
+    },
+    "zhēng": {
+      "text": "争",
+      "file": "72c319826b1ba14623579e61c7de9ed9045942bd50e43085a6c9ab113987cf48.wav"
+    },
+    "mín": {
+      "text": "民",
+      "file": "10d853ce6f1ddbb42beae5cc11a76ce9cf10fc7344aac83ed208765b8a4570b9.wav"
+    },
+    "huān": {
+      "text": "欢",
+      "file": "0895986d895f234cf8f67f36f1f87dcc1fc54c173c3324e7947f4ff5c39a5cba.wav"
+    },
+    "zhì": {
+      "text": "帜",
+      "file": "3b2cf70c38023910b1352ad9030c64a5d6f456c9f626bbbe1d52fb45f5503b3c.wav"
+    },
+    "qìng": {
+      "text": "庆",
+      "file": "f9ab7945d8bfbf6fda26e1b0067d330adaec97a7321395d522994ee48c74168e.wav"
+    },
+    "jiāo": {
+      "text": "交",
+      "file": "2853b0a8d8cb068c24be840f8d0148030f2cfb475b07b43a1f90b7b31260aaa8.wav"
+    },
+    "tán": {
+      "text": "坛",
+      "file": "f1f407124e1bca9f5975618912481448f2a6e7a81c35ecad53d1a1eaaa0f5f25.wav"
+    },
+    "lèi": {
+      "text": "泪",
+      "file": "1e1383c90892800121447b0e4fd7da35811bea3feed2acdf02c18016a8f0e011.wav"
     }
   }
 }
