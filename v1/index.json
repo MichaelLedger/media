@@ -743,6 +743,78 @@
     "dīng": {
       "text": "丁",
       "file": "98dd6c26330d037fa2f152ee0692efa07a054230160b051a942313f41a0bc196.wav"
+    },
+    "xíng": {
+      "text": "行",
+      "file": "cb4dbb8fbe5ea66da62e460cf040b93d856f3eda0175084824055a2a58a51cf4.wav"
+    },
+    "gǔ": {
+      "text": "古",
+      "file": "798d86b36790806f6857d6940d27407a2ebbec94ff006091425c9d1a3bd1f429.wav"
+    },
+    "fù": {
+      "text": "父",
+      "file": "6fb6b2b5e220ff66847d4ecc096de9e42382c5baaf7ba20c9b9b0acb6ba8b2f9.wav"
+    },
+    "mǔ": {
+      "text": "母",
+      "file": "7fb810fdd86f239fedbbbba386962d6c2f6053498b8dcc9550ef7d2391e11988.wav"
+    },
+    "quán": {
+      "text": "全",
+      "file": "9c487fbbc0a7a753322b4d9539b653203c6b3aa0aee8aea4c4a0f9fea4e6031b.wav"
+    },
+    "wán": {
+      "text": "完",
+      "file": "7fb323f9368596b2012b4d7ef70295a621f01155eb3a28a99ef2a92898a178e3.wav"
+    },
+    "shōu": {
+      "text": "收",
+      "file": "32eaa31189ea8ee3939b669b662afab301dd28fc19cda55ff9380db25a36947e.wav"
+    },
+    "liàng": {
+      "text": "亮",
+      "file": "7576d5c593bd41f680d9f6975c46f09cb3045c1dd8ab6ad8b1ffbefc9113c670.wav"
+    },
+    "chàng": {
+      "text": "唱",
+      "file": "2fe639c9b3b325799e9a776931f85b53c324d9eaff07e9b9199b409b6d2815d9.wav"
+    },
+    "lián": {
+      "text": "连",
+      "file": "089f7c953d2e55fc2d0b0ac5d5f3e89a0e4c9c1386dfc7b149c9d04a4824cefe.wav"
+    },
+    "dìng": {
+      "text": "定",
+      "file": "3ff152b30157a2c946d0ff0a123f06c5f522c4a5358669f663a5a801d29f18b7.wav"
+    },
+    "tóng": {
+      "text": "同",
+      "file": "ad4820366eda18625e218a2cf1ec3da582595b36c85949f871e5a13dec4620d5.wav"
+    },
+    "zhuān": {
+      "text": "专",
+      "file": "80e496f8ea61bca32bbf2842ec7156d162c2e06d21f86a41db7fbf0c80a625e6.wav"
+    },
+    "cái": {
+      "text": "才",
+      "file": "1e0c315f51c3e43ba1549ddc8a736897fe1c31ede855310a1925017fccae7f27.wav"
+    },
+    "kōng": {
+      "text": "空",
+      "file": "400d2096e1497b01854680625df7c554793e156523a2877b6258dd9084ba5743.wav"
+    },
+    "wǎng": {
+      "text": "网",
+      "file": "645d0d9e29ea5390c0f1eb75183386b573ad2b66dd4cc82d5ed9ae63c30a9bb9.wav"
+    },
+    "bì": {
+      "text": "闭",
+      "file": "a3d368d3c65889df1df4d54c918df94110c279fc9ea19f26a586e2a499954c52.wav"
+    },
+    "shì": {
+      "text": "是",
+      "file": "2e4499d9cd6552c4f92edf521c483971850422c5203054f0506527f56a30e908.wav"
     }
   }
 }
