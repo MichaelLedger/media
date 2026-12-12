@@ -1556,9 +1556,17 @@
       "text": "现",
       "file": "6ef1616faf43cbd273633fb232fa858eb1b48a49db5649e1f2c4f13e92fbf656.wav"
     },
+    "lún": {
+      "text": "轮",
+      "file": "cd824888b84837c839df17b87acd4ea287cc4b4464cb0fbbd59ce176f70eaf32.wav"
+    },
     "lù": {
       "text": "路",
       "file": "620f85f273bdaca1f4a50acc83029e0b0d05030c9031027574d971cc141a768d.wav"
+    },
+    "yà": {
+      "text": "亚",
+      "file": "fe8d882fc189848d2d3a42d8a4d4b52772b21411e466f68055050631352cac2f.wav"
     },
     "jiǎo": {
       "text": "角",
@@ -1579,6 +1587,10 @@
     "xún": {
       "text": "寻",
       "file": "601b28f7a8b229f1eb048dde65f1394a12ceecfd02caec591dcdc729c64f310f.wav"
+    },
+    "tǐ": {
+      "text": "体",
+      "file": "7ad3af3ac3586e94333990efbea2eb47eb11b129f5c67d5e1725c906c494350b.wav"
     },
     "cāo": {
       "text": "操",
@@ -1612,13 +1624,29 @@
       "text": "猫",
       "file": "773d5c0b273913d611a0ffd3177287e16ad1e9376ba61db8e62ad5d1a500cbc8.wav"
     },
+    "lǐng": {
+      "text": "领",
+      "file": "82238c10474dbc9ff8ee69b8427bfb4f0ea6c4113763312e15bad8c2d0477169.wav"
+    },
     "líng": {
       "text": "灵",
       "file": "23f308422f3ba906eaddfec39f85850495fe726ac057c3e7d5d3a7772847487d.wav"
     },
+    "jué": {
+      "text": "觉",
+      "file": "f9160fd9e377f35baec022ad327a50bfdde9a704112f854b6a14c5968161c7ba.wav"
+    },
     "diào": {
       "text": "掉",
       "file": "f7d7eb41ad4e663cdbeccb0166a5bfe2ee8552620ab435b05ce2828f8c7d8f38.wav"
+    },
+    "hū": {
+      "text": "乎",
+      "file": "569e8ffc3aad240f733961aab1f890fa35072af96e74b629daa8d48212bc80db.wav"
+    },
+    "sǐ": {
+      "text": "死",
+      "file": "dea6d76299bd5edaf42f99fef32e125d0a27cd12f15f9a357c1336a56b8e58d0.wav"
     },
     "yāo": {
       "text": "腰",
@@ -1627,6 +1655,10 @@
     "jiǎn": {
       "text": "捡",
       "file": "9fd1f0f151a806ad2a1cbd498aa73e7f96ffd65ef21cb2dccdd2aa7ed1cac0ee.wav"
+    },
+    "qún": {
+      "text": "群",
+      "file": "8ee409ff209e07b1c5393ad8e3eed2e3dc3f148d8e38b034b3b4966c1f409f47.wav"
     },
     "zhòu": {
       "text": "宙",
