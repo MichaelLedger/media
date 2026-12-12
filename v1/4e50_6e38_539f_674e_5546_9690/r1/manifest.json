@@ -151,8 +151,8 @@
   },
   "note": {
     "text": "傍晚心情沉闷，诗人驱车登上古原。落日把眼前的风景照得格外美，可黄昏也近了，一天的光亮即将过去。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://xinli.ustb.edu.cn/meiwengongxiang/2022-09-07/201.html",
+    "sourceName": "xinli.ustb.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -165,5 +165,10 @@
     "text": "李商隐字义山，是晚唐诗人。他常用月亮、灯烛和旧日传说写难以说清的心事。读他的诗，可以先留意眼前的景物，再体会它带来的情绪。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=24412"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://dxyw0831.yibinu.edu.cn/info/1441/4572.htm",
+    "explanationSource": "https://xinli.ustb.edu.cn/meiwengongxiang/2022-09-07/201.html"
   }
 }

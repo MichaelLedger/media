@@ -172,8 +172,8 @@
   },
   "note": {
     "text": "月亮落下，乌鸦啼叫，旅人对着江边的枫树和渔火，满腹愁绪难以入睡。夜半，城外寒山寺的钟声越过水面，传到了船上。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://www.suzhou.gov.cn/szwgjyhsj/yhsjjbgk/202110/bfed4b0992444f74b1e21c4c67e7dcca.shtml",
+    "sourceName": "www.suzhou.gov.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -186,5 +186,10 @@
     "text": "张继是唐代诗人。《枫桥夜泊》写的是旅船上的一个夜晚。他让人先看见月色和渔火，再听到远处寺院的钟声。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93495"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v2.ykt.cbern.com.cn/65/document/a72b8b2f5e724f2d9dc044cdd9e7d4a2/pdf.pdf#page=97",
+    "explanationSource": "https://www.suzhou.gov.cn/szwgjyhsj/yhsjjbgk/202110/bfed4b0992444f74b1e21c4c67e7dcca.shtml"
   }
 }

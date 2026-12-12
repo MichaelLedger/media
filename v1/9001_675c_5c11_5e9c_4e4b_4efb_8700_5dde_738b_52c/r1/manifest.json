@@ -206,8 +206,8 @@
   },
   "note": {
     "text": "朋友将去蜀地任职，两人都懂得离乡做官的滋味。诗人说，只要是真正的知己，即使隔着天涯，心里也像住在隔壁一样亲近。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=38",
+    "sourceName": "wyfxy.zjjc.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -220,5 +220,10 @@
     "text": "王勃字子安，是初唐四杰之一。他写送别，想到相隔天涯的朋友仍能彼此理解，让临别的话带着开阔而明朗的气度。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=30982"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v3.ykt.cbern.com.cn/65/document/030cc3fde02044ef992260b739792925/pdf.pdf#page=83",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=38"
   }
 }

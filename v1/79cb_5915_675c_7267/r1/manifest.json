@@ -163,8 +163,8 @@
   },
   "note": {
     "text": "秋夜里烛光映着画屏，宫中女子用小扇轻扑流萤。夜深，石阶凉得像水，她仍望着天上的牵牛星和织女星。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_066.pdf#page=1",
+    "sourceName": "www.edb.gov.hk"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -177,5 +177,10 @@
     "text": "杜牧字牧之，是晚唐诗人。他喜欢在眼前的风景中寻找历史的痕迹。一段断戟、一支旧曲，都可能使他想到一个时代的兴亡。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=21194"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8b9c7052-add4-4744-ab04-69d6c180d5d9.pkg/pdf.pdf#page=126",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_066.pdf#page=1"
   }
 }

@@ -138,8 +138,8 @@
   },
   "note": {
     "text": "月光洒在床前，白得像一层霜。诗人抬头看月亮，又低下头，想起了远方的家乡。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=50",
+    "sourceName": "wyfxy.zjjc.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -152,5 +152,10 @@
     "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32540"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582344386456.pdf#page=66",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=50"
   }
 }

@@ -175,8 +175,8 @@
   },
   "note": {
     "text": "从前诗人常在王公府第听李龟年唱歌。多年过去，两人在落花时节的江南重逢。眼前还是春景，人事却已几经变迁。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://szsx.suzhou.edu.cn/scientist-63.html",
+    "sourceName": "szsx.suzhou.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -189,5 +189,10 @@
     "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3915"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://szsx.suzhou.edu.cn/scientist-63.html",
+    "explanationSource": "https://szsx.suzhou.edu.cn/scientist-63.html"
   }
 }

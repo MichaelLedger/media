@@ -141,8 +141,8 @@
   },
   "note": {
     "text": "太阳挨着山头落下，黄河朝大海流去。诗人还想看得更远，于是再上一层楼。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://paper.people.com.cn/rmrbhwb/html/2016-07/21/content_1697176.htm",
+    "sourceName": "paper.people.com.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -155,5 +155,10 @@
     "text": "王之涣是唐代诗人。他留下的诗篇不多，却常让人记住一幅很大的画面。登楼时，他写从山头望到大海；写边塞时，他让人望见群山间的一座孤城。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=91975"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/94f8c3c1-f042-4a83-a518-54923f5a793a.pkg/pdf.pdf#page=35",
+    "explanationSource": "https://paper.people.com.cn/rmrbhwb/html/2016-07/21/content_1697176.htm"
   }
 }

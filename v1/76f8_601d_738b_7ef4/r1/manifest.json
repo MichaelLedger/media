@@ -142,8 +142,8 @@
   },
   "note": {
     "text": "南方的红豆到了春天又抽新枝。诗人请远方的人多采一些，让小小的红豆替自己捎去思念。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_023.pdf#page=1",
+    "sourceName": "www.edb.gov.hk"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -156,5 +156,10 @@
     "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://culture.people.com.cn/n/2014/0723/c87423-25327563.html",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_023.pdf#page=1"
   }
 }

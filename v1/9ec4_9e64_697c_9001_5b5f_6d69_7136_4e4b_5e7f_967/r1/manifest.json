@@ -182,8 +182,8 @@
   },
   "note": {
     "text": "繁花似锦的三月，朋友从黄鹤楼乘船去扬州。诗人目送孤帆越走越远，直到帆影消失，眼前只剩流向天边的长江。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://sxss.ntu.edu.cn/2018/0301/c6266a165797/page.htm",
+    "sourceName": "sxss.ntu.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -196,5 +196,10 @@
     "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32540"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E4%BA%94%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=73",
+    "explanationSource": "https://sxss.ntu.edu.cn/2018/0301/c6266a165797/page.htm"
   }
 }

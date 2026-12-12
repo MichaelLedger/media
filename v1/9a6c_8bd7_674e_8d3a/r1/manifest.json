@@ -154,8 +154,8 @@
   },
   "note": {
     "text": "大漠的沙地白得像雪，燕山上挂着弯钩似的月亮。骏马盼着戴上金络头，飞奔在秋日的疆场上。诗人也盼有机会施展本领。",
-    "source": "https://www.lit.edu.cn/rwyshxy/info/1512/37557.htm",
-    "sourceName": "洛阳理工学院"
+    "source": "https://hahy.jsjc.gov.cn/wenhua/202604/t20260428_1326639.shtml",
+    "sourceName": "hahy.jsjc.gov.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -168,5 +168,10 @@
     "text": "李贺字长吉，是唐代诗人。他善于用鲜明的颜色和奇特的比喻写景。在他的《马诗》里，沙漠像铺了雪，弯月像挂在天边的钩。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=33485"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E5%85%AD%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=63",
+    "explanationSource": "https://hahy.jsjc.gov.cn/wenhua/202604/t20260428_1326639.shtml"
   }
 }

@@ -177,8 +177,8 @@
   },
   "note": {
     "text": "渡口柳色青青，晚风带来几声笛响。朋友要往潇湘，诗人却要去秦地。两个人站在同一个渡口，马上就要走向不同的远方。",
-    "source": "https://www.bxjw.gov.cn/news/LZWY/20221121/22112192518773816E1JI4HDJI02HCD.html",
-    "sourceName": "宝兴县纪委监委"
+    "source": "https://news.hubu.edu.cn/info/1100/46134.htm",
+    "sourceName": "news.hubu.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -191,5 +191,10 @@
     "text": "郑谷是晚唐诗人。他写朋友告别，常让景色和声音一起出现。在渡口听见的一阵晚笛，使即将分头远行的两个人更难舍难分。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93832"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.jsydjw.gov.cn/xcjy/lzwh/content_10064",
+    "explanationSource": "https://news.hubu.edu.cn/info/1100/46134.htm"
   }
 }

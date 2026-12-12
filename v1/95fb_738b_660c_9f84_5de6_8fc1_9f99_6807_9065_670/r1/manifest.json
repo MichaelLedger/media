@@ -184,8 +184,8 @@
   },
   "note": {
     "text": "柳絮落尽，传来杜鹃的叫声，诗人听说朋友被贬到远方。他想把自己的愁心交给明月，请月光一路陪伴朋友。",
-    "source": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=22",
-    "sourceName": "湖南女子学院"
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=50",
+    "sourceName": "wyfxy.zjjc.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -198,5 +198,10 @@
     "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32540"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/8b9c7052-add4-4744-ab04-69d6c180d5d9.pkg/pdf.pdf#page=22",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=50"
   }
 }

@@ -182,8 +182,8 @@
   },
   "note": {
     "text": "江南的秋天草木还未凋零，远山隐约，流水迢迢。诗人思念扬州的朋友，想象明月照着二十四桥，好奇他正在何处听箫、教人吹箫。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://paper.people.com.cn/rmrbwap/html/2022-09/06/nw.D110000renmrb_20220906_2-13.htm",
+    "sourceName": "paper.people.com.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -196,5 +196,10 @@
     "text": "杜牧字牧之，是晚唐诗人。他喜欢在眼前的风景中寻找历史的痕迹。一段断戟、一支旧曲，都可能使他想到一个时代的兴亡。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=21194"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://paper.people.com.cn/rmrb/images/2022-09/06/13/rmrb2022090613.pdf#page=1",
+    "explanationSource": "https://paper.people.com.cn/rmrbwap/html/2022-09/06/nw.D110000renmrb_20220906_2-13.htm"
   }
 }

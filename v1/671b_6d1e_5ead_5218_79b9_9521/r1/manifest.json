@@ -168,8 +168,8 @@
   },
   "note": {
     "text": "秋夜没有风，平静的洞庭湖和月光融在一起。从远处望去，湖中的青山就像白银盘里放着一枚小小的青螺。",
-    "source": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=11",
-    "sourceName": "湖南女子学院"
+    "source": "https://sxss.ntu.edu.cn/2018/0302/c6266a165841/page.htm",
+    "sourceName": "sxss.ntu.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -182,5 +182,10 @@
     "text": "刘禹锡字梦得，是唐代诗人。他喜欢从旧地写到岁月的变化，也能从困境中看见新生。写到病树，他的目光还看见了前方万木逢春。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=33606"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v1.ykt.cbern.com.cn/65/document/2ca6040e6c5e496783f11589a89b7d1b/pdf.pdf#page=80",
+    "explanationSource": "https://sxss.ntu.edu.cn/2018/0302/c6266a165841/page.htm"
   }
 }

@@ -173,8 +173,8 @@
   },
   "note": {
     "text": "黄云遮日，北风吹着雁群，大雪纷纷。就在这样萧瑟的天气里，诗人宽慰即将远行的朋友，你有这样的才华，前路一定还有知音。",
-    "source": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=9",
-    "sourceName": "湖南女子学院"
+    "source": "https://news.nwu.edu.cn/info/1022/28269.htm",
+    "sourceName": "news.nwu.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -187,5 +187,10 @@
     "text": "高适是唐代诗人，常写边塞生活，也重视朋友间的情谊。送别董大时，他没有只写离愁，还把对朋友才华的信任写进了诗里。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=30851"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E5%9B%9B%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=113",
+    "explanationSource": "https://news.nwu.edu.cn/info/1022/28269.htm"
   }
 }

@@ -149,8 +149,8 @@
   },
   "note": {
     "text": "新酿的酒浮起绿色泡沫，小火炉烧得正暖。傍晚眼看要下雪了，诗人问朋友，愿意过来喝一杯吗？",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://jzgscxh.cumt.edu.cn/e2/6a/c6882a451178/page.htm",
+    "sourceName": "jzgscxh.cumt.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -163,5 +163,10 @@
     "text": "白居易字乐天，是唐代诗人。他常用浅近的语言写生活里的事。读他的诗，有时像听朋友说话，一炉火、一杯新酒就把客人请到了眼前。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32227"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://jzgscxh.cumt.edu.cn/e2/6a/c6882a451178/page.htm",
+    "explanationSource": "https://jzgscxh.cumt.edu.cn/e2/6a/c6882a451178/page.htm"
   }
 }

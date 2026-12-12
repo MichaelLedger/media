@@ -198,8 +198,8 @@
   },
   "note": {
     "text": "清晨走过古寺，弯曲的小路通向花木深处的禅房。山光潭影使人心静，周围万籁俱寂，只听见寺里的钟磬声。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202303/100759e730bd489baf627c9d07670ad9.shtml",
+    "sourceName": "dfzb.suzhou.gov.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -212,5 +212,10 @@
     "text": "常建是唐代诗人，善于写幽静的山林。他笔下的古寺有曲折的小路、深处的花木，还有在寂静中传来的钟磬声。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=94489"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v3.ykt.cbern.com.cn/65/document/030cc3fde02044ef992260b739792925/pdf.pdf#page=146",
+    "explanationSource": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202303/100759e730bd489baf627c9d07670ad9.shtml"
   }
 }

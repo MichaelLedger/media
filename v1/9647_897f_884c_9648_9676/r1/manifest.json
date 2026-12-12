@@ -163,8 +163,8 @@
   },
   "note": {
     "text": "将士们奋勇作战，许多人埋骨无定河边。家乡的妻子还不知道亲人已经战死，梦里仍盼着与他相见。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://qgxb.zzuli.edu.cn/fileZZQGYXYXBSKB/journal/article/zzqgyxyxbskb/2022/4/PDF/20220413.pdf#page=5",
+    "sourceName": "qgxb.zzuli.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -177,5 +177,10 @@
     "text": "陈陶是唐代诗人。《陇西行》把边地上的阵亡将士和家乡亲人的梦并写在一起，让人从两个相隔很远的地方体会战争的悲苦。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93627"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.lhlzw.gov.cn/sitesources/nysjwjw/page_pc/xcjd/wh/articlec4e4f80cb6214721b7b3baf14a144abe.html",
+    "explanationSource": "https://qgxb.zzuli.edu.cn/fileZZQGYXYXBSKB/journal/article/zzqgyxyxbskb/2022/4/PDF/20220413.pdf#page=5"
   }
 }

@@ -158,8 +158,8 @@
   },
   "note": {
     "text": "天晚了，苍山显得很远，寒天里的茅屋十分简陋。风雪之夜，柴门外忽然传来狗叫，原来有人回来了。",
-    "source": "https://css.hunan.gov.cn/tslm/hxws/wssy/201301/hxwhyj_13/201609/t20160905_3253567.html",
-    "sourceName": "湖南省文史研究馆"
+    "source": "https://iec.sufe.edu.cn/_t229/c2/aa/c11409a246442/page.htm",
+    "sourceName": "iec.sufe.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -172,5 +172,10 @@
     "text": "刘长卿是唐代诗人，擅长五言诗。他写旅途中的风雪和投宿，往往只挑几笔景物，再加上一声狗叫，天寒夜深的感觉就出来了。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=33566"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://m.12371.gov.cn/content/2024-01/04/content_455994.html",
+    "explanationSource": "https://iec.sufe.edu.cn/_t229/c2/aa/c11409a246442/page.htm"
   }
 }

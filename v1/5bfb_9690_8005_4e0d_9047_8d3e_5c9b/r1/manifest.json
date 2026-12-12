@@ -153,8 +153,8 @@
   },
   "note": {
     "text": "诗人在松树下向孩子打听师父的去处。孩子说师父在山里采药，可山深云密，谁也说不清他究竟在哪里。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://www.tup.tsinghua.edu.cn/upload/books/yz/069923-01.pdf#page=9",
+    "sourceName": "www.tup.tsinghua.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -167,5 +167,10 @@
     "text": "贾岛是唐代诗人，以反复斟酌诗句闻名。读《寻隐者不遇》时，可以数一数，短短几句话里藏着几次没有直接写出来的问答。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=94227"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://zx.bjfsh.gov.cn/docs/20240705105130135809.pdf#page=9",
+    "explanationSource": "https://www.tup.tsinghua.edu.cn/upload/books/yz/069923-01.pdf#page=9"
   }
 }

@@ -154,8 +154,8 @@
   },
   "note": {
     "text": "山中不见飞鸟，小路上也没有行人。一位披蓑衣、戴斗笠的老翁，独自在落雪的江面垂钓。整幅雪景只有他和一条小船。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=56",
+    "sourceName": "wyfxy.zjjc.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -168,5 +168,10 @@
     "text": "柳宗元字子厚，是唐代文学家。他在永州生活时写下许多山水诗文。《江雪》里的小船和《渔翁》里的渔歌，都把人带进安静的山水间。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3605"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/21437e62-ed1f-43f6-a6cf-3a536f67b88f.pkg/pdf.pdf#page=103",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=56"
   }
 }

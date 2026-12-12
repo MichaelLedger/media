@@ -232,8 +232,8 @@
   },
   "note": {
     "text": "诗人来到王昭君故乡一带，想到她从汉宫远赴塞外。故乡与青冢相隔千里，她的思念和不平，仿佛千年之后还在琵琶曲里回响。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://xuebaosk.ahut.edu.cn/en/article/pdf/preview/10.3969/j.issn.1671-9247.2023.03.011.pdf#page=2",
+    "sourceName": "xuebaosk.ahut.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -246,5 +246,10 @@
     "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3915"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://zsb.jift.edu.cn/info/1146/2642.htm",
+    "explanationSource": "https://xuebaosk.ahut.edu.cn/en/article/pdf/preview/10.3969/j.issn.1671-9247.2023.03.011.pdf#page=2"
   }
 }

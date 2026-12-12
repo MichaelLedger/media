@@ -176,8 +176,8 @@
   },
   "note": {
     "text": "夜里，诗人的船停在秦淮河边，水上雾气和月色相连。隔江传来与亡国往事有关的曲子，让他想到眼前的人是否还记得历史的教训。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=61",
+    "sourceName": "wyfxy.zjjc.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -190,5 +190,10 @@
     "text": "杜牧字牧之，是晚唐诗人。他喜欢在眼前的风景中寻找历史的痕迹。一段断戟、一支旧曲，都可能使他想到一个时代的兴亡。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=21194"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v1.ykt.cbern.com.cn/65/document/206240c75072408bb343d0c403696efa/pdf.pdf#page=175",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=61"
   }
 }

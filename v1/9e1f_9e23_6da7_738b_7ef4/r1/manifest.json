@@ -146,8 +146,8 @@
   },
   "note": {
     "text": "春山的夜晚静得能觉出桂花飘落。月亮升起，惊动山鸟，几声鸟鸣从山涧传来，更显出深山的幽静。",
-    "source": "https://www.scsw.edu.cn/info/2051/24981.htm",
-    "sourceName": "四川商务职业学院"
+    "source": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=38751",
+    "sourceName": "zdjy.zju.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -160,5 +160,10 @@
     "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.pkg/pdf.pdf#page=43",
+    "explanationSource": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=38751"
   }
 }

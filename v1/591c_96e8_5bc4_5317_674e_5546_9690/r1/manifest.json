@@ -176,8 +176,8 @@
   },
   "note": {
     "text": "对方问什么时候回家，诗人也说不准，眼前只有巴山的夜雨涨满秋池。他盼着重逢时一起剪烛夜谈，再说起今晚的这场雨。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=62",
+    "sourceName": "wyfxy.zjjc.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -190,5 +190,10 @@
     "text": "李商隐字义山，是晚唐诗人。他常用月亮、灯烛和旧日传说写难以说清的心事。读他的诗，可以先留意眼前的景物，再体会它带来的情绪。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=24412"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8b9c7052-add4-4744-ab04-69d6c180d5d9.pkg/pdf.pdf#page=147",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=62"
   }
 }

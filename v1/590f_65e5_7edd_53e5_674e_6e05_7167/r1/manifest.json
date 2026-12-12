@@ -156,8 +156,8 @@
   },
   "note": {
     "text": "诗人赞赏人在生死关头也能守住气节。她想起项羽兵败后不肯渡江的选择，用寥寥几句写出自己敬重的骨气。",
-    "source": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=15",
-    "sourceName": "湖南女子学院"
+    "source": "https://www.cernet.edu.cn/edu/renwu/redian/200803/t20080317_285332.shtml",
+    "sourceName": "www.cernet.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -170,5 +170,10 @@
     "text": "李清照号易安居士，是宋代词人。她善于把日常生活里的小动作写进词里：《如梦令》写游船误入荷花深处，惊飞了水鸟。后来她经历战乱与离别，笔下也多了对故乡和亲人的思念。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=19713"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E5%9B%9B%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=100",
+    "explanationSource": "https://www.cernet.edu.cn/edu/renwu/redian/200803/t20080317_285332.shtml"
   }
 }

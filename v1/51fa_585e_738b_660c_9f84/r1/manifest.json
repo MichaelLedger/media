@@ -170,8 +170,8 @@
   },
   "note": {
     "text": "明月照着古老的边关，一代又一代的征人远去，许多人没有回来。诗人盼望有善于守边的将领，让战火不再越过阴山。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=44",
+    "sourceName": "wyfxy.zjjc.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -184,5 +184,10 @@
     "text": "王昌龄是唐代诗人，尤其擅长七言绝句。他写边关，也写朋友送别，往往在最后一句留下辽远的空间或清亮的意象。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=92035"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://geo.bnu.edu.cn/docs/2019-05/20190507204624528014.pdf#page=3",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=44"
   }
 }

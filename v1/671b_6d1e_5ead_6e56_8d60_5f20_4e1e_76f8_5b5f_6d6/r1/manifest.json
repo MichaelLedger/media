@@ -209,8 +209,8 @@
   },
   "note": {
     "text": "洞庭湖水天相连，波涛仿佛撼动岳阳城。诗人说自己想渡湖却没有船，借这幅画面向张丞相表达心愿，希望有机会出来做事。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=41",
+    "sourceName": "wyfxy.zjjc.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -223,5 +223,10 @@
     "text": "孟浩然是唐代襄阳诗人，常写田园和旅途。他能从清晨的一阵鸟鸣想到夜雨，也能把旅人眼中的江月写得像身边的朋友。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93956"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v3.ykt.cbern.com.cn/65/document/030cc3fde02044ef992260b739792925/pdf.pdf#page=83",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=41"
   }
 }

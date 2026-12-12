@@ -173,8 +173,8 @@
   },
   "note": {
     "text": "诗人喜欢涧边安静的小草和深树里黄鹂的歌声。傍晚春潮带着雨水涌来，荒郊渡口空无一人，只有小船横在水面。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://gzgfwh.gzhu.edu.cn/info/1111/1810.htm",
+    "sourceName": "gzgfwh.gzhu.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -187,5 +187,10 @@
     "text": "韦应物是唐代诗人，曾任苏州刺史。他的山水诗常从寻常景物写起，涧边的小草、无人照看的渡船，都能写得安静而生动。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32822"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v2.ykt.cbern.com.cn/65/document/ed075ddbf72b46458605de4c16135a85/pdf.pdf#page=14",
+    "explanationSource": "https://gzgfwh.gzhu.edu.cn/info/1111/1810.htm"
   }
 }

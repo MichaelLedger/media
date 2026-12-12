@@ -200,8 +200,8 @@
   },
   "note": {
     "text": "山峰连绵，回头看白云合在一起，走近时青色雾气又似乎消失了。各个山谷一明一暗，天快晚了，诗人隔水向樵夫打听哪里可以借宿。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://www.xxjjjcw.gov.cn/sitesources/xxjjjcw/page_pc/ctwh/wxzpzs/article5902aa50eb1a420a815e1ade6ade2233.html",
+    "sourceName": "www.xxjjjcw.gov.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -214,5 +214,10 @@
     "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.xxjjjcw.gov.cn/sitesources/xxjjjcw/page_pc/ctwh/wxzpzs/article5902aa50eb1a420a815e1ade6ade2233.html",
+    "explanationSource": "https://www.xxjjjcw.gov.cn/sitesources/xxjjjcw/page_pc/ctwh/wxzpzs/article5902aa50eb1a420a815e1ade6ade2233.html"
   }
 }

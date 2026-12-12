@@ -145,8 +145,8 @@
   },
   "note": {
     "text": "阳光照不到的地方，小小的苔也长出了自己的春意。苔花虽只有米粒那么大，也像牡丹一样认真地开放。",
-    "source": "https://jw.beijing.gov.cn/language/gqxx/ftq/201807/t20180704_869873.html",
-    "sourceName": "北京市教委"
+    "source": "https://m.ccdi.gov.cn/content/a8/52/24633.html",
+    "sourceName": "m.ccdi.gov.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -159,5 +159,10 @@
     "text": "袁枚是清代诗人，曾居南京随园。他重视诗人自己的感受，在《苔》里，他把目光投向不起眼的小小苔花，写出了它开花时的精神。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=54115"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.ahhnjjjc.gov.cn/html/2025/lzwh_0430/27919.html",
+    "explanationSource": "https://m.ccdi.gov.cn/content/a8/52/24633.html"
   }
 }

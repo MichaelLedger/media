@@ -171,8 +171,8 @@
   },
   "note": {
     "text": "回头向东望，离故乡已经很远了，眼泪沾湿衣袖。路上碰见进京的人，手边却没有纸笔，只好托他给家人捎一句平安。",
-    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
-    "sourceName": "Project Gutenberg《唐诗三百首》"
+    "source": "https://xb.zzut.edu.cn/__local/B/B6/C7/1AD288F07670BB482ADE14EEF8B_EE4D6536_4F6446.pdf#page=9",
+    "sourceName": "xb.zzut.edu.cn"
   },
   "synthesis": {
     "family": "Qwen3-TTS",
@@ -185,5 +185,10 @@
     "text": "岑参是唐代边塞诗人，曾远赴西北。他熟悉边地的风雪和行旅，能把一夜之间积满树梢的大雪想象成盛开的梨花。",
     "sourceName": "中国历代人物传记资料库",
     "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32583"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v1.ykt.cbern.com.cn/65/document/206240c75072408bb343d0c403696efa/pdf.pdf#page=93",
+    "explanationSource": "https://xb.zzut.edu.cn/__local/B/B6/C7/1AD288F07670BB482ADE14EEF8B_EE4D6536_4F6446.pdf#page=9"
   }
 }
