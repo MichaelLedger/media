@@ -1,0 +1,220 @@
+{
+  "readings": [
+    {
+      "text": "次北固山下",
+      "pinyin": [
+        "ci4",
+        "bei3",
+        "gu4",
+        "shan1",
+        "xia4"
+      ]
+    },
+    {
+      "text": "唐王湾",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wan1"
+      ]
+    },
+    {
+      "text": "客路青山外行舟绿水前",
+      "pinyin": [
+        "ke4",
+        "lu4",
+        "qing1",
+        "shan1",
+        "wai4",
+        "xing2",
+        "zhou1",
+        "lü4",
+        "shui3",
+        "qian2"
+      ]
+    },
+    {
+      "text": "潮平两岸阔风正一帆悬",
+      "pinyin": [
+        "chao2",
+        "ping2",
+        "liang3",
+        "an4",
+        "kuo4",
+        "feng1",
+        "zheng4",
+        "yi4",
+        "fan1",
+        "xuan2"
+      ]
+    },
+    {
+      "text": "海日生残夜江春入旧年",
+      "pinyin": [
+        "hai3",
+        "ri4",
+        "sheng1",
+        "can2",
+        "ye4",
+        "jiang1",
+        "chun1",
+        "ru4",
+        "jiu4",
+        "nian2"
+      ]
+    },
+    {
+      "text": "乡书何处达归雁洛阳边",
+      "pinyin": [
+        "xiang1",
+        "shu1",
+        "he2",
+        "chu4",
+        "da2",
+        "gui1",
+        "yan4",
+        "luo4",
+        "yang2",
+        "bian1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-55e7f304b830.wav",
+        "sha256": "55e7f304b830953d4b51e39da5f25a348909a1e6b641a642ddbff85ac4054a05",
+        "starts": [
+          0.16,
+          0.4,
+          0.64,
+          0.9,
+          1.2,
+          2.0,
+          2.74,
+          3.0,
+          4.46,
+          4.74,
+          5.0,
+          5.28,
+          5.52,
+          6.32,
+          6.68,
+          6.96,
+          7.26,
+          7.6,
+          8.94,
+          9.2,
+          9.46,
+          9.64,
+          9.98,
+          10.78,
+          11.1,
+          11.38,
+          11.7,
+          12.02,
+          13.54,
+          13.86,
+          14.22,
+          14.54,
+          14.82,
+          15.84,
+          16.28,
+          16.68,
+          17.04,
+          17.42,
+          19.24,
+          19.7,
+          20.06,
+          20.38,
+          20.66,
+          21.6,
+          22.08,
+          22.54,
+          22.92,
+          23.36
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-80029a4d21a0.wav",
+        "sha256": "80029a4d21a095b57caccd39f00e45ed998e804c9de51a943c9eec41e94d4893",
+        "text": "潮水涨平，船帆顺风张开。夜还未尽，旭日已经升起，旧年未过，江南已有春意。旅人望着归雁，想请它把家书带到洛阳。",
+        "starts": [
+          1.92,
+          2.22,
+          2.44,
+          2.78,
+          3.58,
+          3.9,
+          4.18,
+          4.52,
+          4.76,
+          5.04,
+          6.3,
+          6.62,
+          6.88,
+          7.22,
+          8.24,
+          8.48,
+          8.76,
+          8.86,
+          9.08,
+          9.52,
+          10.56,
+          10.82,
+          11.04,
+          11.34,
+          12.34,
+          12.66,
+          12.88,
+          13.02,
+          13.32,
+          13.62,
+          14.78,
+          14.96,
+          15.16,
+          15.36,
+          15.56,
+          15.8,
+          16.72,
+          16.98,
+          17.16,
+          17.34,
+          17.52,
+          17.78,
+          17.96,
+          18.1,
+          18.26,
+          18.5
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-a613a3a7286d.wav",
+        "sha256": "a613a3a7286d45e44981cd7610f42e3388f450b225127fb53bdf22fe57ddcb2e",
+        "text": "王湾是唐代诗人。行船经过北固山时，他把将尽的黑夜和将来的春天写在一起，又借北归的大雁写出旅人想送家书的心愿。"
+      }
+    }
+  },
+  "note": {
+    "text": "潮水涨平，船帆顺风张开。夜还未尽，旭日已经升起，旧年未过，江南已有春意。旅人望着归雁，想请它把家书带到洛阳。",
+    "source": "https://www.tcdj.gov.cn/phone/info_32512.aspx",
+    "sourceName": "www.tcdj.gov.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.smxlz.gov.cn/sitesources/xclz/page_pc/jysj/s/msyy/articled4e4f8e029ef40bf88e7212a575af833.html",
+    "explanationSource": "https://www.tcdj.gov.cn/phone/info_32512.aspx"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王湾",
+    "text": "王湾是唐代诗人。行船经过北固山时，他把将尽的黑夜和将来的春天写在一起，又借北归的大雁写出旅人想送家书的心愿。",
+    "sourceName": "Project Gutenberg《唐诗三百首》",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html"
+  }
+}
