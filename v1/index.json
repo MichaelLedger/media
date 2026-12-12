@@ -920,6 +920,10 @@
       "text": "无",
       "file": "070b6641d3996019afa7786303d708445f41840264177f69b18b8aa7403635fa.wav"
     },
+    "mǐ": {
+      "text": "米",
+      "file": "8a9928dd6d675c4a4389c2dcb3187e50f8297c7ad581d1ced374099791e7b107.wav"
+    },
     "diàn": {
       "text": "电",
       "file": "ac1397eb4ff7ba53f7905f32f498315d903d57cdb706676ff570a06a5e5859e0.wav"
@@ -967,6 +971,10 @@
     "dīng": {
       "text": "丁",
       "file": "98dd6c26330d037fa2f152ee0692efa07a054230160b051a942313f41a0bc196.wav"
+    },
+    "bǎi": {
+      "text": "百",
+      "file": "eeebdd479ef50347a419152a9155aa0a1e57ac60659e28f8f76a69b47047b399.wav"
     },
     "suì": {
       "text": "岁",
@@ -1048,6 +1056,14 @@
       "text": "定",
       "file": "3ff152b30157a2c946d0ff0a123f06c5f522c4a5358669f663a5a801d29f18b7.wav"
     },
+    "zhǔ": {
+      "text": "主",
+      "file": "cb79b52575aa8fe92e02795d445cedbb83f687110e120de7b8a178eda36068c5.wav"
+    },
+    "yì": {
+      "text": "意",
+      "file": "a4bbf32c722b085972ce692e80675a051364709f601076f13ed0fb2bddecd506.wav"
+    },
     "zǒng": {
       "text": "总",
       "file": "e77b02701dc59112fc52d7bec4a9c5a96a40db5e02a24687f4d0da147f40aba6.wav"
@@ -1095,6 +1111,14 @@
     "ràng": {
       "text": "让",
       "file": "0b93cc0f80d0eba53a62c0e9459639d32ea716f50317856fbad01b25be5485e1.wav"
+    },
+    "ma": {
+      "text": "吗",
+      "file": "3c44c3e1b8b7844786724ac776d3d90ee7eac452bdbcb44495b77dec2ef73cfe.wav"
+    },
+    "ba": {
+      "text": "吧",
+      "file": "970f519c2cadbcefb1e81694f904bc6229dd2a8300e98c6d0d4fc4bfca584140.wav"
     },
     "dé": {
       "text": "得",
