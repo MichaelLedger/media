@@ -1348,6 +1348,10 @@
       "text": "庆",
       "file": "f9ab7945d8bfbf6fda26e1b0067d330adaec97a7321395d522994ee48c74168e.wav"
     },
+    "yāng": {
+      "text": "央",
+      "file": "3deade12179940b76084f23d4d235df27d62321e7a125af50258aac5897bedbc.wav"
+    },
     "jiāo": {
       "text": "交",
       "file": "2853b0a8d8cb068c24be840f8d0148030f2cfb475b07b43a1f90b7b31260aaa8.wav"
@@ -1356,13 +1360,33 @@
       "text": "坛",
       "file": "f1f407124e1bca9f5975618912481448f2a6e7a81c35ecad53d1a1eaaa0f5f25.wav"
     },
+    "guó": {
+      "text": "国",
+      "file": "5f5cd00921950e39cc4d15105b79295c9874905a8823c2b770226ae36e2df403.wav"
+    },
+    "pǐ": {
+      "text": "匹",
+      "file": "84a6bdc0b5576786f4ba0b7fffd8cc9492af452ad4fb3b224f6c0e7d32fc4b98.wav"
+    },
     "lèi": {
       "text": "泪",
       "file": "1e1383c90892800121447b0e4fd7da35811bea3feed2acdf02c18016a8f0e011.wav"
     },
+    "yōng": {
+      "text": "拥",
+      "file": "c7aa2bf5ae938e26c708997d5c736d48044c31afc574e2df1cebd4a494f4a3cf.wav"
+    },
     "jiǎng": {
       "text": "讲",
       "file": "6482f4371dc7c43875a3afe1145f01d4c38b058db3d546336dd7c618d9c69b9f.wav"
+    },
+    "jiē": {
+      "text": "接",
+      "file": "30e54914ce8fb89f9f271c13fb89041ab3208bcfb303ce3ce73852757798ab30.wav"
+    },
+    "hóu": {
+      "text": "侯",
+      "file": "4d0d291619f2918eda0521021b4987a2e482251e66329ea2b861fea63631e92e.wav"
     },
     "cùn": {
       "text": "寸",
@@ -1372,9 +1396,21 @@
       "text": "落",
       "file": "1730e98073964d1d6fe6d2c131608165138394e0986854cf84bbd8127dfda5a2.wav"
     },
+    "bǔ": {
+      "text": "补",
+      "file": "f987062ca31c35e96a34cd66727afc8756ad4dd7531e882528dd1ca4668bd82e.wav"
+    },
+    "bá": {
+      "text": "拔",
+      "file": "bf08c928bbc7288d6b28d53924b8be103e0ea351eb704f76c329fa57bd6bd0f3.wav"
+    },
     "zhù": {
       "text": "助",
       "file": "99f700ff7652c661475f7e1729ad9695b84747c667649f08d9cf5fe839a30ca4.wav"
+    },
+    "qǔ": {
+      "text": "取",
+      "file": "2310e181d4c30f41d0543b2d68096c4f020106fb857131af405aae2594664e29.wav"
     },
     "suǒ": {
       "text": "所",
