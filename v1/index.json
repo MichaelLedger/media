@@ -1655,6 +1655,46 @@
     "kūn": {
       "text": "昆",
       "file": "205c3479bb60f2c29de9eeec56f953cd90586aed39848c77932945116a8c10fc.wav"
+    },
+    "chāo": {
+      "text": "超",
+      "file": "42c821d707c88a94713ebec7d4baf5289611cf401d6562545cf02f9935baddb0.wav"
+    },
+    "táng": {
+      "text": "堂",
+      "file": "94a7c4753338dfd8fb531682b2551bc74c463d5e6c7c980810a70443b268e3a5.wav"
+    },
+    "tuǐ": {
+      "text": "腿",
+      "file": "c56251d465bbf2c41046d3fdc5cf20e8669e2051f0dea4f65cf881fed2ffccce.wav"
+    },
+    "suí": {
+      "text": "随",
+      "file": "bfac8c2aa7419379e2c64fa1cf54c6ccb6f2c52b3d20c35fbfc36b66833e1ea2.wav"
+    },
+    "bài": {
+      "text": "拜",
+      "file": "7b7ee8dfeef166697d99312eb7c3a13cf6e6e3aacf2857b3bfd7876b3c5870cd.wav"
+    },
+    "yíng": {
+      "text": "迎",
+      "file": "2017feb415d7e3638c1e3f5d49201938e374074f32f09a53a890e062636adbb0.wav"
+    },
+    "děng": {
+      "text": "等",
+      "file": "842da07a3fc62e38619bd48a8789ae12f44b8361000592abc9c118ba3af27dc6.wav"
+    },
+    "pǐn": {
+      "text": "品",
+      "file": "2314b16f7de079bc23784e7295a4d28780c9771c25f69c02669d35b2ad46229e.wav"
+    },
+    "jiàng": {
+      "text": "降",
+      "file": "d4ab5e90a4ae11cf3631e71efc5dfd7ceafcb21c76a9d078ffa77e65194230aa.wav"
+    },
+    "zhàng": {
+      "text": "丈",
+      "file": "f89cffc05a58594847ce6879d77fb78c337e063f253067842aed7d73b49aca4a.wav"
     }
   }
 }
