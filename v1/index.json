@@ -1127,6 +1127,66 @@
     "zhé": {
       "text": "折",
       "file": "1f36aca9cb438dd79bb93c7deba9ea22b9810a897dbff874428dfafc89909f6d.wav"
+    },
+    "dú": {
+      "text": "独",
+      "file": "f51b6741f37b0956810689237c4421db97904e02dbad45ceaffa2e36090a788d.wav"
+    },
+    "mǎn": {
+      "text": "满",
+      "file": "64d1950a7e3100bcbc5438bb66c1e55a9b84e9347a7b54adb4a2555b3f9fbea5.wav"
+    },
+    "róng": {
+      "text": "容",
+      "file": "8f50b64179e1b7825f6f8ee015fd1439da536b0e4ad876832bb65ba1e50239c1.wav"
+    },
+    "cǎi": {
+      "text": "采",
+      "file": "c2d7e680ddaa2d9e3906dfb75947a1eb05d6a99bed13b47dde45344b860f77d3.wav"
+    },
+    "bàng": {
+      "text": "傍",
+      "file": "a0a95d9c5f58259106a173acbb5bd23332a2c223b9410831d55783a0d04e4da8.wav"
+    },
+    "xiāo": {
+      "text": "消",
+      "file": "960732050bfbcae591aff71f3156ab6118edc35fe3f2bb63720061597526ba52.wav"
+    },
+    "kè": {
+      "text": "课",
+      "file": "19604a2f0ca515c87a17d381a3f2e8844719e09d770f3bf48f251fb92f30893f.wav"
+    },
+    "ná": {
+      "text": "拿",
+      "file": "08a8d803a10188a37368ede16a33a113d8d31f2896bb16305380918e49f05f5c.wav"
+    },
+    "sōng": {
+      "text": "松",
+      "file": "a8f9d0cb8cd2a7513389201dc99da97b357f4050b57119e978bdf7c54cab2cb0.wav"
+    },
+    "zhā": {
+      "text": "扎",
+      "file": "dcc181a8f78cb1fc223f80685f30b68683b9c882a80b66a9117f3014475ab43b.wav"
+    },
+    "zhuā": {
+      "text": "抓",
+      "file": "ea3e96b0def4dc8620d098e75a96e5c3c9a659bcd1922cce4f6dd0aaf1b7ea6b.wav"
+    },
+    "lìng": {
+      "text": "令",
+      "file": "60cb32f1ba97e10b761901d25d087e70639d03a3431806ed936c2ebf1be19e03.wav"
+    },
+    "dāng": {
+      "text": "当",
+      "file": "c97e27c362310a54c030fce2567949eb50ee9827a3f0567c87ec9c3b3cddf1e9.wav"
+    },
+    "xiàn": {
+      "text": "现",
+      "file": "6ef1616faf43cbd273633fb232fa858eb1b48a49db5649e1f2c4f13e92fbf656.wav"
+    },
+    "lù": {
+      "text": "路",
+      "file": "620f85f273bdaca1f4a50acc83029e0b0d05030c9031027574d971cc141a768d.wav"
     }
   }
 }
