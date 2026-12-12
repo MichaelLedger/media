@@ -1991,6 +1991,54 @@
     "tún": {
       "text": "屯",
       "file": "2690f09ccd31f6cf8302110ad3630a5457237c37568cd26e8b8f234f82e22c38.wav"
+    },
+    "měng": {
+      "text": "猛",
+      "file": "2383c6ce7fdb3d3a0457f11278e04fbdc90e055ca37de9bfe76986e29ea4f0da.wav"
+    },
+    "sú": {
+      "text": "俗",
+      "file": "cd62ab2727ef963aec1f61375c46273011e56ed923feb2e326b849c7ff99800e.wav"
+    },
+    "huái": {
+      "text": "怀",
+      "file": "24e9e37ba00383eba122b36f3c683c7c8764b6611bf9438c0bc243af52515924.wav"
+    },
+    "zū": {
+      "text": "租",
+      "file": "550808559c79985a5f1f60b12c117961ebdbf24b0e3dcc92976e5fa7171b9eb7.wav"
+    },
+    "wò": {
+      "text": "握",
+      "file": "5d26bf850f85df459cede24183107b46145f72e40aa07d616478379e1e0ce803.wav"
+    },
+    "gǎi": {
+      "text": "改",
+      "file": "87caec180fe801fadf26c93fad5cd7f45ee07d20be459e0310a450d6daf6ee7e.wav"
+    },
+    "pān": {
+      "text": "攀",
+      "file": "01895d2d38f2ef132f2d298598447094206935d2f36d667feae76cbe58402a01.wav"
+    },
+    "zūn": {
+      "text": "尊",
+      "file": "0e132e41ffa83340b25dc5fe671d33bc13786d7b925ab1e86c5f653d2603419c.wav"
+    },
+    "pèi": {
+      "text": "配",
+      "file": "e18f3406a3191d4e931420ed3973a0430b88c6fee6d982af11ec0b19987ab6cb.wav"
+    },
+    "zhuó": {
+      "text": "啄",
+      "file": "265c4adee5a2c3ce6ae9ddfe2c8ff30d510fc0e6f70bfa53844b9121e82c3820.wav"
+    },
+    "chè": {
+      "text": "彻",
+      "file": "67141e666a26f1fbc9a31878006bb47eb8aa0b411bdbf4ed8a7145aa0f69aa8e.wav"
+    },
+    "shuǎi": {
+      "text": "甩",
+      "file": "866b8aad9c53e947c28da288baf63e4db2599ed6032e58c5edecfb352a786ea1.wav"
     }
   }
 }
