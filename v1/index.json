@@ -815,6 +815,86 @@
     "shì": {
       "text": "是",
       "file": "2e4499d9cd6552c4f92edf521c483971850422c5203054f0506527f56a30e908.wav"
+    },
+    "měi": {
+      "text": "美",
+      "file": "bb7fe9e9734fb6f13c9a6732bdaac88a59927b0946a10873d2ee2a1e89a50878.wav"
+    },
+    "ràng": {
+      "text": "让",
+      "file": "0b93cc0f80d0eba53a62c0e9459639d32ea716f50317856fbad01b25be5485e1.wav"
+    },
+    "dé": {
+      "text": "得",
+      "file": "42e8f0efacfcb528c03dca84bbd28d7d7297b20722a66e9f63f44ec4141bcc04.wav"
+    },
+    "jiè": {
+      "text": "借",
+      "file": "35a7581f8313e0774a910979436668cff9e6c2295456df54a5f30fff8cc1980f.wav"
+    },
+    "zuì": {
+      "text": "最",
+      "file": "ff2bcaaf9a3e11f4882d9ccc31c334e101529013206fc2bde14cf2d084f7facf.wav"
+    },
+    "yīn": {
+      "text": "因",
+      "file": "9bd7f8f38922c3b2f701f520d2991dd0c9b4882d93de5abeb26fcb24566c98e5.wav"
+    },
+    "wèi": {
+      "text": "为",
+      "file": "18ad79c4071d00197607524667d390c60ab52d17e61a81b3e3780109a3383372.wav"
+    },
+    "kě": {
+      "text": "可",
+      "file": "70b73fda5c541e4c0aa06497d67581f43d56dd9055bcee341caa72559e810fdf.wav"
+    },
+    "bié": {
+      "text": "别",
+      "file": "c8554b7417636f0d78d4410a92fccd77617a7ac6c41566986646af14cc4b515e.wav"
+    },
+    "nà": {
+      "text": "那",
+      "file": "a064146320d6893003d20c1c6880ae1c57afbadbfedf7117c08bb6c1863aaac7.wav"
+    },
+    "dōu": {
+      "text": "都",
+      "file": "cd772f7400563f501a66f7bf322d9c93ea7f7737ca597112f73aba58bfc8c8f2.wav"
+    },
+    "diǎn": {
+      "text": "点",
+      "file": "8f695caab45ebbe66e391b8f747cb7cd8eb2a12e589085f5093f53daa8a1b5f9.wav"
+    },
+    "hǎi": {
+      "text": "海",
+      "file": "90822689cde24e326a44debd747e57c9f8ef7f946723998751a5b25ba7764383.wav"
+    },
+    "zhú": {
+      "text": "竹",
+      "file": "077d5333c4e8ed4003aa08ff9ef8679e15a89f28fd8b29a5fc9949293b47596a.wav"
+    },
+    "jūn": {
+      "text": "军",
+      "file": "933578a548ac1fc8e62dda46d229af55c0e13954acdc66bb96592dabe90dd2ab.wav"
+    },
+    "zhè": {
+      "text": "这",
+      "file": "a018fa0f744f9c6dd116a176ffe4d2da5739435a1ac31deff03e384bd61cd805.wav"
+    },
+    "nán": {
+      "text": "男",
+      "file": "601293125bc1abfd65582f8a5c93f8d8de61b2c5648e8bbef9122e9e3dd0bdaf.wav"
+    },
+    "chuī": {
+      "text": "吹",
+      "file": "712286f84f08d12a01520aa19863633e4b46eda778928b63c849d6b70e39ee73.wav"
+    },
+    "lǎo": {
+      "text": "老",
+      "file": "e1b48ba43058faf6159f14da41f43e42711fd019b61e2056d9540a63693e4100.wav"
+    },
+    "lěng": {
+      "text": "冷",
+      "file": "71bb9f39db01d386ac663547578a91c0ba7b23398d185a74b7691797493bab80.wav"
     }
   }
 }
