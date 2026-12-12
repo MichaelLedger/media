@@ -1676,13 +1676,25 @@
       "text": "晒",
       "file": "edef44453118071a4442e37ad2e190d9bf0087cd31471d0f17fb2ffce1bdc10c.wav"
     },
+    "hài": {
+      "text": "害",
+      "file": "ea13631ba8bb2850df464811dedddf41931dfc9985a7a1d19b8be9978c2ae876.wav"
+    },
     "àn": {
       "text": "岸",
       "file": "2b70ea3acfc3902b3c146cd0d7b2527f2d42d8c15ffc0b2f99641dc509e6a70d.wav"
     },
+    "bēi": {
+      "text": "杯",
+      "file": "0e7577fed744a951e4b7cd1fbc08ed019041a213715645a68d5cc8654614d10c.wav"
+    },
     "néng": {
       "text": "能",
       "file": "c068df414df5e6866a56656e7191cc7ca9c5e1d8dc6b4463926f4186642c57b4.wav"
+    },
+    "miè": {
+      "text": "灭",
+      "file": "461d3c78fae07f481aa18b616d311b5834f9e0d20d1d6ceac70b76384d3adb15.wav"
     },
     "chǎn": {
       "text": "产",
@@ -1696,6 +1708,18 @@
       "text": "脱",
       "file": "ec55bb58a9fb2dcd2a9b99f757f58491192eede7c431a0f9b755439e4a3321ce.wav"
     },
+    "mián": {
+      "text": "棉",
+      "file": "94dbc180cb17d8c1625d708088acca130549940627f3d581b731925106e41c28.wav"
+    },
+    "yáo": {
+      "text": "摇",
+      "file": "523283af284b6b147ce6511609f8ee4fb7ab285f14e242f25c57640e28f1a70f.wav"
+    },
+    "xú": {
+      "text": "徐",
+      "file": "ccc96fd69f541c9a8e8fcf218f923e9d56142a6a1c7d811379f4751ae694c4a3.wav"
+    },
     "shāo": {
       "text": "烧",
       "file": "e14eaa2fe0e801d29b2ce99860c05ffb7cd90b8bb18e87087d91812c44560569.wav"
@@ -1703,6 +1727,14 @@
     "cài": {
       "text": "菜",
       "file": "b28d97a0fa5082c986f5d3f7072b96b40fd934e67a691e88ad160b8ddeae8402.wav"
+    },
+    "hōng": {
+      "text": "轰",
+      "file": "1971bbeed17fc28f1d1cf228b4e32badb10915375367ef2b50e78a39ef980fe1.wav"
+    },
+    "sǔn": {
+      "text": "笋",
+      "file": "fc0d83f5c8205eefeb559e94bd22bc23de85f2e817721c2f62e52f0eb99f4efe.wav"
     },
     "chōu": {
       "text": "抽",
