@@ -2528,6 +2528,14 @@
       "text": "悔",
       "file": "ef6c519a4bc63fa5bb096ce265d6e004c979fa38a8771fe3d7eb35f1da3f0f7a.wav"
     },
+    "cǎn": {
+      "text": "惨",
+      "file": "42c4a5b90f3883834efad0118f275841c938d43239819c72d76651a48459bf6d.wav"
+    },
+    "tòng": {
+      "text": "痛",
+      "file": "12e36e148ae23fbcdda0ecfeb6e0cc181bec779bdeb397869e946655e3c025fd.wav"
+    },
     "pái": {
       "text": "排",
       "file": "451c900ec2ceada26e8cb2cdf5d8c5627d01826f93b4d95fb420b94ee5a9afa0.wav"
@@ -2572,6 +2580,10 @@
       "text": "扛",
       "file": "79837488d4f058a167bb8c9a24a17c9d5fac9342ce9e720cfc7f8ae57539003a.wav"
     },
+    "hè": {
+      "text": "贺",
+      "file": "4e1ddd7d3f2df743807a24e38e8c00faacd0ffd451af645aa9144c30830a4c88.wav"
+    },
     "xùn": {
       "text": "迅",
       "file": "21fd10d4a8a62a9a1262983b00802d163e5d1217365af2313a8afabd44fe7544.wav"
@@ -2583,6 +2595,18 @@
     "fán": {
       "text": "烦",
       "file": "42e4b60368f7d8b6ba04bf53d0d1afa2910f246c8089f46b3a07e79f75a2fc33.wav"
+    },
+    "zhà": {
+      "text": "炸",
+      "file": "176a5a86ac5fdf8dca2cbaf15c6f80cebecbcb0dcbeb594cd201d94819351324.wav"
+    },
+    "fǒu": {
+      "text": "否",
+      "file": "9ffe30a5277a365c76a3e247a462792ba05f86d0f4bbf41d643094cbaac076eb.wav"
+    },
+    "róu": {
+      "text": "柔",
+      "file": "9639b047c9b71d1ede6966e11b950ed29c6c360abb7a8f7327f8df5fe8d90004.wav"
     },
     "chà": {
       "text": "差",
