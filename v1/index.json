@@ -980,6 +980,14 @@
       "text": "亮",
       "file": "7576d5c593bd41f680d9f6975c46f09cb3045c1dd8ab6ad8b1ffbefc9113c670.wav"
     },
+    "qiān": {
+      "text": "千",
+      "file": "e825101178a12de89f2018fbbdc6fbe494d7b2242d470791313576dc274a6ce8.wav"
+    },
+    "xiù": {
+      "text": "秀",
+      "file": "8cdd11206fe09a5fcb7a27decdbf014242b6d7111de0402f2eacb831d0414f4d.wav"
+    },
     "chàng": {
       "text": "唱",
       "file": "2fe639c9b3b325799e9a776931f85b53c324d9eaff07e9b9199b409b6d2815d9.wav"
@@ -988,9 +996,17 @@
       "text": "连",
       "file": "089f7c953d2e55fc2d0b0ac5d5f3e89a0e4c9c1386dfc7b149c9d04a4824cefe.wav"
     },
+    "yuǎn": {
+      "text": "远",
+      "file": "97b7a88d6514cb5eac997621043baa80e0b636831a5ad760050dee02b8f4fe63.wav"
+    },
     "dìng": {
       "text": "定",
       "file": "3ff152b30157a2c946d0ff0a123f06c5f522c4a5358669f663a5a801d29f18b7.wav"
+    },
+    "zǒng": {
+      "text": "总",
+      "file": "e77b02701dc59112fc52d7bec4a9c5a96a40db5e02a24687f4d0da147f40aba6.wav"
     },
     "tóng": {
       "text": "同",
@@ -1008,6 +1024,10 @@
       "text": "空",
       "file": "400d2096e1497b01854680625df7c554793e156523a2877b6258dd9084ba5743.wav"
     },
+    "fáng": {
+      "text": "房",
+      "file": "b449588e814b365fbce133d0c8c78ed8da042db2063639d1812146bb208e54da.wav"
+    },
     "wǎng": {
       "text": "网",
       "file": "645d0d9e29ea5390c0f1eb75183386b573ad2b66dd4cc82d5ed9ae63c30a9bb9.wav"
@@ -1023,6 +1043,10 @@
     "měi": {
       "text": "美",
       "file": "bb7fe9e9734fb6f13c9a6732bdaac88a59927b0946a10873d2ee2a1e89a50878.wav"
+    },
+    "sòng": {
+      "text": "送",
+      "file": "069d70c6095e36835f9b7fb2ef8e8a43686fbf0ebc4cf438330d8aa8b1a21f33.wav"
     },
     "ràng": {
       "text": "让",
