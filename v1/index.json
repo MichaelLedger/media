@@ -2208,9 +2208,17 @@
       "text": "旅",
       "file": "797f3d5df0a570ff5bc5e07f8e8647b5a72fdff5c1003e76bc5af25235e2f73a.wav"
     },
+    "féng": {
+      "text": "逢",
+      "file": "04b4621a482b076f9822b76d1ff0ac47ce0f4e0d5fb312948c9a608f0477aa89.wav"
+    },
     "pīn": {
       "text": "拼",
       "file": "8cbefc5f54757bae82f0178eb7783e54a2e8f3cf8af37dd104e1e3ba84db6d2c.wav"
+    },
+    "mìng": {
+      "text": "命",
+      "file": "388898d9d8cff9e50dd8c68b70f3ce9d2225b652ee63693e0beec09b0e693404.wav"
     },
     "bēn": {
       "text": "奔",
@@ -2236,6 +2244,10 @@
       "text": "萝",
       "file": "e45d164c9c9d969b030abd405164e5f33dc42b03db0892e8b69cd3bf79829cf0.wav"
     },
+    "nèi": {
+      "text": "内",
+      "file": "ec7aed36107ce1e951aabcf1d6e806009018fbfdbd3db9c6c21ba022a9b45f71.wav"
+    },
     "mèng": {
       "text": "梦",
       "file": "386e8bda98e1fe76ae3e554747a5cdf715d1dc4793d58267b1a56e7f9fc27180.wav"
@@ -2251,6 +2263,18 @@
     "kūn": {
       "text": "昆",
       "file": "205c3479bb60f2c29de9eeec56f953cd90586aed39848c77932945116a8c10fc.wav"
+    },
+    "lùn": {
+      "text": "论",
+      "file": "b9bbe621c7153607cf26e16e31919c20a6a50ddd964300f894c0796d8cd31dc7.wav"
+    },
+    "gài": {
+      "text": "概",
+      "file": "a327c365262b175c0c1b72741d2e776e7e2610c691fa0f50c73e1a9dafb58295.wav"
+    },
+    "kuò": {
+      "text": "括",
+      "file": "2577682ceb21f5f48ff90948ab8e93e6936eab53bb0d9f92286160d785f2a9c6.wav"
     },
     "chāo": {
       "text": "超",
