@@ -1059,6 +1059,30 @@
     "lèi": {
       "text": "泪",
       "file": "1e1383c90892800121447b0e4fd7da35811bea3feed2acdf02c18016a8f0e011.wav"
+    },
+    "jiǎng": {
+      "text": "讲",
+      "file": "6482f4371dc7c43875a3afe1145f01d4c38b058db3d546336dd7c618d9c69b9f.wav"
+    },
+    "cùn": {
+      "text": "寸",
+      "file": "3a5f2c472da42612fad1853879db3c0ade501065cf9cb02b6fe1020653e0664d.wav"
+    },
+    "luò": {
+      "text": "落",
+      "file": "1730e98073964d1d6fe6d2c131608165138394e0986854cf84bbd8127dfda5a2.wav"
+    },
+    "zhù": {
+      "text": "助",
+      "file": "99f700ff7652c661475f7e1729ad9695b84747c667649f08d9cf5fe839a30ca4.wav"
+    },
+    "suǒ": {
+      "text": "所",
+      "file": "818fc2c61f8ea3fde873aa808fdec0764da0616e6cb02032b261e2b87418c451.wav"
+    },
+    "xìn": {
+      "text": "信",
+      "file": "0621087bfdace2ff4b9b2ca667961a89a1bac0e0cde98c12f31f1c365deed9c0.wav"
     }
   }
 }
