@@ -1128,6 +1128,14 @@
       "text": "借",
       "file": "35a7581f8313e0774a910979436668cff9e6c2295456df54a5f30fff8cc1980f.wav"
     },
+    "pà": {
+      "text": "怕",
+      "file": "4b3fec6a2b0114a4fe5dcd6dbbd4fa8b79060992a9c4cb22baad5b7734d8e9c7.wav"
+    },
+    "liáng": {
+      "text": "凉",
+      "file": "d7d17bf58eab036c29c9f2bc1d7522c6ffb83d0d3eb4858abd78c286face28e1.wav"
+    },
     "zuì": {
       "text": "最",
       "file": "ff2bcaaf9a3e11f4882d9ccc31c334e101529013206fc2bde14cf2d084f7facf.wav"
@@ -1167,6 +1175,10 @@
     "diǎn": {
       "text": "点",
       "file": "8f695caab45ebbe66e391b8f747cb7cd8eb2a12e589085f5093f53daa8a1b5f9.wav"
+    },
+    "zhào": {
+      "text": "照",
+      "file": "06c018b4e078196a48d8c49f5d75a80771fa8a7957822d67f0b5ea6a9ec01536.wav"
     },
     "shā": {
       "text": "沙",
@@ -1236,6 +1248,10 @@
       "text": "练",
       "file": "fbe96e842f0d8bfd3744986ade5db16869fc80b9537e81004be3483ea098732e.wav"
     },
+    "xí": {
+      "text": "习",
+      "file": "3068562c0ba84ea81a1ca74a583e00ffb88e74e059bdc7c5f127153be71dbe5b.wav"
+    },
     "kǔ": {
       "text": "苦",
       "file": "20ae4263bf88a9887d354a9beb147c944a25048619226d6d788dcad30708015f.wav"
@@ -1280,9 +1296,17 @@
       "text": "兰",
       "file": "97395b0da295655074221b76968bb21761a7ecd59afbcf0f5511711fd72fb9af.wav"
     },
+    "dài": {
+      "text": "带",
+      "file": "3bc498c4d72313de389aa91c71a9ab2f8b3a77641460ff6f490cbdd930a8603c.wav"
+    },
     "wǎn": {
       "text": "晚",
       "file": "50c3b22818429f55cfd52697d1060f5a9c7209389af883835187e117ea6dc282.wav"
+    },
+    "tiáo": {
+      "text": "条",
+      "file": "6340ec3b2cc3fe02428b5ea898f90eaa8cf798c1ff8ab516d651a90e25c01291.wav"
     },
     "huá": {
       "text": "华",
