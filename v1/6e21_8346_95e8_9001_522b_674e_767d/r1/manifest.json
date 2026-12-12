@@ -1,0 +1,223 @@
+{
+  "readings": [
+    {
+      "text": "渡荆门送别",
+      "pinyin": [
+        "du4",
+        "jing1",
+        "men2",
+        "song4",
+        "bie2"
+      ]
+    },
+    {
+      "text": "唐李白",
+      "pinyin": [
+        "tang2",
+        "li3",
+        "bai2"
+      ]
+    },
+    {
+      "text": "渡远荆门外来从楚国游",
+      "pinyin": [
+        "du4",
+        "yuan3",
+        "jing1",
+        "men2",
+        "wai4",
+        "lai2",
+        "cong2",
+        "chu3",
+        "guo2",
+        "you2"
+      ]
+    },
+    {
+      "text": "山随平野尽江入大荒流",
+      "pinyin": [
+        "shan1",
+        "sui2",
+        "ping2",
+        "ye3",
+        "jin3",
+        "jiang1",
+        "ru4",
+        "da4",
+        "huang1",
+        "liu2"
+      ]
+    },
+    {
+      "text": "月下飞天镜云生结海楼",
+      "pinyin": [
+        "yue4",
+        "xia4",
+        "fei1",
+        "tian1",
+        "jing4",
+        "yun2",
+        "sheng1",
+        "jie2",
+        "hai3",
+        "lou2"
+      ]
+    },
+    {
+      "text": "仍怜故乡水万里送行舟",
+      "pinyin": [
+        "reng2",
+        "lian2",
+        "gu4",
+        "xiang1",
+        "shui3",
+        "wan4",
+        "li3",
+        "song4",
+        "xing2",
+        "zhou1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-33740ce6b7ad.wav",
+        "sha256": "33740ce6b7ad4e07f63c42f1d9127cefe2856bdfe115c65ce79f9756884146b1",
+        "starts": [
+          0.04,
+          0.26,
+          0.46,
+          0.72,
+          1.02,
+          2.32,
+          3.44,
+          3.68,
+          5.16,
+          5.36,
+          5.6,
+          5.8,
+          6.04,
+          7.0,
+          7.24,
+          7.52,
+          7.76,
+          8.0,
+          9.48,
+          9.8,
+          10.06,
+          10.32,
+          10.56,
+          11.6,
+          11.9,
+          12.12,
+          12.38,
+          12.68,
+          14.34,
+          14.64,
+          14.94,
+          15.14,
+          15.44,
+          16.44,
+          16.74,
+          17.08,
+          17.32,
+          17.62,
+          19.02,
+          19.22,
+          19.44,
+          19.64,
+          19.98,
+          21.02,
+          21.32,
+          21.6,
+          21.9,
+          22.22
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-cfc7dc8bd79b.wav",
+        "sha256": "cfc7dc8bd79b9b365d403693b28e289ef0180b8add93d953dbe4b9e89a3c0240",
+        "text": "小船驶出荆门，起伏的群山渐渐退去，长江流向广阔平原。诗人舍不得故乡，便想象家乡的江水有情，一路送着他的船远行。",
+        "starts": [
+          1.62,
+          1.84,
+          2.04,
+          2.22,
+          2.38,
+          2.58,
+          3.58,
+          3.78,
+          3.9,
+          4.06,
+          4.28,
+          4.5,
+          4.68,
+          4.92,
+          5.22,
+          6.28,
+          6.56,
+          6.76,
+          6.98,
+          7.18,
+          7.4,
+          7.56,
+          7.84,
+          9.04,
+          9.18,
+          9.44,
+          9.6,
+          9.72,
+          9.9,
+          10.18,
+          11.02,
+          11.2,
+          11.4,
+          11.6,
+          11.8,
+          11.96,
+          12.08,
+          12.34,
+          12.5,
+          12.8,
+          13.78,
+          13.96,
+          14.18,
+          14.36,
+          14.46,
+          14.6,
+          14.76,
+          14.94,
+          15.24
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-49f212635474.wav",
+        "sha256": "49f212635474bf4fedafad642195bae8bad44d73a0f31a1d909dbcb7a3c91aae",
+        "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。"
+      }
+    }
+  },
+  "note": {
+    "text": "小船驶出荆门，起伏的群山渐渐退去，长江流向广阔平原。诗人舍不得故乡，便想象家乡的江水有情，一路送着他的船远行。",
+    "source": "https://paper.people.com.cn/rmrbhwb/html/2015-12/11/content_1640048.htm",
+    "sourceName": "paper.people.com.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/4f64356a-8df7-4579-9400-e32c9a7f6718.pkg/pdf.pdf#page=69",
+    "explanationSource": "https://paper.people.com.cn/rmrbhwb/html/2015-12/11/content_1640048.htm"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李白",
+    "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32540"
+  }
+}
