@@ -1523,6 +1523,86 @@
     "zhuāng": {
       "text": "桩",
       "file": "aeebdefec8b63b047f9ff9c279c191e6e5aaf95dc076d986ff57fec56b7cb641.wav"
+    },
+    "bīng": {
+      "text": "冰",
+      "file": "af6d4f2ab3ab063011ed57f4936aaba2fb409e753603fc5a121444fcfd06f91d.wav"
+    },
+    "é": {
+      "text": "鹅",
+      "file": "4a99557e4033c3539de2eb65472017cad5f9557f7a0625a09f1c3f6e2ba69c4c.wav"
+    },
+    "bǎng": {
+      "text": "膀",
+      "file": "3931371775c170ddd16124aefb51d9f04b24e8d87982d7f919810248d4889270.wav"
+    },
+    "sháo": {
+      "text": "勺",
+      "file": "ec1666e0ecc05bad1bda0d252fff7007281a0eb98e2748f6fbf4b1e539129ba7.wav"
+    },
+    "yù": {
+      "text": "玉",
+      "file": "c0ff62938c88c57da19681f9ccd0f29705ef30f0d36805752ff688fd53f611df.wav"
+    },
+    "shuì": {
+      "text": "睡",
+      "file": "bd83acbb4de7cce6afcbff3d5ca58643d8fddecfec572a89052624316998f61e.wav"
+    },
+    "chá": {
+      "text": "查",
+      "file": "b40632681df19f9ac72b7bd5065183938c9fd375394d4f384da6b2029154d12f.wav"
+    },
+    "tuán": {
+      "text": "团",
+      "file": "009f8b162b5808c532ada336067b01d31ace8ec00444332228faec1079ac03b7.wav"
+    },
+    "kuā": {
+      "text": "夸",
+      "file": "5df623efa209a93b0928837f155fa908ab30e6db5db4172c0f604d09be3d715a.wav"
+    },
+    "kǒng": {
+      "text": "孔",
+      "file": "820e9da519c66b439f8b59795ce4605aaa51790c8bb6f554e6305e8c81e50922.wav"
+    },
+    "cū": {
+      "text": "粗",
+      "file": "d1197d7be91ef4ce1efeb8aaa61563d37f64d36d9fc03183055df2b5ae339a0b.wav"
+    },
+    "cháo": {
+      "text": "朝",
+      "file": "ee44a05f2e766193e20befa9d90d3a10d909330ddb057b4d65ec3416e97d15c5.wav"
+    },
+    "dǐng": {
+      "text": "顶",
+      "file": "c188d2bb03db37120de9fec47221d9ee102f1608021acaeba82a20e427b507b2.wav"
+    },
+    "cāng": {
+      "text": "苍",
+      "file": "f1ac89a7ac5809d21c1b0d4442007ae37f1d3b56cddd4ebdf28d87d4ec4db412.wav"
+    },
+    "yǒng": {
+      "text": "勇",
+      "file": "9eef212130912ed5a026616ae363dcd982fc6d2dca6d3a5976908198e5670c13.wav"
+    },
+    "huò": {
+      "text": "或",
+      "file": "d2273a1728b4ac3b262e66e2991810d450b1042c62fe25de3b75f927b78b75d2.wav"
+    },
+    "tū": {
+      "text": "突",
+      "file": "55073db846e11627970a331c8df5ca42201091e2fcf3b3503995d49d51ffd2f0.wav"
+    },
+    "zhǔn": {
+      "text": "准",
+      "file": "f5edc70d35e4a9b596254a23ecbde8866f4723a2ea3efee6b1d7a9252b9fbdbd.wav"
+    },
+    "zá": {
+      "text": "杂",
+      "file": "07492feee6ce6413414c3ef4e12d07aa9310f9013944317b3fef91e152453b30.wav"
+    },
+    "shè": {
+      "text": "社",
+      "file": "b00e3fd794115789f6a63aad0bad04246b45ea99c4ce97c4a875219c6dc35521.wav"
     }
   }
 }
