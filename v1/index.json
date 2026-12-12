@@ -1872,6 +1872,10 @@
       "text": "笋",
       "file": "fc0d83f5c8205eefeb559e94bd22bc23de85f2e817721c2f62e52f0eb99f4efe.wav"
     },
+    "hǎn": {
+      "text": "喊",
+      "file": "626b08c3c3b7d54d258a8b70c1c6fb704dfe8a1b844f3d8d1f050a1ceb9007fe.wav"
+    },
     "chōu": {
       "text": "抽",
       "file": "ce303dd81243160b6f107675cda5c44b93bc2a92151c202573534514d58d07ec.wav"
@@ -1920,9 +1924,17 @@
       "text": "迈",
       "file": "0023417248f0056d9e020fe1b1bf6fb24eef361572cf67353eef85b57eb28774.wav"
     },
+    "mí": {
+      "text": "迷",
+      "file": "843ef75728ee3b473508816058a190ea0a13c22a51174e5f0531ce930112387f.wav"
+    },
     "sǎ": {
       "text": "洒",
       "file": "c945786ca8112466e5c7cdd223460efbf8928fb629e865b074b56d8970cdb542.wav"
+    },
+    "ní": {
+      "text": "泥",
+      "file": "027b63395270d8c3d0f1318b0342e01cefc963b0097b7e6182d1d18b30c762cc.wav"
     },
     "ruò": {
       "text": "弱",
