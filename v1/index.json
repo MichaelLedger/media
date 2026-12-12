@@ -308,6 +308,10 @@
       "text": "跑",
       "file": "67481fb7b9f15850b2266b3a76ecf25e950ef7d9349d61db7d45dad99d21d660.wav"
     },
+    "kàn": {
+      "text": "看",
+      "file": "4042e3929a60a4b60b03b5235e8e825eea9af4fdc0271a140cf9239539f889fc.wav"
+    },
     "tīng": {
       "text": "听",
       "file": "21b8cf772174725ce67f135e95bc86ab38c77b6d60c0518c070ca028bc143457.wav"
@@ -548,6 +552,10 @@
       "text": "光",
       "file": "7b731d90f0d0690ab520c5994300cc56679cf29c49c5709e2a40fe801f218f17.wav"
     },
+    "jǔ": {
+      "text": "举",
+      "file": "43b3b469218ef4d1a6910249e834188136b98efa406dc1511e9833935d999178.wav"
+    },
     "dī": {
       "text": "低",
       "file": "33f93531da57bca3eb391f07916fba31c89d85d966ed614dbdbf57b896a4c194.wav"
@@ -587,6 +595,10 @@
     "huì": {
       "text": "会",
       "file": "f394b0f2b11d30ddf88844181137013cc5f488b1cf351a7d458686cad1d86631.wav"
+    },
+    "gè": {
+      "text": "个",
+      "file": "d4fcc5115e7f31db46237c0616d506f9a940cccffa92b30e3741a9eb994803e7.wav"
     },
     "de": {
       "text": "的",
@@ -631,6 +643,10 @@
     "páng": {
       "text": "旁",
       "file": "9ba84ebf5d5d847d36a80a16fa6f758a104fb90e643a58d410227fa0b94f00bb.wav"
+    },
+    "xǔ": {
+      "text": "许",
+      "file": "fc8d5f21361dc415006356ec790fb58087239f413a938a03caf72a599ca72efc.wav"
     },
     "fǎ": {
       "text": "法",
