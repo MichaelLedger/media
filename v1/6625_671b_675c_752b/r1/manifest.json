@@ -1,0 +1,222 @@
+{
+  "readings": [
+    {
+      "text": "春望",
+      "pinyin": [
+        "chun1",
+        "wang4"
+      ]
+    },
+    {
+      "text": "唐杜甫",
+      "pinyin": [
+        "tang2",
+        "du4",
+        "fu3"
+      ]
+    },
+    {
+      "text": "国破山河在城春草木深",
+      "pinyin": [
+        "guo2",
+        "po4",
+        "shan1",
+        "he2",
+        "zai4",
+        "cheng2",
+        "chun1",
+        "cao3",
+        "mu4",
+        "shen1"
+      ]
+    },
+    {
+      "text": "感时花溅泪恨别鸟惊心",
+      "pinyin": [
+        "gan3",
+        "shi2",
+        "hua1",
+        "jian4",
+        "lei4",
+        "hen4",
+        "bie2",
+        "niao3",
+        "jing1",
+        "xin1"
+      ]
+    },
+    {
+      "text": "烽火连三月家书抵万金",
+      "pinyin": [
+        "feng1",
+        "huo3",
+        "lian2",
+        "san1",
+        "yue4",
+        "jia1",
+        "shu1",
+        "di3",
+        "wan4",
+        "jin1"
+      ]
+    },
+    {
+      "text": "白头搔更短浑欲不胜簪",
+      "pinyin": [
+        "bai2",
+        "tou2",
+        "sao1",
+        "geng4",
+        "duan3",
+        "hun2",
+        "yu4",
+        "bu2",
+        "sheng4",
+        "zan1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-2aec797881cc.wav",
+        "sha256": "2aec797881cc6c598285e3146edd9a3bb77725defdb9ed47c07a12417fb9f8b3",
+        "starts": [
+          0.06,
+          0.36,
+          1.38,
+          2.38,
+          2.74,
+          3.96,
+          4.3,
+          4.74,
+          5.08,
+          5.38,
+          6.32,
+          6.72,
+          7.28,
+          7.66,
+          8.12,
+          9.44,
+          9.7,
+          9.92,
+          10.16,
+          10.46,
+          11.38,
+          11.72,
+          12.58,
+          13.08,
+          13.5,
+          15.14,
+          15.48,
+          15.84,
+          16.18,
+          16.48,
+          17.64,
+          18.14,
+          18.9,
+          19.46,
+          19.98,
+          21.5,
+          21.82,
+          22.54,
+          22.96,
+          23.3,
+          24.8,
+          25.22,
+          26.22,
+          26.84,
+          27.5
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-58a17436d754.wav",
+        "sha256": "58a17436d754d6fac68f54d30c3bce92b6a7929626923c77fc98af289c2720c5",
+        "text": "战乱中的都城草木丛生，诗人看花也落泪，听鸟鸣也心惊。战事已久，一封家书比万金还珍贵；他忧愁得白发稀短，几乎连簪子也插不住。",
+        "starts": [
+          2.0,
+          2.24,
+          2.48,
+          2.62,
+          2.74,
+          2.94,
+          3.2,
+          3.4,
+          3.56,
+          3.82,
+          4.34,
+          4.44,
+          4.62,
+          4.84,
+          5.0,
+          5.14,
+          5.36,
+          5.76,
+          5.96,
+          6.12,
+          6.3,
+          6.48,
+          6.7,
+          7.14,
+          7.4,
+          7.54,
+          7.76,
+          8.34,
+          8.54,
+          8.72,
+          9.0,
+          9.18,
+          9.32,
+          9.58,
+          9.82,
+          10.0,
+          10.22,
+          10.7,
+          10.88,
+          11.1,
+          11.26,
+          11.36,
+          11.58,
+          11.78,
+          12.04,
+          12.62,
+          12.8,
+          12.92,
+          13.2,
+          13.5,
+          13.6,
+          13.82,
+          14.04,
+          14.22
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-4b11fff4fb5b.wav",
+        "sha256": "4b11fff4fb5b1358a1cd0be50abff0d872bf0a978bebcc0780dfc5f5bc54b2bf",
+        "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。"
+      }
+    }
+  },
+  "note": {
+    "text": "战乱中的都城草木丛生，诗人看花也落泪，听鸟鸣也心惊。战事已久，一封家书比万金还珍贵；他忧愁得白发稀短，几乎连簪子也插不住。",
+    "source": "https://jiwei.lzu.edu.cn/meiriyishi/2021/0112/161341.html",
+    "sourceName": "兰州大学"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/4f64356a-8df7-4579-9400-e32c9a7f6718.pkg/pdf.pdf#page=154",
+    "explanationSource": "https://jiwei.lzu.edu.cn/meiriyishi/2021/0112/161341.html"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "杜甫",
+    "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3915"
+  }
+}
