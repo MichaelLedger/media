@@ -1,0 +1,216 @@
+{
+  "readings": [
+    {
+      "text": "终南别业",
+      "pinyin": [
+        "zhong1",
+        "nan2",
+        "bie2",
+        "ye4"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "中岁颇好道晚家南山陲",
+      "pinyin": [
+        "zhong1",
+        "sui4",
+        "po1",
+        "hao4",
+        "dao4",
+        "wan3",
+        "jia1",
+        "nan2",
+        "shan1",
+        "chui2"
+      ]
+    },
+    {
+      "text": "兴来每独往胜事空自知",
+      "pinyin": [
+        "xing4",
+        "lai2",
+        "mei3",
+        "du2",
+        "wang3",
+        "sheng4",
+        "shi4",
+        "kong1",
+        "zi4",
+        "zhi1"
+      ]
+    },
+    {
+      "text": "行到水穷处坐看云起时",
+      "pinyin": [
+        "xing2",
+        "dao4",
+        "shui3",
+        "qiong2",
+        "chu4",
+        "zuo4",
+        "kan4",
+        "yun2",
+        "qi3",
+        "shi2"
+      ]
+    },
+    {
+      "text": "偶然值林叟谈笑无还期",
+      "pinyin": [
+        "ou3",
+        "ran2",
+        "zhi2",
+        "lin2",
+        "sou3",
+        "tan2",
+        "xiao4",
+        "wu2",
+        "huan2",
+        "qi1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-41b9bbe0d4db.wav",
+        "sha256": "41b9bbe0d4db8af5daf25343125e2e992e959b7bb7cad194c2e6f446ef8843f1",
+        "starts": [
+          0.14,
+          0.48,
+          0.88,
+          1.2,
+          2.18,
+          3.08,
+          3.4,
+          4.74,
+          5.16,
+          5.66,
+          6.04,
+          6.36,
+          7.14,
+          7.6,
+          8.0,
+          8.36,
+          8.78,
+          10.2,
+          10.56,
+          10.98,
+          11.4,
+          11.72,
+          12.74,
+          13.2,
+          13.76,
+          14.38,
+          14.76,
+          16.3,
+          16.7,
+          17.06,
+          17.36,
+          17.82,
+          18.84,
+          19.2,
+          19.64,
+          20.2,
+          20.6,
+          21.58,
+          22.02,
+          22.5,
+          22.8,
+          23.24,
+          24.5,
+          25.22,
+          26.02,
+          26.48,
+          27.04
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-2f121ae37452.wav",
+        "sha256": "2f121ae374524c2eeb2526935e057cd51d5a13d64fa8797cdd2b0271f67234d6",
+        "text": "诗人住在终南山边，兴起就独自出游。一路走到溪水尽头，索性坐下看云升起，偶遇山中老人便聊得忘了归期。",
+        "starts": [
+          2.1,
+          2.32,
+          2.62,
+          2.86,
+          3.06,
+          3.24,
+          3.46,
+          3.7,
+          4.62,
+          5.0,
+          5.16,
+          5.34,
+          5.6,
+          5.78,
+          5.96,
+          6.74,
+          6.9,
+          7.12,
+          7.28,
+          7.46,
+          7.64,
+          7.8,
+          8.0,
+          8.64,
+          8.84,
+          9.04,
+          9.22,
+          9.42,
+          9.6,
+          9.8,
+          10.1,
+          10.56,
+          10.74,
+          10.88,
+          11.06,
+          11.22,
+          11.4,
+          11.64,
+          11.8,
+          12.0,
+          12.1,
+          12.24,
+          12.36,
+          12.58
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-507abd054fac.wav",
+        "sha256": "507abd054fac86fff5fafa7a92097515701082094f071a87afea9587b5204632",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人住在终南山边，兴起就独自出游。一路走到溪水尽头，索性坐下看云升起，偶遇山中老人便聊得忘了归期。",
+    "source": "https://jcjy.nwpu.edu.cn/201712gzsb.pdf#page=69",
+    "sourceName": "jcjy.nwpu.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://ygx.sxu.edu.cn/db/%E5%AD%A6%E4%BD%8D/Y3411022.pdf#page=49",
+    "explanationSource": "https://jcjy.nwpu.edu.cn/201712gzsb.pdf#page=69"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
