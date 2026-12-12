@@ -1792,9 +1792,21 @@
       "text": "弱",
       "file": "bd2a425691ab0756dad5378fb1c17cd1b3dca7d825e9c0e9b54f564ac7cd8f99.wav"
     },
+    "mò": {
+      "text": "末",
+      "file": "113f69a1a07de429f7ebddbd94d30de7aecd93ea8e0e30fe78305d966973c178.wav"
+    },
+    "yīng": {
+      "text": "应",
+      "file": "d779900a86031ea48cfd0f60eec72e5a292c11c669ca37a25328499d13fdcb9c.wav"
+    },
     "gāi": {
       "text": "该",
       "file": "b133663fcebe470e2488f44ef8f7ef44f163f259a90ac6d50f0679940948f731.wav"
+    },
+    "dǎo": {
+      "text": "岛",
+      "file": "be85822c8e29ed9c994cd5e51d6b4fa9fcdd3e088f0b5dd038489e24c3841b1c.wav"
     },
     "huán": {
       "text": "环",
@@ -1808,9 +1820,17 @@
       "text": "省",
       "file": "04d6d0e2f9974630a3b652023947222da519eec2d8c838509f35b0804e7e8e32.wav"
     },
+    "mì": {
+      "text": "密",
+      "file": "879011b9f7a92d75404c7c2311f9368bdfd1c536882dbd59adc865e308c4ac43.wav"
+    },
     "pō": {
       "text": "坡",
       "file": "4af064d8a746a91c04fe48fe765f7496c8cdc20884554c722ecca629bd61e2c0.wav"
+    },
+    "dā": {
+      "text": "搭",
+      "file": "879b67391edeec5e0423099fb5f66f3e6a1596a4c61019de87285bc246cbf6a8.wav"
     },
     "zhāi": {
       "text": "摘",
@@ -1827,6 +1847,10 @@
     "lóng": {
       "text": "龙",
       "file": "8633b6d075d142b5a591753806959bb31850d2f98aca92dad0bc5caf03665a46.wav"
+    },
+    "shòu": {
+      "text": "寿",
+      "file": "47c23a54fba1768e714a0d7da0592330d66bfaf8a59897ec2f98bfa6299018be.wav"
     },
     "tè": {
       "text": "特",
@@ -1847,6 +1871,22 @@
     "duó": {
       "text": "夺",
       "file": "fc7b5f2879bae8219017398564a21b2799e2296d93d6894a1ae32bd5009a45d8.wav"
+    },
+    "xióng": {
+      "text": "雄",
+      "file": "13723007e8743a608c59c8343c7e5bff49c098b9bb770f3afb7a471e57921d3d.wav"
+    },
+    "shuò": {
+      "text": "烁",
+      "file": "4d4e9c54cc2b943842702a1d388c1381cb15a382c64b8c5e6e0eb376998f5c3e.wav"
+    },
+    "huī": {
+      "text": "辉",
+      "file": "672e79253f52ca00be483dc75db87a0e2bfe69698b6815812aa0ba902e968138.wav"
+    },
+    "tí": {
+      "text": "题",
+      "file": "058c5bad90e6f5f9f0a0e412ce2a914942f9111fc7dfd3bdbed36b3bf17546cf.wav"
     },
     "lǎng": {
       "text": "朗",
