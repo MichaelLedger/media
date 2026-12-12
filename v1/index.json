@@ -1491,6 +1491,38 @@
     "bó": {
       "text": "膊",
       "file": "068a18ffe839862b729b3a05e6888e569f1e86a58ffe3af64f80a426e325adb8.wav"
+    },
+    "dàng": {
+      "text": "荡",
+      "file": "a83411604a9b9bb77f7e55c5a07bc71346d633c6e9e5ada96629a354fb4f59e8.wav"
+    },
+    "gǒu": {
+      "text": "狗",
+      "file": "23ec7fc7bd97049cf03c0a51215f8d174479ca91af5432eabd10b102489731f6.wav"
+    },
+    "tī": {
+      "text": "梯",
+      "file": "3af2ffa02ad6aab7146b242dacb8a2890bdbae8a2b69039332e0fb9d35474d57.wav"
+    },
+    "nǎo": {
+      "text": "脑",
+      "file": "8c322349786a1ec287211e336b72ece60fc3cbc60f4773dd390ec63fb2f12e2b.wav"
+    },
+    "pài": {
+      "text": "派",
+      "file": "3a157be5011a3cfe0e4f698cd2ab3072da13ac261a2ed226844cae8fb1123819.wav"
+    },
+    "diū": {
+      "text": "丢",
+      "file": "56c145fa3d823954e97b997628e478de50645d7231829a29c8e6aeee3d2f4175.wav"
+    },
+    "fèi": {
+      "text": "费",
+      "file": "3b44aa8e6c5c6af822cc7bce69accca8cb681ea3bba5f96628ceee6774cc33ab.wav"
+    },
+    "zhuāng": {
+      "text": "桩",
+      "file": "aeebdefec8b63b047f9ff9c279c191e6e5aaf95dc076d986ff57fec56b7cb641.wav"
     }
   }
 }
