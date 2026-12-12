@@ -2608,13 +2608,37 @@
       "text": "柔",
       "file": "9639b047c9b71d1ede6966e11b950ed29c6c360abb7a8f7327f8df5fe8d90004.wav"
     },
+    "còu": {
+      "text": "凑",
+      "file": "e06dd83cfc918ff8e8364a6bea84907c015f40b5070ba81c0b30c60736e7e93e.wav"
+    },
     "chà": {
       "text": "差",
       "file": "8af0897cf26df50136d00a330761f9b1896083a05c9ee469903837ef90b4ba55.wav"
     },
+    "cún": {
+      "text": "存",
+      "file": "900ca4ab95c0d1f14dd9673211c8e787b64adf2272029d0bfb30d550290c6b84.wav"
+    },
     "má": {
       "text": "麻",
       "file": "e909e5498202090f9fd213e8347d3551299c34c03dc931fe15b0e8b821fa22de.wav"
+    },
+    "xuán": {
+      "text": "悬",
+      "file": "cc3fd87ca7b976eb5d5531ad87bf2b49638f1beb1c8ab635a21708bae65ffeec.wav"
+    },
+    "sā": {
+      "text": "撒",
+      "file": "bf27a414c7fdabdb4eeb37b56759a0933acb4e7970c717a3ae74a4fb156442bb.wav"
+    },
+    "miǎo": {
+      "text": "秒",
+      "file": "27a21d56679269598fceb6d3a6b0294872092b035d1268edab912c570c7d3c2f.wav"
+    },
+    "xiá": {
+      "text": "霞",
+      "file": "cf3c971b5c9ee3c3b40686317aa6db021518300775131e9d7e56e36c8b910624.wav"
     },
     "péi": {
       "text": "陪",
