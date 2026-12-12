@@ -744,6 +744,10 @@
       "text": "旧",
       "file": "dbb868f54ad296e673a498eb30d9179bef38ee8e5cc36e37a1123f08f9c68fcc.wav"
     },
+    "huàn": {
+      "text": "换",
+      "file": "92e4bac6bdea7f4daa1efca49cf5aff17baf9a8ed396aa19d5f11d566b38e4a2.wav"
+    },
     "jiān": {
       "text": "尖",
       "file": "9f2504c2b53a94d3a35eb41443a984a8465272704f0ac08bef4fbdd411ee6a56.wav"
@@ -755,6 +759,10 @@
     "bèi": {
       "text": "背",
       "file": "06af0c2927f9139199343fa58fdb1fd2c5a27d7df4be38e307cc161dd7666103.wav"
+    },
+    "sǎn": {
+      "text": "伞",
+      "file": "03e006ff2c7eee5d0421d0c7ce628bc912a21699ef0c3e0876588e36487ba5ff.wav"
     },
     "yùn": {
       "text": "运",
@@ -776,9 +784,17 @@
       "text": "直",
       "file": "3317124cc252b59844e7abf6937320d2879b265f53e969d3fdb8d26801ad8850.wav"
     },
+    "gēn": {
+      "text": "跟",
+      "file": "ea1f815ef3f209ffc21ae9a68644d26a2ed5ad22375bea51571e3d5959764d35.wav"
+    },
     "tái": {
       "text": "台",
       "file": "db8acb0478855976732e1be7d79bc99c7f979f1f7a95431d8ec689c5334d2370.wav"
+    },
+    "xǐ": {
+      "text": "洗",
+      "file": "86d9e9ddbf824f8d3834ada42700b86bea9fcdcb4b89754c792bf41433e0b726.wav"
     },
     "fú": {
       "text": "服",
@@ -836,13 +852,29 @@
       "text": "过",
       "file": "4e6e37b5c85b7c629c51882f667029f44e3d2463ca04e4383728a508179b20da.wav"
     },
+    "qǐ": {
+      "text": "起",
+      "file": "3096775f8bcd14378ec1dcbe97a0037a7e253c535d2a73d434e8cd9c824b7ccb.wav"
+    },
     "biān": {
       "text": "边",
       "file": "582bc44095201f126f7779d5dda9820895fefb940382d6104395920abc209c8a.wav"
     },
+    "dòu": {
+      "text": "豆",
+      "file": "72a4bd63835c5f3e881d9432c3a31df7b876af27ffbdf5fb5ddaf47853a4ede8.wav"
+    },
     "pá": {
       "text": "爬",
       "file": "650319fbfde7424276768738d606680cfa50cefc1dcc28cf5829f6b02b2114c2.wav"
+    },
+    "xiě": {
+      "text": "写",
+      "file": "ee51d472ccd23ead1363469e88228e10d15bb6cded9e4e81b9144e524f4db9d6.wav"
+    },
+    "wú": {
+      "text": "无",
+      "file": "070b6641d3996019afa7786303d708445f41840264177f69b18b8aa7403635fa.wav"
     },
     "diàn": {
       "text": "电",
