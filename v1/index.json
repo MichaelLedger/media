@@ -1783,6 +1783,50 @@
     "tōng": {
       "text": "通",
       "file": "a3ca9b758841408bce99333ff060c3a622750923228e73fa036286f7f9e7c93b.wav"
+    },
+    "shùn": {
+      "text": "顺",
+      "file": "8a35b6379bda97628fa3a6a81a7b7c00c25c444ed5e837309c2e7787ae952a70.wav"
+    },
+    "mǎi": {
+      "text": "买",
+      "file": "4994bc0455c6c3d8eb07c08d8b69f46006ab446c0927b961c0d0906d8e697df0.wav"
+    },
+    "cāi": {
+      "text": "猜",
+      "file": "e3a061db731f24908bf0721a6a81cbc8965cedf1e59826c4f5df952008040821.wav"
+    },
+    "kǎ": {
+      "text": "卡",
+      "file": "3e1615316e3a0d8858f28e86066ea87bfffeb623f8dc9703d09bac7a2eb22695.wav"
+    },
+    "tiē": {
+      "text": "贴",
+      "file": "139331aa72f36fe2cbbb39b45059c3b96d82fb98b3743cd851b25da4742df0ff.wav"
+    },
+    "zēng": {
+      "text": "增",
+      "file": "17291c22ad4b968e79a390daaf03d2f2caec65e70e2579127c16e3045955148e.wav"
+    },
+    "zhān": {
+      "text": "沾",
+      "file": "472767caa17919bd561e90649d58b4defa923fe5ce5781f3ae5c384429448e35.wav"
+    },
+    "piān": {
+      "text": "翩",
+      "file": "41c28b681b37c618598d3cc383f342ec608743f65490414d86e46f1306d8da02.wav"
+    },
+    "fàn": {
+      "text": "泛",
+      "file": "77881393faceca721bb2dd68f573ef8fed87d95f88964069fe72914a14bc37a1.wav"
+    },
+    "ruì": {
+      "text": "瑞",
+      "file": "54c725e7284d428d69e53384b5cbd9d979ed8aa3fd6d81a18624de90a2ec9059.wav"
+    },
+    "chái": {
+      "text": "柴",
+      "file": "4c34ce3998187e081af77b5897560ddd8d37224d23d495404e9bf2604c69462f.wav"
     }
   }
 }
