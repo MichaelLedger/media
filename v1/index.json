@@ -684,6 +684,14 @@
       "text": "什",
       "file": "3aa1e3ecf2030ed5700599e372ba56b7032f967b82c1273aabb8ec1ee97a4820.wav"
     },
+    "yán": {
+      "text": "言",
+      "file": "fb916db93db6f6c891358109f85c9dc63e6188f6d60659c6471aaad6db907dce.wav"
+    },
+    "qíng": {
+      "text": "晴",
+      "file": "b15016b6cc2e12ddb8041a1dccc93e640db3f9611c600f32db9f6a514ef83ea8.wav"
+    },
     "qǐng": {
       "text": "请",
       "file": "c7af749aae761977ef427c75af7a43cc7c38eda9406e908b20281e1c0e008f44.wav"
@@ -700,6 +708,10 @@
       "text": "要",
       "file": "41a3a625f48a916224aa99c6fc4853407b275abfea94adcd54c3ac0971401b19.wav"
     },
+    "dòng": {
+      "text": "动",
+      "file": "5152412096b113efea75ca49e4e0db27a6b80b3ccb9cf937ea280861b697b406.wav"
+    },
     "chū": {
       "text": "出",
       "file": "30184626098e20c4f8c93e821f5fa1ea214799ef340c8b782b92f0eb2041234e.wav"
@@ -708,6 +720,10 @@
       "text": "回",
       "file": "6fb46fa05734ba5ef1d0a0ac475e170a11af97e732afeb14b34369539aa3ed83.wav"
     },
+    "hěn": {
+      "text": "很",
+      "file": "08362bfe96502502a7fda58e9d0d5fcc3ac29b60388eddf521b8e946b6e4b5c6.wav"
+    },
     "kuài": {
       "text": "快",
       "file": "580f6cb93226b304ced1fac73bb6b8d1423f47428cce06b1583fb2733c146a19.wav"
@@ -715,6 +731,14 @@
     "lè": {
       "text": "乐",
       "file": "e3e9a352e4779a31aa6b45b0ef9555363ce86c1932d8b902a18cdf13e726a735.wav"
+    },
+    "kū": {
+      "text": "哭",
+      "file": "191fda4958e64b0f4396886218e55c60e7c2278ed0636d729fa91db23a4bf0ad.wav"
+    },
+    "ài": {
+      "text": "爱",
+      "file": "06fa34cb0a1748d38fe951feafbc816dca8a58478791c7e5305e124eb7840a45.wav"
     },
     "jiù": {
       "text": "旧",
