@@ -1,0 +1,198 @@
+{
+  "readings": [
+    {
+      "text": "敕勒歌",
+      "pinyin": [
+        "chi4",
+        "le4",
+        "ge1"
+      ]
+    },
+    {
+      "text": "北朝北朝民歌",
+      "pinyin": [
+        "bei3",
+        "chao2",
+        "bei3",
+        "chao2",
+        "min2",
+        "ge1"
+      ]
+    },
+    {
+      "text": "敕勒川阴山下",
+      "pinyin": [
+        "chi4",
+        "le4",
+        "chuan1",
+        "yin1",
+        "shan1",
+        "xia4"
+      ]
+    },
+    {
+      "text": "天似穹庐笼盖四野",
+      "pinyin": [
+        "tian1",
+        "si4",
+        "qiong2",
+        "lu2",
+        "long2",
+        "gai4",
+        "si4",
+        "ye3"
+      ]
+    },
+    {
+      "text": "天苍苍野茫茫",
+      "pinyin": [
+        "tian1",
+        "cang1",
+        "cang1",
+        "ye3",
+        "mang2",
+        "mang2"
+      ]
+    },
+    {
+      "text": "风吹草低见牛羊",
+      "pinyin": [
+        "feng1",
+        "chui1",
+        "cao3",
+        "di1",
+        "xian4",
+        "niu2",
+        "yang2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-2b40a0cc100d.wav",
+        "sha256": "2b40a0cc100d40f6a5b428e3148780e5ba144bab25cc6a764f482f219f05ed64",
+        "starts": [
+          0.22,
+          0.84,
+          1.42,
+          2.74,
+          3.22,
+          4.36,
+          4.88,
+          5.84,
+          6.5,
+          7.72,
+          8.32,
+          8.92,
+          10.28,
+          11.0,
+          11.78,
+          13.06,
+          13.86,
+          14.6,
+          15.34,
+          16.96,
+          17.78,
+          18.7,
+          19.4,
+          21.12,
+          21.86,
+          22.56,
+          24.04,
+          25.0,
+          25.86,
+          27.58,
+          28.58,
+          29.34,
+          30.26,
+          31.4,
+          32.56,
+          33.98
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-a04657d9a23f.wav",
+        "sha256": "a04657d9a23f34202ad18b82e4a6b5bcbb6c127dabd5afaff6ba91b1b6b437f1",
+        "text": "阴山脚下的草原辽阔无边，天空像一顶巨大的毡帐罩住四方。风吹弯高草，原来隐藏在草丛中的牛羊便一群群显出来。",
+        "starts": [
+          1.48,
+          1.76,
+          2.02,
+          2.2,
+          2.36,
+          2.5,
+          2.72,
+          2.94,
+          3.22,
+          3.36,
+          3.56,
+          4.08,
+          4.28,
+          4.5,
+          4.68,
+          4.8,
+          5.0,
+          5.16,
+          5.32,
+          5.44,
+          5.66,
+          6.04,
+          6.26,
+          6.46,
+          6.66,
+          7.38,
+          7.58,
+          7.72,
+          7.92,
+          8.16,
+          8.7,
+          8.84,
+          8.98,
+          9.14,
+          9.36,
+          9.52,
+          9.72,
+          9.88,
+          10.0,
+          10.1,
+          10.28,
+          10.56,
+          10.7,
+          10.84,
+          11.0,
+          11.2,
+          11.36,
+          11.52
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-eb31ac493ea3.wav",
+        "sha256": "eb31ac493ea32d8648b0801054fc17ade139569ae69d27e80bcb29da453241e4",
+        "text": "《敕勒歌》是一首流传于北朝的民歌，作者姓名没有确定的记载。歌中把辽阔天空比作游牧生活里熟悉的毡帐，留下了草原人民眼中的家乡。"
+      }
+    }
+  },
+  "note": {
+    "text": "阴山脚下的草原辽阔无边，天空像一顶巨大的毡帐罩住四方。风吹弯高草，原来隐藏在草丛中的牛羊便一群群显出来。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_010.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/29027e6b-ef78-489c-9c8a-e64800851364.pkg/pdf.pdf#page=64",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_010.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "北朝民歌",
+    "text": "《敕勒歌》是一首流传于北朝的民歌，作者姓名没有确定的记载。歌中把辽阔天空比作游牧生活里熟悉的毡帐，留下了草原人民眼中的家乡。",
+    "sourceName": "香港教育局",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_010.pdf"
+  }
+}
