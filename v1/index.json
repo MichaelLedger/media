@@ -567,6 +567,102 @@
     "rù": {
       "text": "入",
       "file": "748242212f7f8cbefd06ab71fb5cee3321fc02e2867abf7ffcbbb63cf921ae9d.wav"
+    },
+    "qǐng": {
+      "text": "请",
+      "file": "c7af749aae761977ef427c75af7a43cc7c38eda9406e908b20281e1c0e008f44.wav"
+    },
+    "shēng": {
+      "text": "生",
+      "file": "5328dc75341d020cb9dce1ac91eba3861ceaad245382b685a53521ff4fdd6397.wav"
+    },
+    "fēn": {
+      "text": "分",
+      "file": "fe226386de34c5ce86ed154cd78af4dbc4278be4e4273a9fb6d73a472470dc16.wav"
+    },
+    "yào": {
+      "text": "要",
+      "file": "41a3a625f48a916224aa99c6fc4853407b275abfea94adcd54c3ac0971401b19.wav"
+    },
+    "chū": {
+      "text": "出",
+      "file": "30184626098e20c4f8c93e821f5fa1ea214799ef340c8b782b92f0eb2041234e.wav"
+    },
+    "huí": {
+      "text": "回",
+      "file": "6fb46fa05734ba5ef1d0a0ac475e170a11af97e732afeb14b34369539aa3ed83.wav"
+    },
+    "kuài": {
+      "text": "快",
+      "file": "580f6cb93226b304ced1fac73bb6b8d1423f47428cce06b1583fb2733c146a19.wav"
+    },
+    "lè": {
+      "text": "乐",
+      "file": "e3e9a352e4779a31aa6b45b0ef9555363ce86c1932d8b902a18cdf13e726a735.wav"
+    },
+    "jiù": {
+      "text": "旧",
+      "file": "dbb868f54ad296e673a498eb30d9179bef38ee8e5cc36e37a1123f08f9c68fcc.wav"
+    },
+    "jiān": {
+      "text": "尖",
+      "file": "9f2504c2b53a94d3a35eb41443a984a8465272704f0ac08bef4fbdd411ee6a56.wav"
+    },
+    "xiān": {
+      "text": "先",
+      "file": "8364366cf7b3a2d8a2bb4cf40e4d1de7913e694e18949a9e4727e7908aa10c15.wav"
+    },
+    "bèi": {
+      "text": "背",
+      "file": "06af0c2927f9139199343fa58fdb1fd2c5a27d7df4be38e307cc161dd7666103.wav"
+    },
+    "yùn": {
+      "text": "运",
+      "file": "bdcf9401893b3b0a3a34ad4ad601e7d7dc78713a7065b4fef98a2bd1187d7878.wav"
+    },
+    "máng": {
+      "text": "忙",
+      "file": "5bb047638f5d2afde67f58c97271ba8b71f27a91e67b07bac54b305380251598.wav"
+    },
+    "zhe": {
+      "text": "着",
+      "file": "a3b90d2e301bddf21a68e5cfbb4f73fd74d7e43dff85c00bac834c9cd280c760.wav"
+    },
+    "jí": {
+      "text": "急",
+      "file": "7872af5fd04837a300f437d76f9a6e5099d15163f60af27991c8e021c0d9095c.wav"
+    },
+    "zhí": {
+      "text": "直",
+      "file": "3317124cc252b59844e7abf6937320d2879b265f53e969d3fdb8d26801ad8850.wav"
+    },
+    "tái": {
+      "text": "台",
+      "file": "db8acb0478855976732e1be7d79bc99c7f979f1f7a95431d8ec689c5334d2370.wav"
+    },
+    "fú": {
+      "text": "服",
+      "file": "af42a7814a8f239ae7a9d21eba440103f57629a3229762d9fe686aa4b19b038e.wav"
+    },
+    "jì": {
+      "text": "记",
+      "file": "ffd054571094ccfd4d7e03588ab84adf7ba3b834dc121763e00cbec3d2ffb7fa.wav"
+    },
+    "shī": {
+      "text": "诗",
+      "file": "6897e881b60568bb738a8d11fd78c34fc449c7ff874c1a5979d91acbed697b07.wav"
+    },
+    "dié": {
+      "text": "蝶",
+      "file": "73684082755fae9dea28f08eff1a605ab2028b0286c01d88498f88f28f036318.wav"
+    },
+    "lóu": {
+      "text": "楼",
+      "file": "b60c90267bd26a227872dc7c634da13e6a3e45617a4a8ddb78ff6f4b0dc84db4.wav"
+    },
+    "pán": {
+      "text": "盘",
+      "file": "69469fe4d619bf314c9d87b93c78e4bc07d8ae760d95c017b0affd35e8c25620.wav"
     }
   }
 }
