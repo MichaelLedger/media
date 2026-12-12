@@ -1064,6 +1064,10 @@
       "text": "最",
       "file": "ff2bcaaf9a3e11f4882d9ccc31c334e101529013206fc2bde14cf2d084f7facf.wav"
     },
+    "yuán": {
+      "text": "园",
+      "file": "2177e30a338cdf506c8d6b1b161b74349c40166ee661e3022bfbfebf24247b53.wav"
+    },
     "yīn": {
       "text": "因",
       "file": "9bd7f8f38922c3b2f701f520d2991dd0c9b4882d93de5abeb26fcb24566c98e5.wav"
@@ -1071,6 +1075,10 @@
     "wèi": {
       "text": "为",
       "file": "18ad79c4071d00197607524667d390c60ab52d17e61a81b3e3780109a3383372.wav"
+    },
+    "liǎn": {
+      "text": "脸",
+      "file": "bd00a7f2451bfb340678e68c2a36604f78b7f62fcda10037b102055654587dce.wav"
     },
     "kě": {
       "text": "可",
@@ -1092,6 +1100,10 @@
       "text": "点",
       "file": "8f695caab45ebbe66e391b8f747cb7cd8eb2a12e589085f5093f53daa8a1b5f9.wav"
     },
+    "shā": {
+      "text": "沙",
+      "file": "eaf869a6a27f1d6504f102944990549dbcff641564508a123cdf9487f3330e0a.wav"
+    },
     "hǎi": {
       "text": "海",
       "file": "90822689cde24e326a44debd747e57c9f8ef7f946723998751a5b25ba7764383.wav"
@@ -1104,6 +1116,10 @@
       "text": "军",
       "file": "933578a548ac1fc8e62dda46d229af55c0e13954acdc66bb96592dabe90dd2ab.wav"
     },
+    "xiǎng": {
+      "text": "想",
+      "file": "83efe91568eecc5e1e8aa38f1f2872246d18f8eb22c24eb3c65f816a45801b2a.wav"
+    },
     "zhè": {
       "text": "这",
       "file": "a018fa0f744f9c6dd116a176ffe4d2da5739435a1ac31deff03e384bd61cd805.wav"
@@ -1111,6 +1127,10 @@
     "nán": {
       "text": "男",
       "file": "601293125bc1abfd65582f8a5c93f8d8de61b2c5648e8bbef9122e9e3dd0bdaf.wav"
+    },
+    "xiā": {
+      "text": "虾",
+      "file": "c2f988a69fc2cb85637d18261135b41a2001d511d498cd10e53fbc70ecf2266c.wav"
     },
     "chuī": {
       "text": "吹",
@@ -1139,6 +1159,10 @@
     "gěi": {
       "text": "给",
       "file": "3e1099d869874c9877a10d0ae875ce4a1394463766d53769e4faf4e097949927.wav"
+    },
+    "huó": {
+      "text": "活",
+      "file": "4aa46b585a43897fcfe02d2c7c068e632d564bfe4b05e2c670b9842baf66d448.wav"
     },
     "liàn": {
       "text": "练",
