@@ -1,0 +1,191 @@
+{
+  "readings": [
+    {
+      "text": "登幽州台歌",
+      "pinyin": [
+        "deng1",
+        "you1",
+        "zhou1",
+        "tai2",
+        "ge1"
+      ]
+    },
+    {
+      "text": "唐陈子昂",
+      "pinyin": [
+        "tang2",
+        "chen2",
+        "zi3",
+        "ang2"
+      ]
+    },
+    {
+      "text": "前不见古人",
+      "pinyin": [
+        "qian2",
+        "bu2",
+        "jian4",
+        "gu3",
+        "ren2"
+      ]
+    },
+    {
+      "text": "后不见来者",
+      "pinyin": [
+        "hou4",
+        "bu2",
+        "jian4",
+        "lai2",
+        "zhe3"
+      ]
+    },
+    {
+      "text": "念天地之悠悠",
+      "pinyin": [
+        "nian4",
+        "tian1",
+        "de5",
+        "zhi1",
+        "you1",
+        "you1"
+      ]
+    },
+    {
+      "text": "独怆然而涕下",
+      "pinyin": [
+        "du2",
+        "chuang4",
+        "ran2",
+        "er2",
+        "ti4",
+        "xia4"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-849e9b8bb110.wav",
+        "sha256": "849e9b8bb1105c644cfda185a780530942419e701b8a093d41ae626052735fb1",
+        "starts": [
+          0.02,
+          0.26,
+          0.46,
+          0.66,
+          0.96,
+          2.16,
+          3.26,
+          3.6,
+          3.84,
+          5.24,
+          5.52,
+          5.68,
+          5.98,
+          6.2,
+          7.12,
+          7.34,
+          7.52,
+          7.74,
+          8.04,
+          9.16,
+          9.46,
+          9.74,
+          9.98,
+          10.16,
+          10.42,
+          11.46,
+          11.74,
+          12.04,
+          12.6,
+          12.96,
+          13.3
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-b843eefab1bc.wav",
+        "sha256": "b843eefab1bc1489a4ab5128e718f19b1c4426ddb3a18f7cdf57c0e89b5aad2d",
+        "text": "诗人登台远望，想着古代礼遇贤才的人已经远去，后来的贤者也还见不到。天地如此辽阔长久，自己独立其间，不由得伤心流泪。",
+        "starts": [
+          0.82,
+          1.0,
+          1.22,
+          1.46,
+          1.7,
+          1.96,
+          2.78,
+          2.98,
+          3.16,
+          3.34,
+          3.52,
+          3.68,
+          3.9,
+          4.16,
+          4.38,
+          4.48,
+          4.66,
+          4.82,
+          5.06,
+          5.34,
+          6.28,
+          6.44,
+          6.6,
+          6.76,
+          7.02,
+          7.2,
+          7.34,
+          7.54,
+          7.72,
+          7.86,
+          8.68,
+          8.9,
+          9.04,
+          9.28,
+          9.4,
+          9.62,
+          9.78,
+          10.06,
+          10.72,
+          10.84,
+          10.98,
+          11.12,
+          11.3,
+          11.46,
+          12.08,
+          12.22,
+          12.38,
+          12.5,
+          12.72,
+          12.88,
+          13.1
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-e1a43b85f7ff.wav",
+        "sha256": "e1a43b85f7ff587a1cb6c1e61291a0ad81d2f987f8a4cd60c476d5246c1757d2",
+        "text": "陈子昂字伯玉，是唐代诗人。他在幽州登台远望，把眼前的一人一台放进漫长的历史和辽阔的天地中，写出了求知音而不得的孤独。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人登台远望，想着古代礼遇贤才的人已经远去，后来的贤者也还见不到。天地如此辽阔长久，自己独立其间，不由得伤心流泪。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P015.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v1.ykt.cbern.com.cn/65/document/206240c75072408bb343d0c403696efa/pdf.pdf#page=130",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P015.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "陈子昂",
+    "text": "陈子昂字伯玉，是唐代诗人。他在幽州登台远望，把眼前的一人一台放进漫长的历史和辽阔的天地中，写出了求知音而不得的孤独。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=31322"
+  }
+}
