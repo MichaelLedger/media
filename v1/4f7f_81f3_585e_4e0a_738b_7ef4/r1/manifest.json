@@ -1,0 +1,224 @@
+{
+  "readings": [
+    {
+      "text": "使至塞上",
+      "pinyin": [
+        "shi3",
+        "zhi4",
+        "sai4",
+        "shang4"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "单车欲问边属国过居延",
+      "pinyin": [
+        "dan1",
+        "che1",
+        "yu4",
+        "wen4",
+        "bian1",
+        "shu3",
+        "guo2",
+        "guo4",
+        "ju1",
+        "yan2"
+      ]
+    },
+    {
+      "text": "征蓬出汉塞归雁入胡天",
+      "pinyin": [
+        "zheng1",
+        "peng2",
+        "chu1",
+        "han4",
+        "sai4",
+        "gui1",
+        "yan4",
+        "ru4",
+        "hu2",
+        "tian1"
+      ]
+    },
+    {
+      "text": "大漠孤烟直长河落日圆",
+      "pinyin": [
+        "da4",
+        "mo4",
+        "gu1",
+        "yan1",
+        "zhi2",
+        "zhang3",
+        "he2",
+        "luo4",
+        "ri4",
+        "yuan2"
+      ]
+    },
+    {
+      "text": "萧关逢候骑都护在燕然",
+      "pinyin": [
+        "xiao1",
+        "guan1",
+        "feng2",
+        "hou4",
+        "qi2",
+        "dou1",
+        "hu4",
+        "zai4",
+        "yan1",
+        "ran2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-5e3186a325a6.wav",
+        "sha256": "5e3186a325a6176cd4c858feb10ccb003900991c0fd2b867771bf7b7f3cb5994",
+        "starts": [
+          0.24,
+          0.56,
+          0.84,
+          1.12,
+          1.88,
+          2.42,
+          2.8,
+          3.8,
+          4.22,
+          4.58,
+          4.86,
+          5.18,
+          6.26,
+          6.6,
+          7.1,
+          7.48,
+          7.8,
+          8.94,
+          9.26,
+          9.66,
+          9.86,
+          10.22,
+          10.96,
+          11.38,
+          11.98,
+          12.34,
+          12.72,
+          14.24,
+          14.5,
+          14.86,
+          15.08,
+          15.4,
+          16.26,
+          16.76,
+          17.28,
+          17.6,
+          17.9,
+          19.4,
+          19.72,
+          20.1,
+          20.34,
+          20.72,
+          21.56,
+          21.88,
+          22.38,
+          22.74,
+          23.12
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-75fdcd0a03c7.wav",
+        "sha256": "75fdcd0a03c7ffb3ee5f5b9bfaaadd68413df2abe218524f175d8501d7cfdd80",
+        "text": "诗人轻车出使边塞，沿途见到蓬草、归雁和无边的大漠。沙漠里一道烟柱直上天空，落日贴近长河，边地的辽阔一下子展现在眼前。",
+        "starts": [
+          1.56,
+          1.68,
+          1.94,
+          2.22,
+          2.5,
+          2.72,
+          2.9,
+          3.18,
+          3.78,
+          3.98,
+          4.18,
+          4.36,
+          4.54,
+          4.84,
+          5.46,
+          5.7,
+          6.18,
+          6.38,
+          6.58,
+          6.74,
+          6.88,
+          7.1,
+          8.02,
+          8.2,
+          8.36,
+          8.5,
+          8.64,
+          8.82,
+          9.08,
+          9.34,
+          9.52,
+          9.72,
+          9.96,
+          10.56,
+          10.76,
+          10.98,
+          11.14,
+          11.3,
+          11.6,
+          12.08,
+          12.28,
+          12.4,
+          12.5,
+          12.76,
+          12.96,
+          13.12,
+          13.32,
+          13.4,
+          13.6,
+          13.76,
+          13.9,
+          14.1
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-507abd054fac.wav",
+        "sha256": "507abd054fac86fff5fafa7a92097515701082094f071a87afea9587b5204632",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人轻车出使边塞，沿途见到蓬草、归雁和无边的大漠。沙漠里一道烟柱直上天空，落日贴近长河，边地的辽阔一下子展现在眼前。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=41",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/d991fb92-f1f5-4b63-9489-48936afd041f.pkg/pdf.pdf#page=99",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=41"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
