@@ -572,6 +572,10 @@
       "text": "会",
       "file": "f394b0f2b11d30ddf88844181137013cc5f488b1cf351a7d458686cad1d86631.wav"
     },
+    "de": {
+      "text": "的",
+      "file": "959a45d44e6fcf58361ed004681556fe50129f2109e817dec098c00c9e5d2578.wav"
+    },
     "liǎng": {
       "text": "两",
       "file": "1be2a8902b29160271f662d4e72a0a5d4f6a24b7600ee70009ffa57fec480220.wav"
@@ -580,21 +584,45 @@
       "text": "在",
       "file": "a7d48f859f2532eff3c393770d9a799ab00462e3cb2300abdef17cd7f0d4e9fb.wav"
     },
+    "lǐ": {
+      "text": "里",
+      "file": "403cdbaa92cb8b297ba7fdb197103fcee600f539e4e96b0d8d1c47330683b267.wav"
+    },
     "jiàn": {
       "text": "见",
       "file": "d59fc77e9e092e73407d778b0967867ae74bc198a0ea9ea36c5a50539ee42c1d.wav"
+    },
+    "shǎn": {
+      "text": "闪",
+      "file": "64016c121b471501d8ed0b6337439ae52132290794196ef5ccccf200283e8c9b.wav"
     },
     "wū": {
       "text": "乌",
       "file": "ad9c95c2046a59aa6a3366e9b4436fafcf1da9286ab60960bf82bf2e87c163d0.wav"
     },
+    "yā": {
+      "text": "鸦",
+      "file": "b5c61cc15dd57183071805ff783dcd8c738733414e04564c5b9180e82dda9c8e.wav"
+    },
+    "chù": {
+      "text": "处",
+      "file": "2a109eacc84b77e601c27eb1f1c1bf9f8f695b50066ef87097472086b1d49db1.wav"
+    },
     "zhǎo": {
       "text": "找",
       "file": "a829920830657e7254c4084392fd5acebdaeb978465bac818fbb675570db0e29.wav"
     },
+    "páng": {
+      "text": "旁",
+      "file": "9ba84ebf5d5d847d36a80a16fa6f758a104fb90e643a58d410227fa0b94f00bb.wav"
+    },
     "fǎ": {
       "text": "法",
       "file": "772573c03e1b783de7419229c7b8e6af2e31d08befe28c97d455e1c3521a9dcb.wav"
+    },
+    "fàng": {
+      "text": "放",
+      "file": "b72604b71210f80109336d12a2690c46a0b55bb30e08a430363e778898402789.wav"
     },
     "jìn": {
       "text": "进",
@@ -604,6 +632,10 @@
       "text": "高",
       "file": "d862ae0d86a987140071e3958bb5f7829f87fa0a7386e68dd1935f33a083765c.wav"
     },
+    "zuó": {
+      "text": "昨",
+      "file": "5ba6a8e2c5aa795e2d6f95c1b8ba4c2a05d890f16083e694c2f025a2bc063be8.wav"
+    },
     "jīn": {
       "text": "今",
       "file": "bd80c13e12bd63bae2069e11ff364329befe86c94199fd7232d73f11f4dc7ebb.wav"
@@ -611,6 +643,10 @@
     "nián": {
       "text": "年",
       "file": "158645d59e5ad8d053bf8772b951c2b393b0af12232ec2dba47fcbdbd203c22a.wav"
+    },
+    "bǐ": {
+      "text": "比",
+      "file": "f6dd011a9271da0929c92ea4361638d33dbbe10d75d73e160af50dd0a2f834b7.wav"
     },
     "wěi": {
       "text": "尾",
@@ -643,6 +679,10 @@
     "rù": {
       "text": "入",
       "file": "748242212f7f8cbefd06ab71fb5cee3321fc02e2867abf7ffcbbb63cf921ae9d.wav"
+    },
+    "shén": {
+      "text": "什",
+      "file": "3aa1e3ecf2030ed5700599e372ba56b7032f967b82c1273aabb8ec1ee97a4820.wav"
     },
     "qǐng": {
       "text": "请",
@@ -2215,6 +2255,14 @@
     "móu": {
       "text": "侔",
       "file": "cfc69003f7c3ce1668a1682ff12c1e1a4f032aa383292039bc99a361c6626f4e.wav"
+    },
+    "gěng": {
+      "text": "哽",
+      "file": "2b744337a2c5b534f40a0192a36f2683d02e8e0a07f916cfb289c48acb26738e.wav"
+    },
+    "shá": {
+      "text": "啥",
+      "file": "a1e9266ad5a82bdc9830a86d0d9c4501d892c5678dbe5de579b0d17efd3b4807.wav"
     }
   }
 }
