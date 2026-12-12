@@ -1236,9 +1236,21 @@
       "text": "浪",
       "file": "d6ee27bf4812f51527985e317c72ff2fcb0b6ef6bad8fd04802156258a171ab1.wav"
     },
+    "dēng": {
+      "text": "灯",
+      "file": "6a4a6a04eab1059ab83ecab3a07265b1249002a4af6d89a094a2d123e8978307.wav"
+    },
+    "láo": {
+      "text": "劳",
+      "file": "55797481c827fde4465c469784c85b90cce5e0530a91a8cf00af5a74ecefb1ca.wav"
+    },
     "yóu": {
       "text": "尤",
       "file": "e5df3958b7a02c37de94a393afa81010fe99808bed65d762c70f8bfdc249767c.wav"
+    },
+    "qū": {
+      "text": "区",
+      "file": "9a6fb1c23c64580d3ae70ccb3b57014f8cfa3282c33a8887fa9c4255cb9c8a11.wav"
     },
     "jiǎ": {
       "text": "甲",
@@ -1247,6 +1259,10 @@
     "jīng": {
       "text": "经",
       "file": "970f0ca61cf3b24ae36ae92c028451281bdcc55f88d3bccb2b61dea41ca9a2b8.wav"
+    },
+    "rú": {
+      "text": "如",
+      "file": "0d279b2f3988a3a7cd80b70568c85c2df70d98fff2aee034b0cc6fe5e1a338b2.wav"
     },
     "liú": {
       "text": "刘",
@@ -1272,6 +1288,10 @@
       "text": "伸",
       "file": "3b735269929538027c3f3d4b58c03ccb653b2f3a4904bb23760f5d2372b634e9.wav"
     },
+    "yuàn": {
+      "text": "院",
+      "file": "96adff7a0e889389eeb4b16ee844ca33ae7ee3425b6d42968703f90982123f04.wav"
+    },
     "chú": {
       "text": "除",
       "file": "869a72bb4b4b0be087cb12759ad419c142a488eefcf15739b5d5e34ef1cb06b2.wav"
@@ -1287,6 +1307,10 @@
     "bān": {
       "text": "班",
       "file": "141da4764fef70e18865a97a2abdc5830a154c63c4b9f56ccab030b48d3707a9.wav"
+    },
+    "qiàn": {
+      "text": "欠",
+      "file": "5fc0795124d1ea292db7e7da7c07add8bdd08dd30f8bc8453ec36d981421b0ca.wav"
     },
     "tàn": {
       "text": "叹",
