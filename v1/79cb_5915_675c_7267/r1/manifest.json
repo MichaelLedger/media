@@ -1,0 +1,181 @@
+{
+  "readings": [
+    {
+      "text": "秋夕",
+      "pinyin": [
+        "qiu1",
+        "xi1"
+      ]
+    },
+    {
+      "text": "唐杜牧",
+      "pinyin": [
+        "tang2",
+        "du4",
+        "mu4"
+      ]
+    },
+    {
+      "text": "银烛秋光冷画屏",
+      "pinyin": [
+        "yin2",
+        "zhu2",
+        "qiu1",
+        "guang1",
+        "leng3",
+        "hua4",
+        "ping2"
+      ]
+    },
+    {
+      "text": "轻罗小扇扑流萤",
+      "pinyin": [
+        "qing1",
+        "luo2",
+        "xiao3",
+        "shan4",
+        "pu1",
+        "liu2",
+        "ying2"
+      ]
+    },
+    {
+      "text": "天阶夜色凉如水",
+      "pinyin": [
+        "tian1",
+        "jie1",
+        "ye4",
+        "se4",
+        "liang2",
+        "ru2",
+        "shui3"
+      ]
+    },
+    {
+      "text": "卧看牵牛织女星",
+      "pinyin": [
+        "wo4",
+        "kan4",
+        "qian1",
+        "niu2",
+        "zhi1",
+        "nü3",
+        "xing1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-6eb6873394bd.wav",
+        "sha256": "6eb6873394bdf21732e6df1229d16fa073b43008771b14b11864e12e056ebc41",
+        "starts": [
+          0.16,
+          1.42,
+          2.64,
+          3.88,
+          4.36,
+          6.12,
+          6.62,
+          7.1,
+          7.48,
+          8.52,
+          9.16,
+          9.62,
+          11.56,
+          12.04,
+          12.56,
+          13.12,
+          14.16,
+          15.08,
+          15.8,
+          18.26,
+          18.9,
+          19.34,
+          19.9,
+          20.7,
+          21.48,
+          21.98,
+          23.7,
+          24.3,
+          25.28,
+          25.92,
+          27.1,
+          27.82,
+          28.64
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-74c9c00f6e78.wav",
+        "sha256": "74c9c00f6e78bcf3e24acebcfb0a5026bc7211d29bf051bd916bb9ca2e6e10ff",
+        "text": "秋夜里烛光映着画屏，宫中女子用小扇轻扑流萤。夜深，石阶凉得像水，她仍望着天上的牵牛星和织女星。",
+        "starts": [
+          2.48,
+          2.9,
+          3.2,
+          4.04,
+          4.44,
+          4.76,
+          5.02,
+          5.24,
+          5.58,
+          6.72,
+          6.94,
+          7.2,
+          7.56,
+          8.04,
+          8.3,
+          8.66,
+          9.04,
+          9.3,
+          9.5,
+          9.74,
+          10.58,
+          10.86,
+          11.46,
+          11.74,
+          11.9,
+          12.1,
+          12.26,
+          12.56,
+          13.08,
+          13.24,
+          13.42,
+          13.6,
+          13.76,
+          13.96,
+          14.08,
+          14.24,
+          14.38,
+          14.62,
+          14.8,
+          14.96,
+          15.1,
+          15.34
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-78475dd5b08e.wav",
+        "sha256": "78475dd5b08e4c4a6fcc7cf28bea3b1b2edbe17fda4ee71652ab0e0d3a475414",
+        "text": "杜牧字牧之，是晚唐诗人。他喜欢在眼前的风景中寻找历史的痕迹。一段断戟、一支旧曲，都可能使他想到一个时代的兴亡。"
+      }
+    }
+  },
+  "note": {
+    "text": "秋夜里烛光映着画屏，宫中女子用小扇轻扑流萤。夜深，石阶凉得像水，她仍望着天上的牵牛星和织女星。",
+    "source": "https://www.gutenberg.org/cache/epub/52323/pg52323.html",
+    "sourceName": "Project Gutenberg《唐诗三百首》"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "杜牧",
+    "text": "杜牧字牧之，是晚唐诗人。他喜欢在眼前的风景中寻找历史的痕迹。一段断戟、一支旧曲，都可能使他想到一个时代的兴亡。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=21194"
+  }
+}
