@@ -1299,6 +1299,62 @@
     "cài": {
       "text": "菜",
       "file": "b28d97a0fa5082c986f5d3f7072b96b40fd934e67a691e88ad160b8ddeae8402.wav"
+    },
+    "chōu": {
+      "text": "抽",
+      "file": "ce303dd81243160b6f107675cda5c44b93bc2a92151c202573534514d58d07ec.wav"
+    },
+    "guǎi": {
+      "text": "拐",
+      "file": "38cfe01351631fde6a4dd1a924e35c7b6b9457a41a52f529e14386760a7aea1f.wav"
+    },
+    "xiè": {
+      "text": "谢",
+      "file": "f571e8d507375f45a2f0a22eadd3a68972c116804fca86f026861a1a6e89ceb8.wav"
+    },
+    "wēi": {
+      "text": "微",
+      "file": "9701a0ad18db192579193195c460b3cac6a693e002a6493edbb3ed8cf1182d1d.wav"
+    },
+    "tǎ": {
+      "text": "塔",
+      "file": "c90c4bcc6c66c5db294d32c201ec4e3bcaa1b45ee91022fea0d5f17713c82813.wav"
+    },
+    "dù": {
+      "text": "杜",
+      "file": "b8165de3dc60c9c59f648da805d060592c3e5fa8374ae6d0243607f45b0bbab8.wav"
+    },
+    "juān": {
+      "text": "鹃",
+      "file": "7705d45334539328f8826ee64f7736006cf0fb96699b829674246f156b0d2c8e.wav"
+    },
+    "mài": {
+      "text": "迈",
+      "file": "0023417248f0056d9e020fe1b1bf6fb24eef361572cf67353eef85b57eb28774.wav"
+    },
+    "sǎ": {
+      "text": "洒",
+      "file": "c945786ca8112466e5c7cdd223460efbf8928fb629e865b074b56d8970cdb542.wav"
+    },
+    "gāi": {
+      "text": "该",
+      "file": "b133663fcebe470e2488f44ef8f7ef44f163f259a90ac6d50f0679940948f731.wav"
+    },
+    "huán": {
+      "text": "环",
+      "file": "f99907ad3dcba985b263b9940ee96678ae8635a5b8e59d4f2b6e9db47813c254.wav"
+    },
+    "yuē": {
+      "text": "约",
+      "file": "e4417a235a438e4f948097d8eb462fc4f53bab7cec1f094614a8100cd3ff1d94.wav"
+    },
+    "shěng": {
+      "text": "省",
+      "file": "04d6d0e2f9974630a3b652023947222da519eec2d8c838509f35b0804e7e8e32.wav"
+    },
+    "pō": {
+      "text": "坡",
+      "file": "4af064d8a746a91c04fe48fe765f7496c8cdc20884554c722ecca629bd61e2c0.wav"
     }
   }
 }
