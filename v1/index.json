@@ -296,6 +296,10 @@
       "text": "听",
       "file": "21b8cf772174725ce67f135e95bc86ab38c77b6d60c0518c070ca028bc143457.wav"
     },
+    "shuō": {
+      "text": "说",
+      "file": "9bcdc1c02c900d15528fbc29b7079eac7ffd72747bf7168cc4e14beec6ef949a.wav"
+    },
     "hǎo": {
       "text": "好",
       "file": "156b936919bf1d29bc79513befea168ed9e651b1c18831c335274336785b3134.wav"
@@ -336,6 +340,10 @@
       "text": "杰",
       "file": "f5e0bc0a96808ae334bf6ff237272b8885631f8ca5e59d81c0826adcc924ae8c.wav"
     },
+    "hàn": {
+      "text": "汗",
+      "file": "2c40aa2075e378a7851f3805b4ad7eb4e7ca87d6ac5506398a3713dd81844449.wav"
+    },
     "chéng": {
       "text": "成",
       "file": "e2393f5f8c180bcd5942a29afe19d676a3b111bdf666de4b9507e5db05e4ee97.wav"
@@ -343,6 +351,10 @@
     "wù": {
       "text": "戊",
       "file": "2af9fe8f457207d35060f84e2da72f13bfd4de28bb23c88b39b4c4a652f34ecf.wav"
+    },
+    "xū": {
+      "text": "戌",
+      "file": "2860a96e4e0b10646c82d28bcdbd99964a4694215433cd04fb8f73cc4f11cf01.wav"
     },
     "yè": {
       "text": "页",
@@ -384,6 +396,10 @@
       "text": "鸡",
       "file": "416ae05fea5d69b673053f7a87682b1fafea834b5a6731b1b2f94a296c90aeb5.wav"
     },
+    "jù": {
+      "text": "句",
+      "file": "033957b5d84dc119ddfde97defc3bcd19af77ba6a64d9294db0d1bd012239857.wav"
+    },
     "zhǐ": {
       "text": "纸",
       "file": "b3943d4b676b714c38d2609531cbe3ec7801f0ca686be392f73bf962da4897c3.wav"
@@ -419,6 +435,14 @@
     "cóng": {
       "text": "从",
       "file": "401255e129c4872cc4d7bd4e0b85fa6755e50010691340b8fc910c322097a25e.wav"
+    },
+    "zhòng": {
+      "text": "众",
+      "file": "796d5729ac64b03889a5dce67413c5f15788ea9a1ef9fc1aa46906bc6034c886.wav"
+    },
+    "shuāng": {
+      "text": "双",
+      "file": "53ee6b87b994422fe45fe8f211c866d20328f7a0678c41334751239d4cac8a02.wav"
     },
     "pāi": {
       "text": "拍",
