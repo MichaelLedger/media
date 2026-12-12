@@ -1992,6 +1992,18 @@
       "text": "呆",
       "file": "cb6451aa6ce0775fac122d4d550738859a9eb39e550b06fb60003bb90c29278c.wav"
     },
+    "mǒ": {
+      "text": "抹",
+      "file": "55e0fc610630ca822fdcf27316ebbc76116df58b80bae817fbf8516e2bc87412.wav"
+    },
+    "gǒng": {
+      "text": "拱",
+      "file": "d9adb29ecd1425dfa06b1667df2695cf68225a6c868f4984f2235ec80b93c86f.wav"
+    },
+    "jià": {
+      "text": "价",
+      "file": "a3bc42fb22d74c9d3d2a5e11d65e86a957b7499a8d190a3ec48fc32809073f16.wav"
+    },
     "pī": {
       "text": "批",
       "file": "f0e067a02226204740227f805d19fbed71538ad019f0abc158b8110e49faac8a.wav"
@@ -1999,6 +2011,10 @@
     "pò": {
       "text": "破",
       "file": "6b95d0a32276c07bbc4adf2eab56d14e1dd738f3bb4bb495ca648f016282698d.wav"
+    },
+    "xù": {
+      "text": "续",
+      "file": "bd0ecc77f3dfe2db678af56ff354bfb27bd70f3f91f975440400a2bd82a03fd8.wav"
     },
     "ào": {
       "text": "傲",
@@ -2016,6 +2032,10 @@
       "text": "膊",
       "file": "068a18ffe839862b729b3a05e6888e569f1e86a58ffe3af64f80a426e325adb8.wav"
     },
+    "huǎng": {
+      "text": "晃",
+      "file": "75d1d8c4429f65b4d1e4c4dc68766a742de97c55899af6783917149e3d1b4a2d.wav"
+    },
     "dàng": {
       "text": "荡",
       "file": "a83411604a9b9bb77f7e55c5a07bc71346d633c6e9e5ada96629a354fb4f59e8.wav"
@@ -2028,6 +2048,10 @@
       "text": "梯",
       "file": "3af2ffa02ad6aab7146b242dacb8a2890bdbae8a2b69039332e0fb9d35474d57.wav"
     },
+    "kěn": {
+      "text": "肯",
+      "file": "fecd7b264ba7d0ce605062c64da63bca5948f39f3853ed44569c68379230de5f.wav"
+    },
     "nǎo": {
       "text": "脑",
       "file": "8c322349786a1ec287211e336b72ece60fc3cbc60f4773dd390ec63fb2f12e2b.wav"
@@ -2036,6 +2060,10 @@
       "text": "派",
       "file": "3a157be5011a3cfe0e4f698cd2ab3072da13ac261a2ed226844cae8fb1123819.wav"
     },
+    "liè": {
+      "text": "列",
+      "file": "7a776859c1ebb9d595ee5930c04d850ee426e5acd1ab9c145799e9f18104eeda.wav"
+    },
     "diū": {
       "text": "丢",
       "file": "56c145fa3d823954e97b997628e478de50645d7231829a29c8e6aeee3d2f4175.wav"
@@ -2043,6 +2071,10 @@
     "fèi": {
       "text": "费",
       "file": "3b44aa8e6c5c6af822cc7bce69accca8cb681ea3bba5f96628ceee6774cc33ab.wav"
+    },
+    "suàn": {
+      "text": "算",
+      "file": "9d1be7504467246eb45d5d1bface943efc6dc1b1399a4d36d8066b327fc9475a.wav"
     },
     "zhuāng": {
       "text": "桩",
