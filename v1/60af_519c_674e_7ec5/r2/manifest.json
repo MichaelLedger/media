@@ -1,0 +1,168 @@
+{
+  "readings": [
+    {
+      "text": "悯农",
+      "pinyin": [
+        "min3",
+        "nong2"
+      ]
+    },
+    {
+      "text": "唐李绅",
+      "pinyin": [
+        "tang2",
+        "li3",
+        "shen1"
+      ]
+    },
+    {
+      "text": "锄禾日当午",
+      "pinyin": [
+        "chu2",
+        "he2",
+        "ri4",
+        "dang1",
+        "wu3"
+      ]
+    },
+    {
+      "text": "汗滴禾下土",
+      "pinyin": [
+        "han4",
+        "di1",
+        "he2",
+        "xia4",
+        "tu3"
+      ]
+    },
+    {
+      "text": "谁知盘中餐",
+      "pinyin": [
+        "shei2",
+        "zhi1",
+        "pan2",
+        "zhong1",
+        "can1"
+      ]
+    },
+    {
+      "text": "粒粒皆辛苦",
+      "pinyin": [
+        "li4",
+        "li4",
+        "jie1",
+        "xin1",
+        "ku3"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-5722c847591c.wav",
+        "sha256": "5722c847591ceea770ec7c5333c4b9ced7e419341f8fdd4c50fb7292f421437c",
+        "starts": [
+          0.06,
+          0.46,
+          1.76,
+          3.5,
+          4.14,
+          5.82,
+          6.32,
+          6.8,
+          7.32,
+          7.86,
+          9.46,
+          10.08,
+          10.76,
+          11.48,
+          12.08,
+          14.3,
+          15.08,
+          15.96,
+          16.76,
+          17.36,
+          19.46,
+          20.14,
+          21.42,
+          22.66,
+          23.58
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-4f2e21b88bb2.wav",
+        "sha256": "4f2e21b88bb2582dc7b828bf3a02823e80028a6b86a1c6aa05d8460d1d048d0f",
+        "text": "正午太阳火辣辣的，农人还在锄地，汗滴落进禾苗下的泥土。盘子里每一粒粮食，都凝着这样的辛劳。",
+        "starts": [
+          0.16,
+          0.46,
+          0.72,
+          0.98,
+          1.34,
+          1.68,
+          1.92,
+          2.28,
+          2.82,
+          3.12,
+          3.38,
+          3.62,
+          3.86,
+          4.16,
+          4.78,
+          5.18,
+          5.42,
+          5.7,
+          5.94,
+          6.16,
+          6.42,
+          6.62,
+          6.76,
+          7.08,
+          7.62,
+          7.96,
+          8.06,
+          8.32,
+          8.6,
+          8.8,
+          8.98,
+          9.44,
+          9.88,
+          10.1,
+          10.3,
+          10.54,
+          10.66,
+          10.88,
+          11.06,
+          11.38
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-bedb571a7f07.wav",
+        "sha256": "bedb571a7f0738f5880711dc8f1772f806c80599e88a180b496ffe5f0e11067e",
+        "text": "李绅是唐代诗人。他的《悯农》让读者从每日的饭菜想到田里的劳动。诗句虽然短，正午烈日下劳作的情景却让人很难忘记。"
+      }
+    }
+  },
+  "note": {
+    "text": "正午太阳火辣辣的，农人还在锄地，汗滴落进禾苗下的泥土。盘子里每一粒粮食，都凝着这样的辛劳。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_056.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/88a79e29-1548-4f2c-ba35-9b31ab6fcdaf.pkg/pdf.pdf#page=56",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_056.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李绅",
+    "text": "李绅是唐代诗人。他的《悯农》让读者从每日的饭菜想到田里的劳动。诗句虽然短，正午烈日下劳作的情景却让人很难忘记。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=92982"
+  }
+}
