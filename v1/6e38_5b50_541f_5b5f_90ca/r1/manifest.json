@@ -1,0 +1,200 @@
+{
+  "readings": [
+    {
+      "text": "游子吟",
+      "pinyin": [
+        "you2",
+        "zi3",
+        "yin2"
+      ]
+    },
+    {
+      "text": "唐孟郊",
+      "pinyin": [
+        "tang2",
+        "meng4",
+        "jiao1"
+      ]
+    },
+    {
+      "text": "慈母手中线游子身上衣",
+      "pinyin": [
+        "ci2",
+        "mu3",
+        "shou3",
+        "zhong1",
+        "xian4",
+        "you2",
+        "zi3",
+        "shen1",
+        "shang4",
+        "yi1"
+      ]
+    },
+    {
+      "text": "临行密密缝意恐迟迟归",
+      "pinyin": [
+        "lin2",
+        "xing2",
+        "mi4",
+        "mi4",
+        "feng2",
+        "yi4",
+        "kong3",
+        "chi2",
+        "chi2",
+        "gui1"
+      ]
+    },
+    {
+      "text": "谁言寸草心报得三春晖",
+      "pinyin": [
+        "shei2",
+        "yan2",
+        "cun4",
+        "cao3",
+        "xin1",
+        "bao4",
+        "de2",
+        "san1",
+        "chun1",
+        "hui1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-cc90f95d18b0.wav",
+        "sha256": "cc90f95d18b09efdfa960740b005e6f604101c2aea365b233dca7fb00ca4bafd",
+        "starts": [
+          0.04,
+          0.46,
+          0.72,
+          1.8,
+          2.74,
+          3.2,
+          4.58,
+          4.82,
+          5.18,
+          5.52,
+          5.94,
+          7.02,
+          7.42,
+          7.72,
+          8.1,
+          8.52,
+          10.2,
+          10.6,
+          11.22,
+          11.72,
+          12.3,
+          13.92,
+          14.44,
+          15.26,
+          15.86,
+          16.4,
+          18.18,
+          18.6,
+          19.28,
+          19.74,
+          20.22,
+          21.62,
+          22.22,
+          23.08,
+          23.68,
+          24.38
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-d6f73e1b5420.wav",
+        "sha256": "d6f73e1b5420fc1520f5efb5b786c6e31f46fc569c62e92621aaac4d211c3c4a",
+        "text": "孩子即将远行，母亲借着手中的针线，把衣服缝得格外细密，担心他很久才回来。小草怎能报答春日阳光？诗人用这个比喻写母爱的深厚。",
+        "starts": [
+          0.06,
+          0.4,
+          0.6,
+          0.76,
+          0.98,
+          1.24,
+          1.84,
+          2.02,
+          2.26,
+          2.4,
+          2.52,
+          2.68,
+          2.8,
+          2.94,
+          3.2,
+          3.62,
+          3.76,
+          3.92,
+          4.06,
+          4.2,
+          4.32,
+          4.46,
+          4.66,
+          4.78,
+          5.24,
+          5.38,
+          5.5,
+          5.66,
+          5.84,
+          5.98,
+          6.14,
+          6.26,
+          6.92,
+          7.16,
+          7.4,
+          7.52,
+          7.68,
+          7.86,
+          8.06,
+          8.2,
+          8.32,
+          8.56,
+          9.44,
+          9.6,
+          9.74,
+          9.96,
+          10.08,
+          10.2,
+          10.34,
+          10.58,
+          10.74,
+          10.92,
+          11.04,
+          11.2,
+          11.44
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-6b6d04e22145.wav",
+        "sha256": "6b6d04e221456cd7917fe9f995bc384cbfd3e5440d660d7120181901f8e787ca",
+        "text": "孟郊字东野，是唐代诗人。他写母子离别时，没有先说大道理，而是写母亲手中的线和孩子身上的衣。密密的针脚里藏着深切的牵挂。"
+      }
+    }
+  },
+  "note": {
+    "text": "孩子即将远行，母亲借着手中的针线，把衣服缝得格外细密，担心他很久才回来。小草怎能报答春日阳光？诗人用这个比喻写母爱的深厚。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS1_12.pdf#page=1",
+    "sourceName": "www.edb.gov.hk"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=10",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS1_12.pdf#page=1"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "孟郊",
+    "text": "孟郊字东野，是唐代诗人。他写母子离别时，没有先说大道理，而是写母亲手中的线和孩子身上的衣。密密的针脚里藏着深切的牵挂。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93952"
+  }
+}
