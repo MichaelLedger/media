@@ -1,0 +1,176 @@
+{
+  "readings": [
+    {
+      "text": "寻隐者不遇",
+      "pinyin": [
+        "xun2",
+        "yin3",
+        "zhe3",
+        "bu2",
+        "yu4"
+      ]
+    },
+    {
+      "text": "唐贾岛",
+      "pinyin": [
+        "tang2",
+        "jia3",
+        "dao3"
+      ]
+    },
+    {
+      "text": "松下问童子",
+      "pinyin": [
+        "song1",
+        "xia4",
+        "wen4",
+        "tong2",
+        "zi3"
+      ]
+    },
+    {
+      "text": "言师采药去",
+      "pinyin": [
+        "yan2",
+        "shi1",
+        "cai3",
+        "yao4",
+        "qu4"
+      ]
+    },
+    {
+      "text": "只在此山中",
+      "pinyin": [
+        "zhi3",
+        "zai4",
+        "ci3",
+        "shan1",
+        "zhong1"
+      ]
+    },
+    {
+      "text": "云深不知处",
+      "pinyin": [
+        "yun2",
+        "shen1",
+        "bu4",
+        "zhi1",
+        "chu4"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-2b16a9e58dcf.wav",
+        "sha256": "2b16a9e58dcff1ecfe10c9da3d4666f7f30dd051f68ee6213bb79263b5a7a64a",
+        "starts": [
+          0.18,
+          0.66,
+          1.22,
+          1.78,
+          2.28,
+          4.08,
+          5.88,
+          6.48,
+          7.7,
+          8.12,
+          8.64,
+          8.96,
+          9.52,
+          10.98,
+          11.48,
+          12.4,
+          12.9,
+          13.42,
+          15.28,
+          15.64,
+          16.14,
+          16.52,
+          16.96,
+          19.06,
+          19.74,
+          21.4,
+          22.06,
+          22.72
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-6a5cbff5ab64.wav",
+        "sha256": "6a5cbff5ab647ef9e1ad9d9e1c2468b30efff3da754dad2cd99b5a12e7254646",
+        "text": "诗人在松树下向孩子打听师父的去处。孩子说师父在山里采药，可山深云密，谁也说不清他究竟在哪里。",
+        "starts": [
+          0.34,
+          0.6,
+          0.88,
+          1.12,
+          1.38,
+          1.64,
+          2.0,
+          2.24,
+          2.52,
+          2.62,
+          2.82,
+          3.06,
+          3.26,
+          3.36,
+          3.5,
+          3.8,
+          4.42,
+          4.64,
+          4.82,
+          5.14,
+          5.32,
+          5.42,
+          5.62,
+          5.78,
+          6.0,
+          6.2,
+          6.76,
+          6.94,
+          7.2,
+          7.38,
+          7.6,
+          8.22,
+          8.4,
+          8.58,
+          8.7,
+          8.82,
+          8.98,
+          9.12,
+          9.3,
+          9.44,
+          9.58,
+          9.82
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-fc4b16df8535.wav",
+        "sha256": "fc4b16df8535b88c2a9e7545cd77ffab7a413bea52c7e987cae8aad3046e5945",
+        "text": "贾岛是唐代诗人，以反复斟酌诗句闻名。读《寻隐者不遇》时，可以数一数，短短几句话里藏着几次没有直接写出来的问答。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人在松树下向孩子打听师父的去处。孩子说师父在山里采药，可山深云密，谁也说不清他究竟在哪里。",
+    "source": "https://www.tup.tsinghua.edu.cn/upload/books/yz/069923-01.pdf#page=9",
+    "sourceName": "www.tup.tsinghua.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://zx.bjfsh.gov.cn/docs/20240705105130135809.pdf#page=9",
+    "explanationSource": "https://www.tup.tsinghua.edu.cn/upload/books/yz/069923-01.pdf#page=9"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "贾岛",
+    "text": "贾岛是唐代诗人，以反复斟酌诗句闻名。读《寻隐者不遇》时，可以数一数，短短几句话里藏着几次没有直接写出来的问答。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=94227"
+  }
+}
