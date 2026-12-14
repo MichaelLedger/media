@@ -1,0 +1,168 @@
+{
+  "readings": [
+    {
+      "text": "苔",
+      "pinyin": [
+        "tai2"
+      ]
+    },
+    {
+      "text": "清袁枚",
+      "pinyin": [
+        "qing1",
+        "yuan2",
+        "mei2"
+      ]
+    },
+    {
+      "text": "白日不到处",
+      "pinyin": [
+        "bai2",
+        "ri4",
+        "bu2",
+        "dao4",
+        "chu4"
+      ]
+    },
+    {
+      "text": "青春恰自来",
+      "pinyin": [
+        "qing1",
+        "chun1",
+        "qia4",
+        "zi4",
+        "lai2"
+      ]
+    },
+    {
+      "text": "苔花如米小",
+      "pinyin": [
+        "tai2",
+        "hua1",
+        "ru2",
+        "mi3",
+        "xiao3"
+      ]
+    },
+    {
+      "text": "也学牡丹开",
+      "pinyin": [
+        "ye3",
+        "xue2",
+        "mu3",
+        "dan1",
+        "kai1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-d5bd5a232f0e.wav",
+        "sha256": "d5bd5a232f0eef30c2dfc6b157f9500aea2f370b7a72daf33d5acb0269f6e117",
+        "starts": [
+          0.04,
+          1.1,
+          2.14,
+          2.9,
+          4.46,
+          4.84,
+          5.18,
+          5.52,
+          5.92,
+          7.0,
+          7.5,
+          8.34,
+          8.98,
+          9.48,
+          10.5,
+          11.14,
+          11.76,
+          12.28,
+          12.84,
+          13.92,
+          14.52,
+          15.4,
+          16.32,
+          17.18
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-d9f0e0497aa6.wav",
+        "sha256": "d9f0e0497aa6a8799bae9328f3b7aa33b45eeebfc7c5ea71833e5a322bf72d3d",
+        "text": "阳光照不到的地方，小小的苔也长出了自己的春意。苔花虽只有米粒那么大，也像牡丹一样认真地开放。",
+        "starts": [
+          0.14,
+          0.44,
+          0.74,
+          1.0,
+          1.12,
+          1.34,
+          1.46,
+          1.82,
+          2.4,
+          2.74,
+          2.92,
+          3.06,
+          3.38,
+          3.58,
+          3.9,
+          4.04,
+          4.22,
+          4.36,
+          4.48,
+          4.62,
+          4.94,
+          5.66,
+          6.06,
+          6.4,
+          6.58,
+          6.7,
+          6.84,
+          7.08,
+          7.28,
+          7.38,
+          7.52,
+          8.18,
+          8.42,
+          8.6,
+          8.82,
+          9.04,
+          9.2,
+          9.46,
+          9.7,
+          9.82,
+          9.94,
+          10.28
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-6876b420e148.wav",
+        "sha256": "6876b420e148cbac76c6c354e5a37ce6d8ed4b9ff3c78e41381133034eb18105",
+        "text": "袁枚是清代诗人，曾居南京随园。他重视诗人自己的感受，在《苔》里，他把目光投向不起眼的小小苔花，写出了它开花时的精神。"
+      }
+    }
+  },
+  "note": {
+    "text": "阳光照不到的地方，小小的苔也长出了自己的春意。苔花虽只有米粒那么大，也像牡丹一样认真地开放。",
+    "source": "https://m.ccdi.gov.cn/content/a8/52/24633.html",
+    "sourceName": "m.ccdi.gov.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.ahhnjjjc.gov.cn/html/2025/lzwh_0430/27919.html",
+    "explanationSource": "https://m.ccdi.gov.cn/content/a8/52/24633.html"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "袁枚",
+    "text": "袁枚是清代诗人，曾居南京随园。他重视诗人自己的感受，在《苔》里，他把目光投向不起眼的小小苔花，写出了它开花时的精神。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=54115"
+  }
+}
