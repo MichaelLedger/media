@@ -1,0 +1,186 @@
+{
+  "readings": [
+    {
+      "text": "陇西行",
+      "pinyin": [
+        "long3",
+        "xi1",
+        "xing2"
+      ]
+    },
+    {
+      "text": "唐陈陶",
+      "pinyin": [
+        "tang2",
+        "chen2",
+        "tao2"
+      ]
+    },
+    {
+      "text": "誓扫匈奴不顾身",
+      "pinyin": [
+        "shi4",
+        "sao3",
+        "xiong1",
+        "nu2",
+        "bu2",
+        "gu4",
+        "shen1"
+      ]
+    },
+    {
+      "text": "五千貂锦丧胡尘",
+      "pinyin": [
+        "wu3",
+        "qian1",
+        "diao1",
+        "jin3",
+        "sang4",
+        "hu2",
+        "chen2"
+      ]
+    },
+    {
+      "text": "可怜无定河边骨",
+      "pinyin": [
+        "ke3",
+        "lian2",
+        "wu2",
+        "ding4",
+        "he2",
+        "bian1",
+        "gu3"
+      ]
+    },
+    {
+      "text": "犹是春闺梦里人",
+      "pinyin": [
+        "you2",
+        "shi4",
+        "chun1",
+        "gui1",
+        "meng4",
+        "li3",
+        "ren2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-d5e4dec377ac.wav",
+        "sha256": "d5e4dec377ac484c99af66f4059a8a21ec4dbaff3402e72c070abed001ac0b40",
+        "starts": [
+          0.1,
+          0.66,
+          1.2,
+          3.3,
+          4.76,
+          5.26,
+          7.84,
+          8.18,
+          8.5,
+          8.84,
+          9.26,
+          9.54,
+          9.96,
+          11.82,
+          12.32,
+          12.78,
+          13.24,
+          13.72,
+          14.2,
+          14.78,
+          17.42,
+          17.82,
+          18.18,
+          18.46,
+          18.82,
+          19.22,
+          19.72,
+          21.18,
+          21.66,
+          21.98,
+          22.46,
+          23.94,
+          25.66,
+          26.38
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-6a6102a8eaad.wav",
+        "sha256": "6a6102a8eaad36a7b602bad86eddeacac934ec4053ca94c8182413ba61896a11",
+        "text": "将士们奋勇作战，许多人埋骨无定河边。家乡的妻子还不知道亲人已经战死，梦里仍盼着与他相见。",
+        "starts": [
+          0.2,
+          0.7,
+          0.84,
+          1.22,
+          1.52,
+          1.86,
+          2.18,
+          3.42,
+          3.64,
+          3.8,
+          3.98,
+          4.28,
+          4.44,
+          4.62,
+          4.86,
+          5.04,
+          6.1,
+          6.34,
+          6.5,
+          6.64,
+          6.82,
+          6.92,
+          7.08,
+          7.22,
+          7.34,
+          7.84,
+          7.98,
+          8.12,
+          8.22,
+          8.38,
+          8.68,
+          9.28,
+          9.42,
+          9.56,
+          9.78,
+          9.98,
+          10.08,
+          10.22,
+          10.38,
+          10.6
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-7c72ff1d6138.wav",
+        "sha256": "7c72ff1d6138f04150184fa0fca8d70c906f0481179e12683ea8cee0ef51cdc6",
+        "text": "陈陶是唐代诗人。《陇西行》把边地上的阵亡将士和家乡亲人的梦并写在一起，让人从两个相隔很远的地方体会战争的悲苦。"
+      }
+    }
+  },
+  "note": {
+    "text": "将士们奋勇作战，许多人埋骨无定河边。家乡的妻子还不知道亲人已经战死，梦里仍盼着与他相见。",
+    "source": "https://qgxb.zzuli.edu.cn/fileZZQGYXYXBSKB/journal/article/zzqgyxyxbskb/2022/4/PDF/20220413.pdf#page=5",
+    "sourceName": "qgxb.zzuli.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.lhlzw.gov.cn/sitesources/nysjwjw/page_pc/xcjd/wh/articlec4e4f80cb6214721b7b3baf14a144abe.html",
+    "explanationSource": "https://qgxb.zzuli.edu.cn/fileZZQGYXYXBSKB/journal/article/zzqgyxyxbskb/2022/4/PDF/20220413.pdf#page=5"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "陈陶",
+    "text": "陈陶是唐代诗人。《陇西行》把边地上的阵亡将士和家乡亲人的梦并写在一起，让人从两个相隔很远的地方体会战争的悲苦。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93627"
+  }
+}
