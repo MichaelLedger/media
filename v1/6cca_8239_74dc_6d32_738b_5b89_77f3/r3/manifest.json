@@ -1,0 +1,194 @@
+{
+  "readings": [
+    {
+      "text": "泊船瓜洲",
+      "pinyin": [
+        "bo2",
+        "chuan2",
+        "gua1",
+        "zhou1"
+      ]
+    },
+    {
+      "text": "宋王安石",
+      "pinyin": [
+        "song4",
+        "wang2",
+        "an1",
+        "shi2"
+      ]
+    },
+    {
+      "text": "京口瓜洲一水间",
+      "pinyin": [
+        "jing1",
+        "kou3",
+        "gua1",
+        "zhou1",
+        "yi4",
+        "shui3",
+        "jian4"
+      ]
+    },
+    {
+      "text": "钟山只隔数重山",
+      "pinyin": [
+        "zhong1",
+        "shan1",
+        "zhi3",
+        "ge2",
+        "shu4",
+        "chong2",
+        "shan1"
+      ]
+    },
+    {
+      "text": "春风又绿江南岸",
+      "pinyin": [
+        "chun1",
+        "feng1",
+        "you4",
+        "lü4",
+        "jiang1",
+        "nan2",
+        "an4"
+      ]
+    },
+    {
+      "text": "明月何时照我还",
+      "pinyin": [
+        "ming2",
+        "yue4",
+        "he2",
+        "shi2",
+        "zhao4",
+        "wo3",
+        "huan2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-dc6159a2329e.wav",
+        "sha256": "dc6159a2329edce338ae99dc3bf65ad7e1b93887e2e5e6e4716d733e2e989b1b",
+        "starts": [
+          0.04,
+          0.56,
+          1.16,
+          1.56,
+          2.78,
+          3.66,
+          4.2,
+          4.66,
+          6.44,
+          6.76,
+          7.04,
+          7.3,
+          7.58,
+          7.86,
+          8.16,
+          9.36,
+          9.84,
+          10.4,
+          10.86,
+          11.44,
+          11.96,
+          12.6,
+          14.22,
+          14.76,
+          15.26,
+          15.72,
+          16.36,
+          17.0,
+          17.66,
+          18.68,
+          19.36,
+          20.18,
+          21.06,
+          22.26,
+          23.0,
+          24.04
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-0a0528233270.wav",
+        "sha256": "0a0528233270989e103a46b5e182984644740ff05ff5b76b9947bd8c1fbd1c30",
+        "text": "诗人隔江望向故乡的方向，中间只隔几重山。春风又把江南吹绿了，他望着明月，盼着有一天能在月光下回家。",
+        "starts": [
+          0.28,
+          0.56,
+          0.8,
+          1.04,
+          1.82,
+          2.04,
+          2.24,
+          2.46,
+          2.66,
+          2.78,
+          3.0,
+          3.76,
+          4.0,
+          4.18,
+          4.36,
+          4.58,
+          4.8,
+          5.08,
+          5.88,
+          6.14,
+          6.3,
+          6.42,
+          6.58,
+          6.74,
+          6.94,
+          7.16,
+          7.38,
+          7.98,
+          8.14,
+          8.3,
+          8.42,
+          8.64,
+          9.26,
+          9.5,
+          9.6,
+          9.74,
+          9.9,
+          10.16,
+          10.3,
+          10.44,
+          10.6,
+          10.8,
+          10.96,
+          11.16
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-94132c6a41f5.wav",
+        "sha256": "94132c6a41f5de55a5824c739bf93bde35a9ddcc7c36cf5d440a620353444646",
+        "text": "王安石字介甫，是北宋政治家和文学家。他也留心细小的自然变化，写过迎寒开放的梅花，还用一个绿字写活了春风中的江南。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人隔江望向故乡的方向，中间只隔几重山。春风又把江南吹绿了，他望着明月，盼着有一天能在月光下回家。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_076.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v2.ykt.cbern.com.cn/65/document/9b3cb647df564793b9f232f366d0fd58/pdf.pdf#page=121",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_076.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王安石",
+    "text": "王安石字介甫，是北宋政治家和文学家。他也留心细小的自然变化，写过迎寒开放的梅花，还用一个绿字写活了春风中的江南。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=1762"
+  }
+}
