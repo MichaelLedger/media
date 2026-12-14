@@ -1,0 +1,286 @@
+{
+  "readings": [
+    {
+      "text": "苏幕遮",
+      "pinyin": [
+        "su1",
+        "mu4",
+        "zhe1"
+      ]
+    },
+    {
+      "text": "宋范仲淹",
+      "pinyin": [
+        "song4",
+        "fan4",
+        "zhong4",
+        "yan1"
+      ]
+    },
+    {
+      "text": "碧云天黄叶地",
+      "pinyin": [
+        "bi4",
+        "yun2",
+        "tian1",
+        "huang2",
+        "ye4",
+        "di4"
+      ]
+    },
+    {
+      "text": "秋色连波波上寒烟翠",
+      "pinyin": [
+        "qiu1",
+        "se4",
+        "lian2",
+        "bo1",
+        "bo1",
+        "shang4",
+        "han2",
+        "yan1",
+        "cui4"
+      ]
+    },
+    {
+      "text": "山映斜阳天接水",
+      "pinyin": [
+        "shan1",
+        "ying4",
+        "xie2",
+        "yang2",
+        "tian1",
+        "jie1",
+        "shui3"
+      ]
+    },
+    {
+      "text": "芳草无情更在斜阳外",
+      "pinyin": [
+        "fang1",
+        "cao3",
+        "wu2",
+        "qing2",
+        "geng4",
+        "zai4",
+        "xie2",
+        "yang2",
+        "wai4"
+      ]
+    },
+    {
+      "text": "黯乡魂追旅思",
+      "pinyin": [
+        "an4",
+        "xiang1",
+        "hun2",
+        "zhui1",
+        "lü3",
+        "si4"
+      ]
+    },
+    {
+      "text": "夜夜除非好梦留人睡",
+      "pinyin": [
+        "ye4",
+        "ye4",
+        "chu2",
+        "fei1",
+        "hao3",
+        "meng4",
+        "liu2",
+        "ren2",
+        "shui4"
+      ]
+    },
+    {
+      "text": "明月楼高休独倚",
+      "pinyin": [
+        "ming2",
+        "yue4",
+        "lou2",
+        "gao1",
+        "xiu1",
+        "du2",
+        "yi3"
+      ]
+    },
+    {
+      "text": "酒入愁肠化作相思泪",
+      "pinyin": [
+        "jiu3",
+        "ru4",
+        "chou2",
+        "chang2",
+        "hua4",
+        "zuo4",
+        "xiang1",
+        "si1",
+        "lei4"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-b44fdcbd532a.wav",
+        "sha256": "b44fdcbd532ac9ee13ef45ecccaf64d3ee0532d5c93bebc58841dc98c5a8f0bd",
+        "starts": [
+          0.28,
+          0.48,
+          0.68,
+          1.32,
+          1.86,
+          2.06,
+          2.22,
+          3.04,
+          3.24,
+          3.52,
+          4.16,
+          4.42,
+          4.62,
+          5.12,
+          5.42,
+          5.6,
+          5.84,
+          6.3,
+          6.52,
+          6.78,
+          6.98,
+          7.24,
+          7.88,
+          8.1,
+          8.34,
+          8.54,
+          8.88,
+          9.14,
+          9.42,
+          10.0,
+          10.2,
+          10.36,
+          10.58,
+          11.06,
+          11.26,
+          11.48,
+          11.64,
+          11.86,
+          12.32,
+          12.56,
+          12.8,
+          13.36,
+          13.54,
+          13.82,
+          14.28,
+          14.46,
+          14.66,
+          14.9,
+          15.28,
+          15.48,
+          15.64,
+          15.8,
+          16.06,
+          16.54,
+          16.72,
+          16.86,
+          17.06,
+          17.28,
+          17.46,
+          17.64,
+          18.3,
+          18.68,
+          18.92,
+          19.18,
+          19.82,
+          20.06,
+          20.3,
+          20.54,
+          20.68
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-df41e5c6177b.wav",
+        "sha256": "df41e5c6177b7b322e04b7c3ddbf1fb03f9e336fef7f60a97577d8f4307324ef",
+        "text": "蓝天、黄叶、秋水、斜阳，远处的芳草还伸向视线之外。景色越辽阔，旅人越想家；想借一杯酒消愁，酒却仿佛都化成了相思的眼泪。",
+        "starts": [
+          0.16,
+          0.44,
+          1.04,
+          1.38,
+          2.04,
+          2.38,
+          2.8,
+          3.12,
+          3.58,
+          3.84,
+          3.98,
+          4.14,
+          4.38,
+          4.58,
+          4.78,
+          5.02,
+          5.22,
+          5.42,
+          5.6,
+          5.78,
+          6.2,
+          6.48,
+          6.66,
+          6.84,
+          7.1,
+          7.5,
+          7.66,
+          7.84,
+          8.02,
+          8.26,
+          8.78,
+          9.02,
+          9.16,
+          9.28,
+          9.5,
+          9.7,
+          9.98,
+          10.5,
+          10.74,
+          10.96,
+          11.16,
+          11.3,
+          11.48,
+          11.66,
+          11.82,
+          11.96,
+          12.22,
+          12.32,
+          12.42,
+          12.66
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-6b1435a3e074.wav",
+        "sha256": "6b1435a3e074c5596b7ac4b85f836c5fb424c70a55601e2aa24842fd17f309eb",
+        "text": "范仲淹字希文，是北宋政治家和文学家。他既关心天下百姓，也写过思乡的词。在《苏幕遮》里，秋日水天间的景色一直延伸到旅人的心里。"
+      }
+    }
+  },
+  "note": {
+    "text": "蓝天、黄叶、秋水、斜阳，远处的芳草还伸向视线之外。景色越辽阔，旅人越想家；想借一杯酒消愁，酒却仿佛都化成了相思的眼泪。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P053.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=66",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P053.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "范仲淹",
+    "text": "范仲淹字希文，是北宋政治家和文学家。他既关心天下百姓，也写过思乡的词。在《苏幕遮》里，秋日水天间的景色一直延伸到旅人的心里。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=8043"
+  }
+}
