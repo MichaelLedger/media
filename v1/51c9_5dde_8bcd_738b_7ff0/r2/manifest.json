@@ -1,0 +1,198 @@
+{
+  "readings": [
+    {
+      "text": "凉州词",
+      "pinyin": [
+        "liang2",
+        "zhou1",
+        "ci2"
+      ]
+    },
+    {
+      "text": "唐王翰",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "han4"
+      ]
+    },
+    {
+      "text": "葡萄美酒夜光杯",
+      "pinyin": [
+        "pu2",
+        "tao2",
+        "mei3",
+        "jiu3",
+        "ye4",
+        "guang1",
+        "bei1"
+      ]
+    },
+    {
+      "text": "欲饮琵琶马上催",
+      "pinyin": [
+        "yu4",
+        "yin3",
+        "pi2",
+        "pa2",
+        "ma3",
+        "shang4",
+        "cui1"
+      ]
+    },
+    {
+      "text": "醉卧沙场君莫笑",
+      "pinyin": [
+        "zui4",
+        "wo4",
+        "sha1",
+        "chang3",
+        "jun1",
+        "mo4",
+        "xiao4"
+      ]
+    },
+    {
+      "text": "古来征战几人回",
+      "pinyin": [
+        "gu3",
+        "lai2",
+        "zheng1",
+        "zhan4",
+        "ji3",
+        "ren2",
+        "hui2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-d715eba1008e.wav",
+        "sha256": "d715eba1008ef2827748fdeb30fe1407a46b0884a80fe4a23073a09d63737f20",
+        "starts": [
+          0.04,
+          0.48,
+          0.98,
+          1.98,
+          3.0,
+          3.44,
+          4.5,
+          4.88,
+          5.3,
+          5.72,
+          6.32,
+          6.84,
+          7.28,
+          8.32,
+          8.78,
+          9.24,
+          9.68,
+          10.32,
+          10.98,
+          11.52,
+          12.56,
+          12.98,
+          13.34,
+          13.7,
+          14.46,
+          15.02,
+          15.5,
+          16.68,
+          17.1,
+          17.56,
+          18.02,
+          18.64,
+          19.2,
+          20.06
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-8b5abbf6183a.wav",
+        "sha256": "8b5abbf6183a5f3fb7af2449bc3d0843c9825d42d7454eecba6d3a90ba2081c6",
+        "text": "夜光杯盛满葡萄酒，马背上传来琵琶声。将士们在出征前举杯，说即使醉倒沙场也请别笑，因为自古出征，能平安回来的有多少呢？",
+        "starts": [
+          0.14,
+          0.54,
+          0.9,
+          1.2,
+          1.5,
+          1.86,
+          2.26,
+          2.78,
+          3.82,
+          4.1,
+          4.34,
+          4.58,
+          4.74,
+          4.96,
+          5.18,
+          5.46,
+          5.84,
+          6.1,
+          6.22,
+          6.42,
+          6.58,
+          6.74,
+          6.92,
+          7.1,
+          7.28,
+          7.64,
+          7.84,
+          8.0,
+          8.14,
+          8.28,
+          8.46,
+          8.6,
+          8.78,
+          8.9,
+          9.02,
+          9.2,
+          9.54,
+          9.64,
+          9.84,
+          9.96,
+          10.14,
+          10.3,
+          10.6,
+          10.72,
+          10.88,
+          11.06,
+          11.18,
+          11.32,
+          11.4,
+          11.52,
+          11.66,
+          11.9
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-3ef47a9bbe2f.wav",
+        "sha256": "3ef47a9bbe2fd6108e3f27c588ccb7f21a370e7c0ab5b547d06cc87d08ca0c1c",
+        "text": "王翰是唐代诗人。他在《凉州词》中把葡萄酒、夜光杯和马上的琵琶写进同一场酒宴，让人听见边地将士豪迈话语中的感慨。"
+      }
+    }
+  },
+  "note": {
+    "text": "夜光杯盛满葡萄酒，马背上传来琵琶声。将士们在出征前举杯，说即使醉倒沙场也请别笑，因为自古出征，能平安回来的有多少呢？",
+    "source": "https://www.nydi.gov.cn/sitesources/xxjjjcw/page_pc/ctwh/wxzpzs/articled04899449e304355b18acc375e41ebfd.html",
+    "sourceName": "www.nydi.gov.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E5%9B%9B%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=99",
+    "explanationSource": "https://www.nydi.gov.cn/sitesources/xxjjjcw/page_pc/ctwh/wxzpzs/articled04899449e304355b18acc375e41ebfd.html"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王翰",
+    "text": "王翰是唐代诗人。他在《凉州词》中把葡萄酒、夜光杯和马上的琵琶写进同一场酒宴，让人听见边地将士豪迈话语中的感慨。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=92120"
+  }
+}
