@@ -1,0 +1,195 @@
+{
+  "readings": [
+    {
+      "text": "枫桥夜泊",
+      "pinyin": [
+        "feng1",
+        "qiao2",
+        "ye4",
+        "bo2"
+      ]
+    },
+    {
+      "text": "唐张继",
+      "pinyin": [
+        "tang2",
+        "zhang1",
+        "ji4"
+      ]
+    },
+    {
+      "text": "月落乌啼霜满天",
+      "pinyin": [
+        "yue4",
+        "luo4",
+        "wu1",
+        "ti2",
+        "shuang1",
+        "man3",
+        "tian1"
+      ]
+    },
+    {
+      "text": "江枫渔火对愁眠",
+      "pinyin": [
+        "jiang1",
+        "feng1",
+        "yu2",
+        "huo3",
+        "dui4",
+        "chou2",
+        "mian2"
+      ]
+    },
+    {
+      "text": "姑苏城外寒山寺",
+      "pinyin": [
+        "gu1",
+        "su1",
+        "cheng2",
+        "wai4",
+        "han2",
+        "shan1",
+        "si4"
+      ]
+    },
+    {
+      "text": "夜半钟声到客船",
+      "pinyin": [
+        "ye4",
+        "ban4",
+        "zhong1",
+        "sheng1",
+        "dao4",
+        "ke4",
+        "chuan2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-ff5cde005766.wav",
+        "sha256": "ff5cde005766ba191c47d0fab5b72649c06a94889d4ec1fadd943616a4d17192",
+        "starts": [
+          0.14,
+          0.48,
+          0.78,
+          1.06,
+          2.04,
+          2.82,
+          3.18,
+          4.76,
+          5.06,
+          5.32,
+          5.66,
+          6.22,
+          6.52,
+          6.86,
+          7.9,
+          8.26,
+          8.5,
+          8.8,
+          9.16,
+          9.44,
+          9.7,
+          11.3,
+          11.62,
+          11.88,
+          12.2,
+          12.56,
+          12.94,
+          13.32,
+          14.32,
+          14.68,
+          14.98,
+          15.34,
+          16.02,
+          16.52,
+          16.98
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-3101e1c460c6.wav",
+        "sha256": "3101e1c460c63e4ca235ace4e6bdf02c7fec88374f4da4febf2859515bcd480d",
+        "text": "月亮落下，乌鸦啼叫，旅人对着江边的枫树和渔火，满腹愁绪难以入睡。夜半，城外寒山寺的钟声越过水面，传到了船上。",
+        "starts": [
+          0.16,
+          0.38,
+          0.58,
+          0.92,
+          1.44,
+          1.68,
+          1.96,
+          2.22,
+          3.12,
+          3.34,
+          3.56,
+          3.7,
+          3.82,
+          4.08,
+          4.2,
+          4.38,
+          4.66,
+          4.86,
+          5.02,
+          5.32,
+          5.9,
+          6.3,
+          6.52,
+          6.82,
+          7.08,
+          7.28,
+          7.42,
+          7.72,
+          8.92,
+          9.22,
+          10.0,
+          10.24,
+          10.44,
+          10.7,
+          10.98,
+          11.1,
+          11.22,
+          11.48,
+          11.76,
+          11.96,
+          12.16,
+          12.38,
+          13.06,
+          13.3,
+          13.42,
+          13.56,
+          13.86
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-0b51007959fe.wav",
+        "sha256": "0b51007959fee7e8e9136b07b8e8d4f85176bf650c6628de097b7a53dd4a9e83",
+        "text": "张继是唐代诗人。《枫桥夜泊》写的是旅船上的一个夜晚。他让人先看见月色和渔火，再听到远处寺院的钟声。"
+      }
+    }
+  },
+  "note": {
+    "text": "月亮落下，乌鸦啼叫，旅人对着江边的枫树和渔火，满腹愁绪难以入睡。夜半，城外寒山寺的钟声越过水面，传到了船上。",
+    "source": "https://www.suzhou.gov.cn/szwgjyhsj/yhsjjbgk/202110/bfed4b0992444f74b1e21c4c67e7dcca.shtml",
+    "sourceName": "www.suzhou.gov.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v2.ykt.cbern.com.cn/65/document/a72b8b2f5e724f2d9dc044cdd9e7d4a2/pdf.pdf#page=97",
+    "explanationSource": "https://www.suzhou.gov.cn/szwgjyhsj/yhsjjbgk/202110/bfed4b0992444f74b1e21c4c67e7dcca.shtml"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "张继",
+    "text": "张继是唐代诗人。《枫桥夜泊》写的是旅船上的一个夜晚。他让人先看见月色和渔火，再听到远处寺院的钟声。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93495"
+  }
+}
