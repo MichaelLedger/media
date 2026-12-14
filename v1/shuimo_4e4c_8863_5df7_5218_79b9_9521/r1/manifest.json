@@ -1,0 +1,194 @@
+{
+  "readings": [
+    {
+      "text": "乌衣巷",
+      "pinyin": [
+        "wu1",
+        "yi1",
+        "xiang4"
+      ]
+    },
+    {
+      "text": "唐刘禹锡",
+      "pinyin": [
+        "tang2",
+        "liu2",
+        "yu3",
+        "xi1"
+      ]
+    },
+    {
+      "text": "朱雀桥边野草花乌衣巷口夕阳斜",
+      "pinyin": [
+        "zhu1",
+        "que4",
+        "qiao2",
+        "bian1",
+        "ye3",
+        "cao3",
+        "hua1",
+        "wu1",
+        "yi1",
+        "xiang4",
+        "kou3",
+        "xi1",
+        "yang2",
+        "xie2"
+      ]
+    },
+    {
+      "text": "旧时王谢堂前燕飞入寻常百姓家",
+      "pinyin": [
+        "jiu4",
+        "shi2",
+        "wang2",
+        "xie4",
+        "tang2",
+        "qian2",
+        "yan4",
+        "fei1",
+        "ru4",
+        "xun2",
+        "chang2",
+        "bai3",
+        "xing4",
+        "jia1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-d9acaf8c0811.wav",
+        "sha256": "d9acaf8c0811059d32fe90ccee98cd1e0e46bfdbc16110c685a4252ec10213a4",
+        "starts": [
+          0.12,
+          0.34,
+          0.58,
+          1.3,
+          1.96,
+          2.2,
+          2.42,
+          3.28,
+          3.54,
+          3.74,
+          4.02,
+          4.24,
+          4.48,
+          4.8,
+          5.42,
+          5.62,
+          5.86,
+          6.16,
+          6.48,
+          6.68,
+          7.0,
+          7.72,
+          8.04,
+          8.2,
+          8.5,
+          8.66,
+          8.94,
+          9.18,
+          9.82,
+          10.0,
+          10.2,
+          10.42,
+          10.64,
+          10.86,
+          11.06
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-490a4fead2fd.wav",
+        "sha256": "490a4fead2fd6e47e8fe9d31eb02f83412fb41db3e28e4dcd29046398d2f689e",
+        "text": "野草在朱雀桥边开花，夕阳斜照乌衣巷。相传旧时栖在王、谢豪门屋檐下的燕子，如今飞进了寻常人家。燕子依旧归来，巷里的人家早已变了。",
+        "starts": [
+          0.14,
+          0.4,
+          0.62,
+          0.8,
+          0.98,
+          1.2,
+          1.44,
+          1.64,
+          1.9,
+          2.58,
+          2.78,
+          3.1,
+          3.32,
+          3.54,
+          3.72,
+          3.98,
+          4.78,
+          4.98,
+          5.14,
+          5.38,
+          5.6,
+          5.76,
+          5.92,
+          6.22,
+          6.44,
+          6.64,
+          6.82,
+          6.98,
+          7.12,
+          7.28,
+          7.38,
+          7.7,
+          8.18,
+          8.32,
+          8.52,
+          8.7,
+          8.84,
+          8.98,
+          9.18,
+          9.34,
+          9.48,
+          10.04,
+          10.24,
+          10.36,
+          10.48,
+          10.66,
+          10.84,
+          11.38,
+          11.54,
+          11.62,
+          11.72,
+          11.86,
+          12.04,
+          12.18,
+          12.3,
+          12.54
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-cee826c329ae.wav",
+        "sha256": "cee826c329aef3571993ab1ce5b86bc895267f9f8af53d525cf82a1288a3afa7",
+        "text": "刘禹锡字梦得，是唐代诗人。他喜欢从旧地写到岁月的变化，也能从困境中看见新生。写到病树，他的目光还看见了前方万木逢春。"
+      }
+    }
+  },
+  "note": {
+    "text": "野草在朱雀桥边开花，夕阳斜照乌衣巷。相传旧时栖在王、谢豪门屋檐下的燕子，如今飞进了寻常人家。燕子依旧归来，巷里的人家早已变了。",
+    "source": "https://paper.people.com.cn/zgcsb/html/2023-03/20/content_25971277.htm",
+    "sourceName": "paper.people.com.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://dfz.nanjing.gov.cn/gzdt/202610/t20261019_6021391.html",
+    "explanationSource": "https://paper.people.com.cn/zgcsb/html/2023-03/20/content_25971277.htm"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "刘禹锡",
+    "text": "刘禹锡字梦得，是唐代诗人。他喜欢从旧地写到岁月的变化，也能从困境中看见新生。写到病树，他的目光还看见了前方万木逢春。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=33606"
+  }
+}
