@@ -1,0 +1,232 @@
+{
+  "readings": [
+    {
+      "text": "望洞庭湖赠张丞相",
+      "pinyin": [
+        "wang4",
+        "dong4",
+        "ting2",
+        "hu2",
+        "zeng4",
+        "zhang1",
+        "cheng2",
+        "xiang4"
+      ]
+    },
+    {
+      "text": "唐孟浩然",
+      "pinyin": [
+        "tang2",
+        "meng4",
+        "hao4",
+        "ran2"
+      ]
+    },
+    {
+      "text": "八月湖水平涵虚混太清",
+      "pinyin": [
+        "ba1",
+        "yue4",
+        "hu2",
+        "shui3",
+        "ping2",
+        "han2",
+        "xu1",
+        "hun4",
+        "tai4",
+        "qing1"
+      ]
+    },
+    {
+      "text": "气蒸云梦泽波撼岳阳城",
+      "pinyin": [
+        "qi4",
+        "zheng1",
+        "yun2",
+        "meng4",
+        "ze2",
+        "bo1",
+        "han4",
+        "yue4",
+        "yang2",
+        "cheng2"
+      ]
+    },
+    {
+      "text": "欲济无舟楫端居耻圣明",
+      "pinyin": [
+        "yu4",
+        "ji4",
+        "wu2",
+        "zhou1",
+        "ji2",
+        "duan1",
+        "ju1",
+        "chi3",
+        "sheng4",
+        "ming2"
+      ]
+    },
+    {
+      "text": "坐观垂钓者徒有羡鱼情",
+      "pinyin": [
+        "zuo4",
+        "guan1",
+        "chui2",
+        "diao4",
+        "zhe3",
+        "tu2",
+        "you3",
+        "xian4",
+        "yu2",
+        "qing2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-70977ad571dc.wav",
+        "sha256": "70977ad571dc80dc294a1b44a3561c2fb11620ba4052f5ef7c90401f69b8136c",
+        "starts": [
+          1.32,
+          1.62,
+          1.88,
+          2.1,
+          2.3,
+          2.52,
+          2.76,
+          3.06,
+          4.12,
+          5.14,
+          5.46,
+          5.72,
+          7.2,
+          7.48,
+          7.78,
+          8.06,
+          8.36,
+          9.26,
+          9.68,
+          10.0,
+          10.32,
+          10.82,
+          12.04,
+          12.44,
+          12.8,
+          13.14,
+          13.52,
+          14.62,
+          15.24,
+          15.76,
+          16.28,
+          16.8,
+          19.3,
+          19.7,
+          20.08,
+          20.52,
+          20.9,
+          22.48,
+          22.94,
+          23.54,
+          23.92,
+          24.26,
+          26.2,
+          26.62,
+          27.24,
+          27.74,
+          28.26,
+          29.08,
+          29.78,
+          31.28,
+          32.18,
+          32.98
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-ebacfddf2dd3.wav",
+        "sha256": "ebacfddf2dd346dca1842145f53dcd9e8fab70a79fb33b29ee8c3af265f8a4c2",
+        "text": "洞庭湖水天相连，波涛仿佛撼动岳阳城。诗人说自己想渡湖却没有船，借这幅画面向张丞相表达心愿，希望有机会出来做事。",
+        "starts": [
+          0.16,
+          0.38,
+          0.54,
+          0.72,
+          1.04,
+          1.26,
+          1.46,
+          1.86,
+          2.08,
+          2.3,
+          2.48,
+          2.6,
+          2.8,
+          2.96,
+          3.06,
+          3.32,
+          3.92,
+          4.08,
+          4.26,
+          4.58,
+          4.68,
+          4.88,
+          5.06,
+          5.26,
+          5.44,
+          5.54,
+          5.64,
+          5.82,
+          6.38,
+          6.58,
+          6.74,
+          6.92,
+          7.08,
+          7.28,
+          7.4,
+          7.56,
+          7.74,
+          7.88,
+          8.0,
+          8.16,
+          8.36,
+          8.72,
+          8.86,
+          8.98,
+          9.16,
+          9.3,
+          9.44,
+          9.54,
+          9.68,
+          9.92
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-000ce1d9c382.wav",
+        "sha256": "000ce1d9c3822525c5354309a9ae059c7a10295ece832570b855b4803364e2ab",
+        "text": "孟浩然是唐代襄阳诗人，常写田园和旅途。他能从清晨的一阵鸟鸣想到夜雨，也能把旅人眼中的江月写得像身边的朋友。"
+      }
+    }
+  },
+  "note": {
+    "text": "洞庭湖水天相连，波涛仿佛撼动岳阳城。诗人说自己想渡湖却没有船，借这幅画面向张丞相表达心愿，希望有机会出来做事。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=41",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v3.ykt.cbern.com.cn/65/document/030cc3fde02044ef992260b739792925/pdf.pdf#page=83",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=41"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "孟浩然",
+    "text": "孟浩然是唐代襄阳诗人，常写田园和旅途。他能从清晨的一阵鸟鸣想到夜雨，也能把旅人眼中的江月写得像身边的朋友。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=93956"
+  }
+}
