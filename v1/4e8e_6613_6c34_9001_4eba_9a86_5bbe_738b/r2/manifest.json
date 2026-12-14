@@ -1,0 +1,184 @@
+{
+  "readings": [
+    {
+      "text": "于易水送人",
+      "pinyin": [
+        "yu2",
+        "yi4",
+        "shui3",
+        "song4",
+        "ren2"
+      ]
+    },
+    {
+      "text": "唐骆宾王",
+      "pinyin": [
+        "tang2",
+        "luo4",
+        "bin1",
+        "wang2"
+      ]
+    },
+    {
+      "text": "此地别燕丹",
+      "pinyin": [
+        "ci3",
+        "de5",
+        "bie2",
+        "yan1",
+        "dan1"
+      ]
+    },
+    {
+      "text": "壮士发冲冠",
+      "pinyin": [
+        "zhuang4",
+        "shi4",
+        "fa4",
+        "chong1",
+        "guan1"
+      ]
+    },
+    {
+      "text": "昔时人已没",
+      "pinyin": [
+        "xi1",
+        "shi2",
+        "ren2",
+        "yi3",
+        "mei2"
+      ]
+    },
+    {
+      "text": "今日水犹寒",
+      "pinyin": [
+        "jin1",
+        "ri4",
+        "shui3",
+        "you2",
+        "han2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-9f00614938de.wav",
+        "sha256": "9f00614938dee47d10bb90f3509ed0e187ca901067b9444e5760125c95612e0f",
+        "starts": [
+          0.12,
+          0.86,
+          1.36,
+          1.98,
+          2.22,
+          2.92,
+          3.76,
+          4.06,
+          4.32,
+          5.12,
+          5.38,
+          5.64,
+          5.88,
+          6.18,
+          6.84,
+          7.24,
+          7.52,
+          7.74,
+          8.02,
+          8.8,
+          9.08,
+          9.3,
+          9.52,
+          9.72,
+          10.42,
+          10.68,
+          11.0,
+          11.24,
+          11.52
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-2813732fae9c.wav",
+        "sha256": "2813732fae9c53f7b9d0d86eb8b9bf49ff9c60ebba81c0456a7a1cdf08c36e3b",
+        "text": "在易水边送别，诗人想起当年荆轲告别燕太子的情景。那位壮士早已离世，眼前冰冷的河水却仿佛还留着当年的悲壮。",
+        "starts": [
+          0.2,
+          0.42,
+          0.68,
+          0.92,
+          1.16,
+          1.36,
+          2.54,
+          2.74,
+          2.98,
+          3.22,
+          3.36,
+          3.56,
+          3.78,
+          4.0,
+          4.2,
+          4.38,
+          4.56,
+          4.78,
+          5.0,
+          5.12,
+          5.24,
+          5.48,
+          6.22,
+          6.34,
+          6.5,
+          6.74,
+          6.9,
+          7.12,
+          7.26,
+          7.52,
+          8.04,
+          8.22,
+          8.4,
+          8.58,
+          8.7,
+          8.8,
+          9.06,
+          9.32,
+          9.52,
+          9.74,
+          9.86,
+          10.0,
+          10.14,
+          10.28,
+          10.42,
+          10.58,
+          10.7,
+          10.92
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-66f0a35a0f33.wav",
+        "sha256": "66f0a35a0f330c7b6c3afe8f231467fe77311f7bcd896d0eada01eeb092b3aa7",
+        "text": "骆宾王是初唐四杰之一。他在易水边送人时，想到古代壮士告别的故事，让一次眼前的送行也带上了历史的回声。"
+      }
+    }
+  },
+  "note": {
+    "text": "在易水边送别，诗人想起当年荆轲告别燕太子的情景。那位壮士早已离世，眼前冰冷的河水却仿佛还留着当年的悲壮。",
+    "source": "https://www.xiongan.gov.cn/20241230/eb29c021d5c240c8b323709fbd7d131e/c.html",
+    "sourceName": "中国雄安官网"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://www.xiongan.gov.cn/20241230/eb29c021d5c240c8b323709fbd7d131e/c.html",
+    "explanationSource": "https://www.xiongan.gov.cn/20241230/eb29c021d5c240c8b323709fbd7d131e/c.html"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "骆宾王",
+    "text": "骆宾王是初唐四杰之一。他在易水边送人时，想到古代壮士告别的故事，让一次眼前的送行也带上了历史的回声。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=31143"
+  }
+}
