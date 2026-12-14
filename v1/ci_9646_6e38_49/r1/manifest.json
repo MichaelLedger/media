@@ -1,0 +1,234 @@
+{
+  "readings": [
+    {
+      "text": "卜算子",
+      "pinyin": [
+        "bu3",
+        "suan4",
+        "zi3"
+      ]
+    },
+    {
+      "text": "宋陆游",
+      "pinyin": [
+        "song4",
+        "lu4",
+        "you2"
+      ]
+    },
+    {
+      "text": "驿外断桥边寂寞开无主",
+      "pinyin": [
+        "yi4",
+        "wai4",
+        "duan4",
+        "qiao2",
+        "bian1",
+        "ji4",
+        "mo4",
+        "kai1",
+        "wu2",
+        "zhu3"
+      ]
+    },
+    {
+      "text": "已是黄昏独自愁更着风和雨",
+      "pinyin": [
+        "yi3",
+        "shi4",
+        "huang2",
+        "hun1",
+        "du2",
+        "zi4",
+        "chou2",
+        "geng4",
+        "zhuo2",
+        "feng1",
+        "he2",
+        "yu3"
+      ]
+    },
+    {
+      "text": "无意苦争春一任群芳妒",
+      "pinyin": [
+        "wu2",
+        "yi4",
+        "ku3",
+        "zheng1",
+        "chun1",
+        "yi2",
+        "ren4",
+        "qun2",
+        "fang1",
+        "du4"
+      ]
+    },
+    {
+      "text": "零落成泥碾作尘只有香如故",
+      "pinyin": [
+        "ling2",
+        "luo4",
+        "cheng2",
+        "ni2",
+        "nian3",
+        "zuo4",
+        "chen2",
+        "zhi3",
+        "you3",
+        "xiang1",
+        "ru2",
+        "gu4"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-036a73c25a0c.wav",
+        "sha256": "036a73c25a0c828f52adee67c5a59aa74bbcef8fd3aab60b69949b0861c92804",
+        "starts": [
+          0.14,
+          0.44,
+          0.7,
+          1.76,
+          2.52,
+          2.78,
+          3.36,
+          3.54,
+          3.82,
+          4.06,
+          4.28,
+          4.8,
+          5.0,
+          5.24,
+          5.48,
+          5.72,
+          6.34,
+          6.54,
+          6.74,
+          7.0,
+          7.22,
+          7.44,
+          7.64,
+          8.24,
+          8.48,
+          8.7,
+          8.88,
+          9.1,
+          9.54,
+          9.68,
+          9.88,
+          10.08,
+          10.32,
+          10.76,
+          10.88,
+          11.1,
+          11.4,
+          11.62,
+          12.3,
+          12.54,
+          12.72,
+          12.94,
+          13.14,
+          13.36,
+          13.56,
+          14.26,
+          14.42,
+          14.58,
+          14.8,
+          15.0
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-31fe2178e49c.wav",
+        "sha256": "31fe2178e49c3734ca877e67c80eb2b1297f3025e1a226d04ad304becb93666f",
+        "text": "驿站外断桥边，一株梅花独自开放，又经受了风雨。它无意和群花争春，即使花瓣落地被碾成尘，仍留着自己的香气。陆游借梅花写人的操守。",
+        "starts": [
+          0.12,
+          0.4,
+          0.64,
+          0.98,
+          1.22,
+          1.5,
+          2.12,
+          2.34,
+          2.52,
+          2.84,
+          3.14,
+          3.36,
+          3.5,
+          3.8,
+          4.44,
+          4.68,
+          4.9,
+          5.04,
+          5.22,
+          5.46,
+          6.02,
+          6.24,
+          6.44,
+          6.6,
+          6.78,
+          7.0,
+          7.18,
+          7.4,
+          8.04,
+          8.22,
+          8.42,
+          8.62,
+          8.78,
+          8.98,
+          9.14,
+          9.32,
+          9.5,
+          9.74,
+          10.34,
+          10.58,
+          10.74,
+          10.92,
+          11.02,
+          11.12,
+          11.24,
+          11.52,
+          12.2,
+          12.38,
+          12.6,
+          12.76,
+          12.98,
+          13.2,
+          13.32,
+          13.46,
+          13.58,
+          13.88
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-515b682edab6.wav",
+        "sha256": "515b682edab695478e30074f2abde95117e00e5fa4248fb556dc1e81b647967c",
+        "text": "陆游字务观，号放翁，是南宋诗人。他关心国家命运，也写农家的饭菜和乡村节日。他笔下的梅花经受风雨，花落之后还留着香气。"
+      }
+    }
+  },
+  "note": {
+    "text": "驿站外断桥边，一株梅花独自开放，又经受了风雨。它无意和群花争春，即使花瓣落地被碾成尘，仍留着自己的香气。陆游借梅花写人的操守。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P071.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=105",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P071.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "陆游",
+    "text": "陆游字务观，号放翁，是南宋诗人。他关心国家命运，也写农家的饭菜和乡村节日。他笔下的梅花经受风雨，花落之后还留着香气。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3640"
+  }
+}
