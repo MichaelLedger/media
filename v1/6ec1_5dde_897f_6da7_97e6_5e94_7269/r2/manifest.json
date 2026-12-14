@@ -1,0 +1,196 @@
+{
+  "readings": [
+    {
+      "text": "滁州西涧",
+      "pinyin": [
+        "chu2",
+        "zhou1",
+        "xi1",
+        "jian4"
+      ]
+    },
+    {
+      "text": "唐韦应物",
+      "pinyin": [
+        "tang2",
+        "wei2",
+        "ying4",
+        "wu4"
+      ]
+    },
+    {
+      "text": "独怜幽草涧边生",
+      "pinyin": [
+        "du2",
+        "lian2",
+        "you1",
+        "cao3",
+        "jian4",
+        "bian1",
+        "sheng1"
+      ]
+    },
+    {
+      "text": "上有黄鹂深树鸣",
+      "pinyin": [
+        "shang4",
+        "you3",
+        "huang2",
+        "li2",
+        "shen1",
+        "shu4",
+        "ming2"
+      ]
+    },
+    {
+      "text": "春潮带雨晚来急",
+      "pinyin": [
+        "chun1",
+        "chao2",
+        "dai4",
+        "yu3",
+        "wan3",
+        "lai2",
+        "ji2"
+      ]
+    },
+    {
+      "text": "野渡无人舟自横",
+      "pinyin": [
+        "ye3",
+        "du4",
+        "wu2",
+        "ren2",
+        "zhou1",
+        "zi4",
+        "heng2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-ca96af691b61.wav",
+        "sha256": "ca96af691b613c53509cbed108acf588cb0d3564ec107b5de20db1e874c574fa",
+        "starts": [
+          0.08,
+          0.34,
+          0.62,
+          0.92,
+          1.8,
+          2.64,
+          2.9,
+          3.22,
+          4.42,
+          4.74,
+          5.08,
+          5.44,
+          5.78,
+          6.18,
+          6.52,
+          7.76,
+          8.06,
+          8.38,
+          8.7,
+          9.18,
+          9.58,
+          9.86,
+          11.02,
+          11.4,
+          11.72,
+          12.02,
+          12.34,
+          12.72,
+          13.12,
+          14.54,
+          14.96,
+          15.3,
+          15.6,
+          16.42,
+          16.94,
+          17.36
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-ec85a8790082.wav",
+        "sha256": "ec85a87900823263638dec468223e0c8be70204463b711f058d0fac17a451e88",
+        "text": "诗人喜欢涧边安静的小草和深树里黄鹂的歌声。傍晚春潮带着雨水涌来，荒郊渡口空无一人，只有小船横在水面。",
+        "starts": [
+          0.26,
+          0.5,
+          0.82,
+          1.0,
+          1.2,
+          1.48,
+          1.68,
+          1.94,
+          2.08,
+          2.2,
+          2.54,
+          2.94,
+          3.16,
+          3.46,
+          3.66,
+          3.88,
+          4.12,
+          4.26,
+          4.4,
+          4.66,
+          5.78,
+          6.08,
+          6.36,
+          6.68,
+          6.96,
+          7.08,
+          7.22,
+          7.48,
+          7.68,
+          8.0,
+          8.86,
+          9.12,
+          9.36,
+          9.64,
+          9.88,
+          10.18,
+          10.36,
+          10.62,
+          11.42,
+          11.56,
+          11.74,
+          12.0,
+          12.26,
+          12.48,
+          12.7,
+          13.0
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-912c2422f044.wav",
+        "sha256": "912c2422f0448445d78d4c12735dae6eac50a57b3ed5f068af7de71a918220b0",
+        "text": "韦应物是唐代诗人，曾任苏州刺史。他的山水诗常从寻常景物写起，涧边的小草、无人照看的渡船，都能写得安静而生动。"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人喜欢涧边安静的小草和深树里黄鹂的歌声。傍晚春潮带着雨水涌来，荒郊渡口空无一人，只有小船横在水面。",
+    "source": "https://gzgfwh.gzhu.edu.cn/info/1111/1810.htm",
+    "sourceName": "gzgfwh.gzhu.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v2.ykt.cbern.com.cn/65/document/ed075ddbf72b46458605de4c16135a85/pdf.pdf#page=14",
+    "explanationSource": "https://gzgfwh.gzhu.edu.cn/info/1111/1810.htm"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "韦应物",
+    "text": "韦应物是唐代诗人，曾任苏州刺史。他的山水诗常从寻常景物写起，涧边的小草、无人照看的渡船，都能写得安静而生动。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32822"
+  }
+}
