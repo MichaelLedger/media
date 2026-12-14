@@ -1,0 +1,193 @@
+{
+  "readings": [
+    {
+      "text": "出塞",
+      "pinyin": [
+        "chu1",
+        "sai4"
+      ]
+    },
+    {
+      "text": "唐王昌龄",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "chang1",
+        "ling2"
+      ]
+    },
+    {
+      "text": "秦时明月汉时关",
+      "pinyin": [
+        "qin2",
+        "shi2",
+        "ming2",
+        "yue4",
+        "han4",
+        "shi2",
+        "guan1"
+      ]
+    },
+    {
+      "text": "万里长征人未还",
+      "pinyin": [
+        "wan4",
+        "li3",
+        "zhang3",
+        "zheng1",
+        "ren2",
+        "wei4",
+        "huan2"
+      ]
+    },
+    {
+      "text": "但使龙城飞将在",
+      "pinyin": [
+        "dan4",
+        "shi3",
+        "long2",
+        "cheng2",
+        "fei1",
+        "jiang4",
+        "zai4"
+      ]
+    },
+    {
+      "text": "不教胡马度阴山",
+      "pinyin": [
+        "bu2",
+        "jiao4",
+        "hu2",
+        "ma3",
+        "du4",
+        "yin1",
+        "shan1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-f214b788dda9.wav",
+        "sha256": "f214b788dda9f29684a46ca00ab0c0866508073b2d6e2753246e379e461d54a3",
+        "starts": [
+          0.16,
+          0.58,
+          1.34,
+          2.06,
+          2.34,
+          2.58,
+          3.88,
+          4.22,
+          4.44,
+          4.7,
+          5.12,
+          5.54,
+          5.82,
+          6.7,
+          7.04,
+          7.34,
+          7.7,
+          8.32,
+          8.7,
+          9.02,
+          10.54,
+          10.88,
+          11.08,
+          11.44,
+          11.88,
+          12.2,
+          12.56,
+          13.46,
+          13.7,
+          14.08,
+          14.42,
+          15.2,
+          15.74,
+          16.16
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-c5e0eba1b6fa.wav",
+        "sha256": "c5e0eba1b6fa33f693bf8ec4043828d6524b3d23251a60b0e29d498e17104582",
+        "text": "明月照着古老的边关，一代又一代的征人远去，许多人没有回来。诗人盼望有善于守边的将领，让战火不再越过阴山。",
+        "starts": [
+          0.12,
+          0.36,
+          0.54,
+          0.74,
+          0.94,
+          1.18,
+          1.36,
+          1.5,
+          1.72,
+          2.3,
+          2.46,
+          2.68,
+          2.88,
+          3.0,
+          3.16,
+          3.3,
+          3.48,
+          3.66,
+          4.0,
+          4.66,
+          4.86,
+          5.02,
+          5.16,
+          5.28,
+          5.48,
+          5.68,
+          6.3,
+          6.46,
+          6.62,
+          6.78,
+          6.96,
+          7.14,
+          7.3,
+          7.44,
+          7.62,
+          7.76,
+          7.88,
+          8.14,
+          8.58,
+          8.78,
+          9.02,
+          9.2,
+          9.32,
+          9.48,
+          9.62,
+          9.78,
+          10.04
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-b5592e485ac9.wav",
+        "sha256": "b5592e485ac9fe8beb91c41d24a21831a3d11ee030f12b7f72ae17051aeafc78",
+        "text": "王昌龄是唐代诗人，尤其擅长七言绝句。他写边关，也写朋友送别，往往在最后一句留下辽远的空间或清亮的意象。"
+      }
+    }
+  },
+  "note": {
+    "text": "明月照着古老的边关，一代又一代的征人远去，许多人没有回来。诗人盼望有善于守边的将领，让战火不再越过阴山。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=44",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://geo.bnu.edu.cn/docs/2019-05/20190507204624528014.pdf#page=3",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=44"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王昌龄",
+    "text": "王昌龄是唐代诗人，尤其擅长七言绝句。他写边关，也写朋友送别，往往在最后一句留下辽远的空间或清亮的意象。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=92035"
+  }
+}
