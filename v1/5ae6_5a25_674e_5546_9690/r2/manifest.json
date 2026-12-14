@@ -1,0 +1,194 @@
+{
+  "readings": [
+    {
+      "text": "嫦娥",
+      "pinyin": [
+        "chang2",
+        "e2"
+      ]
+    },
+    {
+      "text": "唐李商隐",
+      "pinyin": [
+        "tang2",
+        "li3",
+        "shang1",
+        "yin3"
+      ]
+    },
+    {
+      "text": "云母屏风烛影深",
+      "pinyin": [
+        "yun2",
+        "mu3",
+        "ping2",
+        "feng1",
+        "zhu2",
+        "ying3",
+        "shen1"
+      ]
+    },
+    {
+      "text": "长河渐落晓星沉",
+      "pinyin": [
+        "zhang3",
+        "he2",
+        "jian4",
+        "luo4",
+        "xiao3",
+        "xing1",
+        "chen2"
+      ]
+    },
+    {
+      "text": "嫦娥应悔偷灵药",
+      "pinyin": [
+        "chang2",
+        "e2",
+        "ying1",
+        "hui3",
+        "tou1",
+        "ling2",
+        "yao4"
+      ]
+    },
+    {
+      "text": "碧海青天夜夜心",
+      "pinyin": [
+        "bi4",
+        "hai3",
+        "qing1",
+        "tian1",
+        "ye4",
+        "ye4",
+        "xin1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-dc170f82f11a.wav",
+        "sha256": "dc170f82f11a0b92039adf20bdd5240ef183d69d8a04cad2b4d8b82324864e73",
+        "starts": [
+          0.06,
+          0.52,
+          1.66,
+          2.76,
+          3.14,
+          3.52,
+          5.3,
+          5.58,
+          5.84,
+          6.24,
+          6.7,
+          7.0,
+          7.34,
+          8.7,
+          9.04,
+          9.32,
+          9.62,
+          10.1,
+          10.52,
+          10.92,
+          12.48,
+          12.78,
+          12.96,
+          13.28,
+          13.8,
+          14.18,
+          14.48,
+          15.74,
+          15.98,
+          16.36,
+          16.76,
+          17.54,
+          17.98,
+          18.46
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-28b9cfdd4bc0.wav",
+        "sha256": "28b9cfdd4bc0bedad430f8a803c3f9443e8c99105449e394d8a5de6991d88911",
+        "text": "屏风上映着黯淡的烛影，银河渐渐隐去。诗人遥想住在月宫的嫦娥，也许会后悔服下仙药，因为她要夜夜独对碧海青天。",
+        "starts": [
+          0.14,
+          0.5,
+          0.72,
+          0.92,
+          1.12,
+          1.32,
+          1.58,
+          1.72,
+          1.88,
+          2.16,
+          2.98,
+          3.28,
+          3.54,
+          3.72,
+          3.88,
+          4.28,
+          5.3,
+          5.48,
+          5.68,
+          5.92,
+          6.16,
+          6.3,
+          6.48,
+          6.66,
+          6.8,
+          6.92,
+          7.24,
+          8.16,
+          8.36,
+          8.54,
+          8.72,
+          8.96,
+          9.16,
+          9.32,
+          9.54,
+          9.78,
+          10.62,
+          10.76,
+          10.92,
+          11.08,
+          11.28,
+          11.44,
+          11.64,
+          11.82,
+          12.0,
+          12.18,
+          12.44,
+          12.72
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-9fb6835edc1f.wav",
+        "sha256": "9fb6835edc1f5740e3bb4c93c82084505a0ab0cf19ae0e4f4851c714cc200050",
+        "text": "李商隐字义山，是晚唐诗人。他常用月亮、灯烛和旧日传说写难以说清的心事。读他的诗，可以先留意眼前的景物，再体会它带来的情绪。"
+      }
+    }
+  },
+  "note": {
+    "text": "屏风上映着黯淡的烛影，银河渐渐隐去。诗人遥想住在月宫的嫦娥，也许会后悔服下仙药，因为她要夜夜独对碧海青天。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/CDI020220736_ppt2.pdf#page=9",
+    "sourceName": "www.edb.gov.hk"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/5cd7e623-5c38-4602-871a-3fba8a551db2.pkg/pdf.pdf#page=63",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/CDI020220736_ppt2.pdf#page=9"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李商隐",
+    "text": "李商隐字义山，是晚唐诗人。他常用月亮、灯烛和旧日传说写难以说清的心事。读他的诗，可以先留意眼前的景物，再体会它带来的情绪。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=24412"
+  }
+}
