@@ -1,0 +1,218 @@
+{
+  "readings": [
+    {
+      "text": "观猎",
+      "pinyin": [
+        "guan1",
+        "lie4"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "风劲角弓鸣将军猎渭城",
+      "pinyin": [
+        "feng1",
+        "jin4",
+        "jiao3",
+        "gong1",
+        "ming2",
+        "jiang1",
+        "jun1",
+        "lie4",
+        "wei4",
+        "cheng2"
+      ]
+    },
+    {
+      "text": "草枯鹰眼急雪尽马蹄轻",
+      "pinyin": [
+        "cao3",
+        "ku1",
+        "ying1",
+        "yan3",
+        "ji2",
+        "xue3",
+        "jin3",
+        "ma3",
+        "ti2",
+        "qing1"
+      ]
+    },
+    {
+      "text": "忽过新丰市还归细柳营",
+      "pinyin": [
+        "hu1",
+        "guo4",
+        "xin1",
+        "feng1",
+        "shi4",
+        "huan2",
+        "gui1",
+        "xi4",
+        "liu3",
+        "ying2"
+      ]
+    },
+    {
+      "text": "回看射雕处千里暮云平",
+      "pinyin": [
+        "hui2",
+        "kan4",
+        "she4",
+        "diao1",
+        "chu4",
+        "qian1",
+        "li3",
+        "mu4",
+        "yun2",
+        "ping2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-56e19173f164.wav",
+        "sha256": "56e19173f1648a3247e9223d9a8734549d382d8a98d1364e66f0b152f4797290",
+        "starts": [
+          0.02,
+          0.36,
+          1.54,
+          2.24,
+          2.58,
+          4.02,
+          4.38,
+          4.68,
+          5.04,
+          5.3,
+          6.08,
+          6.46,
+          6.96,
+          7.26,
+          7.6,
+          8.76,
+          9.1,
+          9.34,
+          9.6,
+          9.92,
+          10.72,
+          11.08,
+          11.62,
+          12.16,
+          12.58,
+          13.8,
+          14.14,
+          14.54,
+          14.92,
+          15.28,
+          16.38,
+          16.9,
+          17.3,
+          17.68,
+          18.08,
+          19.4,
+          19.72,
+          20.14,
+          20.52,
+          20.94,
+          22.34,
+          22.8,
+          23.88,
+          24.46,
+          25.2
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-971fa63c3022.wav",
+        "sha256": "971fa63c3022ccbab6374387fa5f9c7e3f4ff766dfef1aa1033735d121febdd8",
+        "text": "劲风里弓弦响起，将军骑马追猎。草木枯了，鹰看得更准；积雪融了，马跑得更轻快。回营再望，刚才驰骋过的地方已在暮云之下。",
+        "starts": [
+          0.18,
+          0.58,
+          0.86,
+          1.38,
+          1.76,
+          2.08,
+          2.48,
+          3.38,
+          3.68,
+          3.98,
+          4.16,
+          4.46,
+          4.68,
+          5.56,
+          5.84,
+          6.1,
+          6.38,
+          6.94,
+          7.18,
+          7.36,
+          7.5,
+          7.82,
+          8.64,
+          8.88,
+          9.06,
+          9.32,
+          9.78,
+          10.02,
+          10.22,
+          10.36,
+          10.6,
+          10.84,
+          11.56,
+          11.7,
+          11.94,
+          12.14,
+          12.56,
+          12.74,
+          12.94,
+          13.1,
+          13.28,
+          13.38,
+          13.5,
+          13.74,
+          14.12,
+          14.26,
+          14.42,
+          14.58,
+          14.72,
+          14.96
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-cc07e08752bb.wav",
+        "sha256": "cc07e08752bb2b62acc7f27f9bfc248cd59df32db917314acd8b57d13a13d802",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "劲风里弓弦响起，将军骑马追猎。草木枯了，鹰看得更准；积雪融了，马跑得更轻快。回营再望，刚才驰骋过的地方已在暮云之下。",
+    "source": "https://www.tsinghua.edu.cn/info/1662/103353.htm",
+    "sourceName": "清华大学"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.tup.tsinghua.edu.cn/booksCenter/bookcatalog?id=02103501",
+    "explanationSource": "https://www.tsinghua.edu.cn/info/1662/103353.htm"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
