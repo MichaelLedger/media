@@ -1,0 +1,228 @@
+{
+  "readings": [
+    {
+      "text": "山居秋暝",
+      "pinyin": [
+        "shan1",
+        "ju1",
+        "qiu1",
+        "ming2"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "空山新雨后天气晚来秋",
+      "pinyin": [
+        "kong1",
+        "shan1",
+        "xin1",
+        "yu3",
+        "hou4",
+        "tian1",
+        "qi4",
+        "wan3",
+        "lai2",
+        "qiu1"
+      ]
+    },
+    {
+      "text": "明月松间照清泉石上流",
+      "pinyin": [
+        "ming2",
+        "yue4",
+        "song1",
+        "jian1",
+        "zhao4",
+        "qing1",
+        "quan2",
+        "shi2",
+        "shang4",
+        "liu2"
+      ]
+    },
+    {
+      "text": "竹喧归浣女莲动下渔舟",
+      "pinyin": [
+        "zhu2",
+        "xuan1",
+        "gui1",
+        "huan4",
+        "nü3",
+        "lian2",
+        "dong4",
+        "xia4",
+        "yu2",
+        "zhou1"
+      ]
+    },
+    {
+      "text": "随意春芳歇王孙自可留",
+      "pinyin": [
+        "sui2",
+        "yi4",
+        "chun1",
+        "fang1",
+        "xie1",
+        "wang2",
+        "sun1",
+        "zi4",
+        "ke3",
+        "liu2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-b516cd43e82f.wav",
+        "sha256": "b516cd43e82f956dcd91f28d7ec900affa4ce2e1e8ab627bed560b633e3c74af",
+        "starts": [
+          0.22,
+          0.78,
+          1.62,
+          2.22,
+          3.38,
+          4.16,
+          4.4,
+          5.28,
+          5.6,
+          5.86,
+          6.1,
+          6.32,
+          6.92,
+          7.2,
+          7.36,
+          7.54,
+          7.8,
+          8.46,
+          8.8,
+          9.04,
+          9.3,
+          9.52,
+          10.06,
+          10.36,
+          10.58,
+          10.76,
+          10.98,
+          11.92,
+          12.18,
+          12.4,
+          12.66,
+          12.86,
+          13.58,
+          13.84,
+          14.1,
+          14.3,
+          14.54,
+          15.08,
+          15.26,
+          15.44,
+          15.68,
+          15.92,
+          16.42,
+          16.68,
+          16.92,
+          17.1,
+          17.28
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-41149a2c3715.wav",
+        "sha256": "41149a2c3715ace6163c21eb0fb8fb15feca24a1e48bec18df6acef1cb04107f",
+        "text": "雨后的山中秋意清新，明月照松林，清泉流过石头。竹林里传来洗衣人归来的笑语，莲叶摇动，是渔船经过。这样的山居秋景让诗人愿意留下。",
+        "starts": [
+          0.14,
+          0.48,
+          0.72,
+          0.92,
+          1.24,
+          1.54,
+          1.84,
+          2.04,
+          2.38,
+          2.94,
+          3.22,
+          3.44,
+          3.72,
+          3.9,
+          4.46,
+          4.7,
+          4.92,
+          5.18,
+          5.36,
+          5.6,
+          6.04,
+          6.2,
+          6.38,
+          6.6,
+          6.76,
+          6.96,
+          7.12,
+          7.28,
+          7.5,
+          7.64,
+          7.78,
+          7.92,
+          8.18,
+          8.66,
+          8.88,
+          9.1,
+          9.42,
+          10.0,
+          10.18,
+          10.44,
+          10.66,
+          10.92,
+          11.36,
+          11.48,
+          11.66,
+          11.78,
+          11.98,
+          12.16,
+          12.4,
+          12.82,
+          13.02,
+          13.16,
+          13.32,
+          13.48,
+          13.6,
+          13.88
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-cc07e08752bb.wav",
+        "sha256": "cc07e08752bb2b62acc7f27f9bfc248cd59df32db917314acd8b57d13a13d802",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "雨后的山中秋意清新，明月照松林，清泉流过石头。竹林里传来洗衣人归来的笑语，莲叶摇动，是渔船经过。这样的山居秋景让诗人愿意留下。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=42",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=71",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=42"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
