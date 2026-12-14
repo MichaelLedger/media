@@ -1,0 +1,169 @@
+{
+  "readings": [
+    {
+      "text": "鸟鸣涧",
+      "pinyin": [
+        "niao3",
+        "ming2",
+        "jian4"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "人闲桂花落",
+      "pinyin": [
+        "ren2",
+        "xian2",
+        "gui4",
+        "hua1",
+        "luo4"
+      ]
+    },
+    {
+      "text": "夜静春山空",
+      "pinyin": [
+        "ye4",
+        "jing4",
+        "chun1",
+        "shan1",
+        "kong1"
+      ]
+    },
+    {
+      "text": "月出惊山鸟",
+      "pinyin": [
+        "yue4",
+        "chu1",
+        "jing1",
+        "shan1",
+        "niao3"
+      ]
+    },
+    {
+      "text": "时鸣春涧中",
+      "pinyin": [
+        "shi2",
+        "ming2",
+        "chun1",
+        "jian4",
+        "zhong1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-d9c19027b28f.wav",
+        "sha256": "d9c19027b28f49f43adb2478de4a890fa65f2fce2cd318918dbcc136c1b4b8b6",
+        "starts": [
+          0.04,
+          0.44,
+          0.9,
+          2.18,
+          3.18,
+          3.52,
+          5.06,
+          5.52,
+          5.94,
+          6.26,
+          6.56,
+          7.74,
+          8.22,
+          8.72,
+          9.1,
+          9.5,
+          10.68,
+          11.18,
+          11.68,
+          12.06,
+          12.44,
+          13.9,
+          14.56,
+          15.58,
+          16.4,
+          17.38
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-02b66029f4a4.wav",
+        "sha256": "02b66029f4a4ab49e63226fcb788558768070882c1fe56a39a22baf418b5b7de",
+        "text": "春山的夜晚静得能觉出桂花飘落。月亮升起，惊动山鸟，几声鸟鸣从山涧传来，更显出深山的幽静。",
+        "starts": [
+          0.18,
+          0.44,
+          0.62,
+          0.76,
+          1.0,
+          1.32,
+          1.56,
+          1.7,
+          1.98,
+          2.24,
+          2.5,
+          2.78,
+          3.04,
+          3.36,
+          4.22,
+          4.4,
+          4.68,
+          5.02,
+          5.5,
+          5.72,
+          5.96,
+          6.22,
+          7.14,
+          7.36,
+          7.58,
+          7.84,
+          8.16,
+          8.4,
+          8.6,
+          8.82,
+          9.06,
+          9.6,
+          9.88,
+          10.1,
+          10.28,
+          10.5,
+          10.68,
+          10.78,
+          11.04
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-cc07e08752bb.wav",
+        "sha256": "cc07e08752bb2b62acc7f27f9bfc248cd59df32db917314acd8b57d13a13d802",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "春山的夜晚静得能觉出桂花飘落。月亮升起，惊动山鸟，几声鸟鸣从山涧传来，更显出深山的幽静。",
+    "source": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=38751",
+    "sourceName": "zdjy.zju.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98172dc9-8fba-4da6-9fae-6a3d1166f038.pkg/pdf.pdf#page=43",
+    "explanationSource": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=38751"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
