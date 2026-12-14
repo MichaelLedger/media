@@ -1,0 +1,260 @@
+{
+  "readings": [
+    {
+      "text": "西塞山怀古",
+      "pinyin": [
+        "xi1",
+        "sai4",
+        "shan1",
+        "huai2",
+        "gu3"
+      ]
+    },
+    {
+      "text": "唐刘禹锡",
+      "pinyin": [
+        "tang2",
+        "liu2",
+        "yu3",
+        "xi1"
+      ]
+    },
+    {
+      "text": "王濬楼船下益州金陵王气黯然收",
+      "pinyin": [
+        "wang2",
+        "jun4",
+        "lou2",
+        "chuan2",
+        "xia4",
+        "yi4",
+        "zhou1",
+        "jin1",
+        "ling2",
+        "wang2",
+        "qi4",
+        "an4",
+        "ran2",
+        "shou1"
+      ]
+    },
+    {
+      "text": "千寻铁锁沉江底一片降幡出石头",
+      "pinyin": [
+        "qian1",
+        "xun2",
+        "tie3",
+        "suo3",
+        "chen2",
+        "jiang1",
+        "di3",
+        "yi2",
+        "pian4",
+        "xiang2",
+        "fan1",
+        "chu1",
+        "shi2",
+        "tou2"
+      ]
+    },
+    {
+      "text": "人世几回伤往事山形依旧枕寒流",
+      "pinyin": [
+        "ren2",
+        "shi4",
+        "ji3",
+        "hui2",
+        "shang1",
+        "wang3",
+        "shi4",
+        "shan1",
+        "xing2",
+        "yi1",
+        "jiu4",
+        "zhen3",
+        "han2",
+        "liu2"
+      ]
+    },
+    {
+      "text": "今逢四海为家日故垒萧萧芦荻秋",
+      "pinyin": [
+        "jin1",
+        "feng2",
+        "si4",
+        "hai3",
+        "wei4",
+        "jia1",
+        "ri4",
+        "gu4",
+        "lei3",
+        "xiao1",
+        "xiao1",
+        "lu2",
+        "di2",
+        "qiu1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-74dbf880e03c.wav",
+        "sha256": "74dbf880e03c93f9c1e9641cbf12d1ad6a86ed6eff4a843bff22b29d5480ddfd",
+        "starts": [
+          0.26,
+          0.6,
+          0.88,
+          1.32,
+          1.76,
+          3.3,
+          4.44,
+          4.84,
+          5.22,
+          6.52,
+          7.06,
+          7.66,
+          8.12,
+          8.48,
+          8.76,
+          9.2,
+          10.44,
+          10.94,
+          11.36,
+          11.9,
+          12.78,
+          13.56,
+          14.34,
+          16.06,
+          16.58,
+          17.0,
+          17.44,
+          17.88,
+          18.38,
+          18.94,
+          20.66,
+          21.16,
+          21.82,
+          22.52,
+          23.14,
+          23.72,
+          24.48,
+          26.16,
+          26.7,
+          27.34,
+          28.16,
+          28.88,
+          29.48,
+          30.22,
+          31.96,
+          32.72,
+          33.82,
+          34.48,
+          35.34,
+          36.48,
+          37.5,
+          39.54,
+          40.56,
+          41.66,
+          42.42,
+          43.46,
+          44.34,
+          45.04,
+          46.94,
+          47.96,
+          49.06,
+          50.08,
+          51.12,
+          51.94,
+          52.72
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-1690d83104b3.wav",
+        "sha256": "1690d83104b32576da3b562fd1b66995bb6c862fb10c30d9838212ebf447f9fc",
+        "text": "当年战船沿江而下，吴国横江的铁锁也没能拦住。如今古战场只剩芦荻在秋风中摇动。山川依旧，曾经的攻守胜负都已成为往事。",
+        "starts": [
+          0.14,
+          0.36,
+          0.56,
+          0.76,
+          1.12,
+          1.32,
+          1.48,
+          1.68,
+          2.14,
+          2.32,
+          2.5,
+          2.7,
+          2.8,
+          2.92,
+          3.12,
+          3.26,
+          3.34,
+          3.46,
+          3.58,
+          3.76,
+          4.26,
+          4.42,
+          4.58,
+          4.7,
+          4.86,
+          5.06,
+          5.18,
+          5.36,
+          5.56,
+          5.74,
+          5.88,
+          6.06,
+          6.18,
+          6.3,
+          6.5,
+          7.76,
+          7.94,
+          8.1,
+          8.22,
+          8.96,
+          9.14,
+          9.26,
+          9.36,
+          9.52,
+          9.68,
+          9.88,
+          9.98,
+          10.08,
+          10.18,
+          10.32,
+          10.44,
+          10.68
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-cee826c329ae.wav",
+        "sha256": "cee826c329aef3571993ab1ce5b86bc895267f9f8af53d525cf82a1288a3afa7",
+        "text": "刘禹锡字梦得，是唐代诗人。他喜欢从旧地写到岁月的变化，也能从困境中看见新生。写到病树，他的目光还看见了前方万木逢春。"
+      }
+    }
+  },
+  "note": {
+    "text": "当年战船沿江而下，吴国横江的铁锁也没能拦住。如今古战场只剩芦荻在秋风中摇动。山川依旧，曾经的攻守胜负都已成为往事。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=56",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=96",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=56"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "刘禹锡",
+    "text": "刘禹锡字梦得，是唐代诗人。他喜欢从旧地写到岁月的变化，也能从困境中看见新生。写到病树，他的目光还看见了前方万木逢春。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=33606"
+  }
+}
