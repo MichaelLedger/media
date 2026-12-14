@@ -1,0 +1,194 @@
+{
+  "readings": [
+    {
+      "text": "咏柳",
+      "pinyin": [
+        "yong3",
+        "liu3"
+      ]
+    },
+    {
+      "text": "唐贺知章",
+      "pinyin": [
+        "tang2",
+        "he4",
+        "zhi1",
+        "zhang1"
+      ]
+    },
+    {
+      "text": "碧玉妆成一树高",
+      "pinyin": [
+        "bi4",
+        "yu4",
+        "zhuang1",
+        "cheng2",
+        "yi2",
+        "shu4",
+        "gao1"
+      ]
+    },
+    {
+      "text": "万条垂下绿丝绦",
+      "pinyin": [
+        "wan4",
+        "tiao2",
+        "chui2",
+        "xia4",
+        "lü4",
+        "si1",
+        "tao1"
+      ]
+    },
+    {
+      "text": "不知细叶谁裁出",
+      "pinyin": [
+        "bu4",
+        "zhi1",
+        "xi4",
+        "ye4",
+        "shei2",
+        "cai2",
+        "chu1"
+      ]
+    },
+    {
+      "text": "二月春风似剪刀",
+      "pinyin": [
+        "er4",
+        "yue4",
+        "chun1",
+        "feng1",
+        "si4",
+        "jian3",
+        "dao1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-6992ad222ef2.wav",
+        "sha256": "6992ad222ef2c94b5d210478a0c66cea92c17c7c785a52dd226617951c64e407",
+        "starts": [
+          0.18,
+          0.62,
+          1.68,
+          2.6,
+          2.96,
+          3.32,
+          4.4,
+          4.68,
+          4.98,
+          5.34,
+          5.72,
+          6.12,
+          6.54,
+          7.48,
+          7.82,
+          8.2,
+          8.52,
+          8.82,
+          9.18,
+          9.44,
+          10.62,
+          10.92,
+          11.22,
+          11.46,
+          11.76,
+          12.06,
+          12.44,
+          13.24,
+          13.62,
+          14.06,
+          14.5,
+          14.98,
+          15.3,
+          15.76
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-c61bd5764915.wav",
+        "sha256": "c61bd57649150daa44fd3c5722200384430389c38d2342d36fd9fa538fddc2c8",
+        "text": "柳树像一棵碧玉，垂下的枝条又像无数绿色的丝带。那一片片细叶是谁裁的？诗人把二月的春风想成一把灵巧的剪刀。",
+        "starts": [
+          0.16,
+          0.46,
+          0.7,
+          0.9,
+          1.08,
+          1.28,
+          1.54,
+          2.28,
+          2.56,
+          2.68,
+          2.8,
+          3.02,
+          3.36,
+          3.56,
+          3.76,
+          3.98,
+          4.14,
+          4.36,
+          4.46,
+          4.66,
+          4.86,
+          5.8,
+          5.96,
+          6.12,
+          6.32,
+          6.58,
+          6.8,
+          7.22,
+          7.42,
+          7.72,
+          7.92,
+          9.0,
+          9.18,
+          9.36,
+          9.54,
+          9.74,
+          9.86,
+          10.04,
+          10.32,
+          10.76,
+          10.96,
+          11.12,
+          11.26,
+          11.4,
+          11.62,
+          11.74,
+          11.84,
+          12.06
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-f6bedd165d6b.wav",
+        "sha256": "f6bedd165d6b4e31e9612a2b2a34dc82ffefffe43077cc61973fcab69a9387d1",
+        "text": "贺知章字季真，是唐代诗人。他晚年回到故乡，写下《回乡偶书》。他也善于想象，把柳条写成丝带，把春风写成裁出细叶的剪刀。"
+      }
+    }
+  },
+  "note": {
+    "text": "柳树像一棵碧玉，垂下的枝条又像无数绿色的丝带。那一片片细叶是谁裁的？诗人把二月的春风想成一把灵巧的剪刀。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_015.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/4748e233-aaee-437b-ad3b-adac2e8eece2.pkg/pdf.pdf#page=7",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_015.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "贺知章",
+    "text": "贺知章字季真，是唐代诗人。他晚年回到故乡，写下《回乡偶书》。他也善于想象，把柳条写成丝带，把春风写成裁出细叶的剪刀。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=15353"
+  }
+}
