@@ -1,0 +1,192 @@
+{
+  "readings": [
+    {
+      "text": "夜上受降城闻笛",
+      "pinyin": [
+        "ye4",
+        "shang4",
+        "shou4",
+        "xiang2",
+        "cheng2",
+        "wen2",
+        "di2"
+      ]
+    },
+    {
+      "text": "唐李益",
+      "pinyin": [
+        "tang2",
+        "li3",
+        "yi4"
+      ]
+    },
+    {
+      "text": "回乐烽前沙似雪",
+      "pinyin": [
+        "hui2",
+        "le4",
+        "feng1",
+        "qian2",
+        "sha1",
+        "si4",
+        "xue3"
+      ]
+    },
+    {
+      "text": "受降城外月如霜",
+      "pinyin": [
+        "shou4",
+        "xiang2",
+        "cheng2",
+        "wai4",
+        "yue4",
+        "ru2",
+        "shuang1"
+      ]
+    },
+    {
+      "text": "不知何处吹芦管",
+      "pinyin": [
+        "bu4",
+        "zhi1",
+        "he2",
+        "chu4",
+        "chui1",
+        "lu2",
+        "guan3"
+      ]
+    },
+    {
+      "text": "一夜征人尽望乡",
+      "pinyin": [
+        "yi2",
+        "ye4",
+        "zheng1",
+        "ren2",
+        "jin3",
+        "wang4",
+        "xiang1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-4cef55f085ab.wav",
+        "sha256": "4cef55f085ab81e5222d6c65b6ef4e4ab7ca1c2ea5e0fd94af3c9bce7d66bc37",
+        "starts": [
+          0.06,
+          0.54,
+          0.98,
+          1.42,
+          1.9,
+          2.54,
+          3.26,
+          5.16,
+          6.22,
+          6.76,
+          8.0,
+          8.48,
+          8.84,
+          9.2,
+          9.7,
+          10.22,
+          10.64,
+          12.02,
+          12.52,
+          12.9,
+          13.24,
+          14.36,
+          15.04,
+          15.84,
+          17.64,
+          17.94,
+          18.24,
+          18.64,
+          19.42,
+          19.98,
+          20.48,
+          23.4,
+          24.0,
+          24.54,
+          25.16,
+          26.08,
+          27.18,
+          28.38
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-399c18dc8d05.wav",
+        "sha256": "399c18dc8d0586f57b58a054c1f9100fdaf74cb4303e507d2052068995fddfa6",
+        "text": "城外沙地白得像雪，月光冷得像霜。夜里不知从哪里传来芦笛声，守边的将士听了，都望向故乡。",
+        "starts": [
+          0.16,
+          0.44,
+          0.68,
+          0.94,
+          1.2,
+          1.36,
+          1.5,
+          1.76,
+          2.38,
+          2.56,
+          2.74,
+          2.92,
+          3.08,
+          3.34,
+          4.28,
+          4.4,
+          4.54,
+          4.68,
+          4.84,
+          5.02,
+          5.2,
+          5.36,
+          5.52,
+          5.68,
+          5.86,
+          6.1,
+          6.62,
+          6.82,
+          6.96,
+          7.06,
+          7.3,
+          7.46,
+          7.74,
+          8.12,
+          8.28,
+          8.52,
+          8.68,
+          8.92
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-90976bc5f332.wav",
+        "sha256": "90976bc5f3325ea90b1de794ce5c9ed3a6e5df0047fe5f821e8ed8691d327d57",
+        "text": "李益是唐代诗人，写过许多边塞题材的作品。他笔下夜里的笛声穿过雪白的沙地，把许多守边人共同的乡愁连在一起。"
+      }
+    }
+  },
+  "note": {
+    "text": "城外沙地白得像雪，月光冷得像霜。夜里不知从哪里传来芦笛声，守边的将士听了，都望向故乡。",
+    "source": "https://www.nmwuchuan.jcy.gov.cn/bydt/202412/t20241218_6766286.shtml",
+    "sourceName": "武川县人民检察院"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8b9c7052-add4-4744-ab04-69d6c180d5d9.pkg/pdf.pdf#page=71",
+    "explanationSource": "https://www.nmwuchuan.jcy.gov.cn/bydt/202412/t20241218_6766286.shtml"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李益",
+    "text": "李益是唐代诗人，写过许多边塞题材的作品。他笔下夜里的笛声穿过雪白的沙地，把许多守边人共同的乡愁连在一起。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=33487"
+  }
+}
