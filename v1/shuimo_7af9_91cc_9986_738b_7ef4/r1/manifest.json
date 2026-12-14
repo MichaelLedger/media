@@ -1,0 +1,165 @@
+{
+  "readings": [
+    {
+      "text": "竹里馆",
+      "pinyin": [
+        "zhu2",
+        "li3",
+        "guan3"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "独坐幽篁里弹琴复长啸",
+      "pinyin": [
+        "du2",
+        "zuo4",
+        "you1",
+        "huang2",
+        "li3",
+        "tan2",
+        "qin2",
+        "fu4",
+        "chang2",
+        "xiao4"
+      ]
+    },
+    {
+      "text": "深林人不知明月来相照",
+      "pinyin": [
+        "shen1",
+        "lin2",
+        "ren2",
+        "bu4",
+        "zhi1",
+        "ming2",
+        "yue4",
+        "lai2",
+        "xiang1",
+        "zhao4"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-8a941a6076a4.wav",
+        "sha256": "8a941a6076a423abbaff34066cfe88c697d4196567c9a31fa63ac03e3fd0909f",
+        "starts": [
+          0.16,
+          0.36,
+          0.56,
+          1.24,
+          1.9,
+          2.14,
+          2.98,
+          3.28,
+          3.52,
+          3.86,
+          4.12,
+          4.7,
+          5.04,
+          5.36,
+          5.54,
+          5.84,
+          6.56,
+          6.84,
+          7.06,
+          7.26,
+          7.46,
+          8.08,
+          8.4,
+          8.62,
+          8.86,
+          9.12
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-c63929e06613.wav",
+        "sha256": "c63929e06613fcfdf11e3ca2b0f1b299645c02152a7e322c86bef0def279043b",
+        "text": "诗人独自坐在幽深的竹林里，弹一会儿琴，再放声长啸。没有别人知道他在这里，明月却像朋友一样，悄悄来陪他。",
+        "starts": [
+          0.24,
+          0.44,
+          0.72,
+          0.98,
+          1.12,
+          1.3,
+          1.46,
+          1.68,
+          1.86,
+          1.98,
+          2.18,
+          2.42,
+          3.08,
+          3.28,
+          3.48,
+          3.58,
+          3.72,
+          4.32,
+          4.58,
+          4.8,
+          5.04,
+          5.36,
+          6.12,
+          6.32,
+          6.48,
+          6.6,
+          6.78,
+          6.88,
+          7.04,
+          7.18,
+          7.32,
+          7.52,
+          8.04,
+          8.34,
+          8.6,
+          8.74,
+          8.92,
+          9.18,
+          9.32,
+          9.46,
+          10.04,
+          10.32,
+          10.5,
+          10.7,
+          11.0
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-cc07e08752bb.wav",
+        "sha256": "cc07e08752bb2b62acc7f27f9bfc248cd59df32db917314acd8b57d13a13d802",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "诗人独自坐在幽深的竹林里，弹一会儿琴，再放声长啸。没有别人知道他在这里，明月却像朋友一样，悄悄来陪他。",
+    "source": "https://sxss.ntu.edu.cn/2018/0301/c6266a165787/page.htm",
+    "sourceName": "sxss.ntu.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://sxss.ntu.edu.cn/2018/0301/c6266a165787/page.htm",
+    "explanationSource": "https://sxss.ntu.edu.cn/2018/0301/c6266a165787/page.htm"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
