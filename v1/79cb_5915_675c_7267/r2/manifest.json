@@ -1,0 +1,186 @@
+{
+  "readings": [
+    {
+      "text": "秋夕",
+      "pinyin": [
+        "qiu1",
+        "xi1"
+      ]
+    },
+    {
+      "text": "唐杜牧",
+      "pinyin": [
+        "tang2",
+        "du4",
+        "mu4"
+      ]
+    },
+    {
+      "text": "银烛秋光冷画屏",
+      "pinyin": [
+        "yin2",
+        "zhu2",
+        "qiu1",
+        "guang1",
+        "leng3",
+        "hua4",
+        "ping2"
+      ]
+    },
+    {
+      "text": "轻罗小扇扑流萤",
+      "pinyin": [
+        "qing1",
+        "luo2",
+        "xiao3",
+        "shan4",
+        "pu1",
+        "liu2",
+        "ying2"
+      ]
+    },
+    {
+      "text": "天阶夜色凉如水",
+      "pinyin": [
+        "tian1",
+        "jie1",
+        "ye4",
+        "se4",
+        "liang2",
+        "ru2",
+        "shui3"
+      ]
+    },
+    {
+      "text": "卧看牵牛织女星",
+      "pinyin": [
+        "wo4",
+        "kan4",
+        "qian1",
+        "niu2",
+        "zhi1",
+        "nü3",
+        "xing1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-6eb6873394bd.wav",
+        "sha256": "6eb6873394bdf21732e6df1229d16fa073b43008771b14b11864e12e056ebc41",
+        "starts": [
+          0.16,
+          1.42,
+          2.64,
+          3.88,
+          4.36,
+          6.12,
+          6.62,
+          7.1,
+          7.48,
+          8.52,
+          9.16,
+          9.62,
+          11.56,
+          12.04,
+          12.56,
+          13.12,
+          14.16,
+          15.08,
+          15.8,
+          18.26,
+          18.9,
+          19.34,
+          19.9,
+          20.7,
+          21.48,
+          21.98,
+          23.7,
+          24.3,
+          25.28,
+          25.92,
+          27.1,
+          27.82,
+          28.64
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-07d5693d696e.wav",
+        "sha256": "07d5693d696e7f550ecda14128a6f07f4cbc11f667d613eb2d1cf93187087828",
+        "text": "秋夜里烛光映着画屏，宫中女子用小扇轻扑流萤。夜深，石阶凉得像水，她仍望着天上的牵牛星和织女星。",
+        "starts": [
+          0.28,
+          0.68,
+          0.98,
+          1.82,
+          2.22,
+          2.54,
+          2.8,
+          3.06,
+          3.38,
+          4.52,
+          4.72,
+          4.98,
+          5.34,
+          5.82,
+          6.08,
+          6.44,
+          6.82,
+          7.08,
+          7.28,
+          7.52,
+          8.36,
+          8.66,
+          9.24,
+          9.52,
+          9.7,
+          9.88,
+          10.04,
+          10.36,
+          10.86,
+          11.02,
+          11.2,
+          11.38,
+          11.54,
+          11.74,
+          11.88,
+          12.02,
+          12.16,
+          12.4,
+          12.58,
+          12.76,
+          12.88,
+          13.12
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-ee2cbf671447.wav",
+        "sha256": "ee2cbf671447829deddda1ff1850d73f30235ed2a685751dafe4ad4e76b5d88d",
+        "text": "杜牧字牧之，是晚唐诗人。他喜欢在眼前的风景中寻找历史的痕迹。一段断戟、一支旧曲，都可能使他想到一个时代的兴亡。"
+      }
+    }
+  },
+  "note": {
+    "text": "秋夜里烛光映着画屏，宫中女子用小扇轻扑流萤。夜深，石阶凉得像水，她仍望着天上的牵牛星和织女星。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_066.pdf#page=1",
+    "sourceName": "www.edb.gov.hk"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8b9c7052-add4-4744-ab04-69d6c180d5d9.pkg/pdf.pdf#page=126",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_066.pdf#page=1"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "杜牧",
+    "text": "杜牧字牧之，是晚唐诗人。他喜欢在眼前的风景中寻找历史的痕迹。一段断戟、一支旧曲，都可能使他想到一个时代的兴亡。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=21194"
+  }
+}
