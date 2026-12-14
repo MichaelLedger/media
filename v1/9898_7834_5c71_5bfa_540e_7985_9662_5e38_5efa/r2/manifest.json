@@ -1,0 +1,221 @@
+{
+  "readings": [
+    {
+      "text": "题破山寺后禅院",
+      "pinyin": [
+        "ti2",
+        "po4",
+        "shan1",
+        "si4",
+        "hou4",
+        "chan2",
+        "yuan4"
+      ]
+    },
+    {
+      "text": "唐常建",
+      "pinyin": [
+        "tang2",
+        "chang2",
+        "jian4"
+      ]
+    },
+    {
+      "text": "清晨入古寺初日照高林",
+      "pinyin": [
+        "qing1",
+        "chen2",
+        "ru4",
+        "gu3",
+        "si4",
+        "chu1",
+        "ri4",
+        "zhao4",
+        "gao1",
+        "lin2"
+      ]
+    },
+    {
+      "text": "曲径通幽处禅房花木深",
+      "pinyin": [
+        "qu1",
+        "jing4",
+        "tong1",
+        "you1",
+        "chu4",
+        "chan2",
+        "fang2",
+        "hua1",
+        "mu4",
+        "shen1"
+      ]
+    },
+    {
+      "text": "山光悦鸟性潭影空人心",
+      "pinyin": [
+        "shan1",
+        "guang1",
+        "yue4",
+        "niao3",
+        "xing4",
+        "tan2",
+        "ying3",
+        "kong1",
+        "ren2",
+        "xin1"
+      ]
+    },
+    {
+      "text": "万籁此都寂但余钟磬音",
+      "pinyin": [
+        "wan4",
+        "lai4",
+        "ci3",
+        "dou1",
+        "ji4",
+        "dan4",
+        "yu2",
+        "zhong1",
+        "qing4",
+        "yin1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-2f96e5cc1b7c.wav",
+        "sha256": "2f96e5cc1b7c9a5a659eba1ee867a182e497f1bf7d436df551391b07e0ba07a9",
+        "starts": [
+          0.08,
+          0.64,
+          1.32,
+          1.86,
+          2.34,
+          2.94,
+          3.42,
+          5.02,
+          6.24,
+          6.64,
+          8.86,
+          9.4,
+          10.04,
+          10.44,
+          10.88,
+          11.94,
+          12.58,
+          13.18,
+          13.9,
+          14.7,
+          19.2,
+          20.08,
+          20.84,
+          21.72,
+          22.46,
+          23.92,
+          24.62,
+          25.3,
+          25.88,
+          26.8,
+          29.18,
+          29.78,
+          30.64,
+          31.24,
+          31.94,
+          33.24,
+          33.98,
+          34.86,
+          35.84,
+          36.74,
+          38.1,
+          38.76,
+          39.64,
+          40.3,
+          41.04,
+          42.3,
+          43.02,
+          44.2,
+          45.2,
+          46.42
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-af455f548593.wav",
+        "sha256": "af455f5485939cb952a52cf185b4e17f7d30ff6b4bf2f4a61164a8982bb72e30",
+        "text": "清晨走过古寺，弯曲的小路通向花木深处的禅房。山光潭影使人心静，周围万籁俱寂，只听见寺里的钟磬声。",
+        "starts": [
+          0.2,
+          0.6,
+          0.96,
+          1.2,
+          1.38,
+          1.68,
+          2.3,
+          2.5,
+          2.62,
+          2.74,
+          2.96,
+          3.2,
+          3.34,
+          3.5,
+          3.64,
+          3.78,
+          3.96,
+          4.06,
+          4.18,
+          4.4,
+          5.4,
+          5.62,
+          5.84,
+          6.06,
+          6.26,
+          6.4,
+          6.58,
+          6.76,
+          7.38,
+          7.52,
+          7.68,
+          7.86,
+          8.02,
+          8.18,
+          8.7,
+          8.8,
+          8.94,
+          9.14,
+          9.26,
+          9.38,
+          9.48,
+          9.66,
+          9.84
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-27cdbb20aaf9.wav",
+        "sha256": "27cdbb20aaf96184011bb61d57230b0c92a52f3841a5a7690205d778304780dd",
+        "text": "常建是唐代诗人，善于写幽静的山林。他笔下的古寺有曲折的小路、深处的花木，还有在寂静中传来的钟磬声。"
+      }
+    }
+  },
+  "note": {
+    "text": "清晨走过古寺，弯曲的小路通向花木深处的禅房。山光潭影使人心静，周围万籁俱寂，只听见寺里的钟磬声。",
+    "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202303/100759e730bd489baf627c9d07670ad9.shtml",
+    "sourceName": "dfzb.suzhou.gov.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v3.ykt.cbern.com.cn/65/document/030cc3fde02044ef992260b739792925/pdf.pdf#page=146",
+    "explanationSource": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202303/100759e730bd489baf627c9d07670ad9.shtml"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "常建",
+    "text": "常建是唐代诗人，善于写幽静的山林。他笔下的古寺有曲折的小路、深处的花木，还有在寂静中传来的钟磬声。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=94489"
+  }
+}
