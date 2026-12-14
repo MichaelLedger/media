@@ -1,0 +1,379 @@
+{
+  "readings": [
+    {
+      "text": "雨霖铃",
+      "pinyin": [
+        "yu3",
+        "lin2",
+        "ling2"
+      ]
+    },
+    {
+      "text": "北宋柳永",
+      "pinyin": [
+        "bei3",
+        "song4",
+        "liu3",
+        "yong3"
+      ]
+    },
+    {
+      "text": "寒蝉凄切",
+      "pinyin": [
+        "han2",
+        "chan2",
+        "qi1",
+        "qie4"
+      ]
+    },
+    {
+      "text": "对长亭晚骤雨初歇",
+      "pinyin": [
+        "dui4",
+        "chang2",
+        "ting2",
+        "wan3",
+        "zhou4",
+        "yu3",
+        "chu1",
+        "xie1"
+      ]
+    },
+    {
+      "text": "都门帐饮无绪留恋处兰舟催发",
+      "pinyin": [
+        "du1",
+        "men2",
+        "zhang4",
+        "yin3",
+        "wu2",
+        "xu4",
+        "liu2",
+        "lian4",
+        "chu4",
+        "lan2",
+        "zhou1",
+        "cui1",
+        "fa1"
+      ]
+    },
+    {
+      "text": "执手相看泪眼竟无语凝噎",
+      "pinyin": [
+        "zhi2",
+        "shou3",
+        "xiang1",
+        "kan4",
+        "lei4",
+        "yan3",
+        "jing4",
+        "wu2",
+        "yu3",
+        "ning2",
+        "ye1"
+      ]
+    },
+    {
+      "text": "念去去千里烟波暮霭沉沉楚天阔",
+      "pinyin": [
+        "nian4",
+        "qu4",
+        "qu4",
+        "qian1",
+        "li3",
+        "yan1",
+        "bo1",
+        "mu4",
+        "ai3",
+        "chen2",
+        "chen2",
+        "chu3",
+        "tian1",
+        "kuo4"
+      ]
+    },
+    {
+      "text": "多情自古伤离别",
+      "pinyin": [
+        "duo1",
+        "qing2",
+        "zi4",
+        "gu3",
+        "shang1",
+        "li2",
+        "bie2"
+      ]
+    },
+    {
+      "text": "更那堪冷落清秋节",
+      "pinyin": [
+        "geng4",
+        "na4",
+        "kan1",
+        "leng3",
+        "luo4",
+        "qing1",
+        "qiu1",
+        "jie2"
+      ]
+    },
+    {
+      "text": "今宵酒醒何处杨柳岸晓风残月",
+      "pinyin": [
+        "jin1",
+        "xiao1",
+        "jiu3",
+        "xing3",
+        "he2",
+        "chu4",
+        "yang2",
+        "liu3",
+        "an4",
+        "xiao3",
+        "feng1",
+        "can2",
+        "yue4"
+      ]
+    },
+    {
+      "text": "此去经年应是良辰好景虚设",
+      "pinyin": [
+        "ci3",
+        "qu4",
+        "jing1",
+        "nian2",
+        "ying1",
+        "shi4",
+        "liang2",
+        "chen2",
+        "hao3",
+        "jing3",
+        "xu1",
+        "she4"
+      ]
+    },
+    {
+      "text": "便纵有千种风情更与何人说",
+      "pinyin": [
+        "bian4",
+        "zong4",
+        "you3",
+        "qian1",
+        "zhong3",
+        "feng1",
+        "qing2",
+        "geng4",
+        "yu3",
+        "he2",
+        "ren2",
+        "shuo1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-82bfca5be36e.wav",
+        "sha256": "82bfca5be36e1eeba9676e3d893060f383fee40021ed54468f12cee653482d39",
+        "starts": [
+          0.16,
+          0.48,
+          0.72,
+          1.44,
+          1.76,
+          2.2,
+          2.48,
+          3.16,
+          3.5,
+          3.78,
+          4.04,
+          4.7,
+          4.96,
+          5.26,
+          5.5,
+          6.1,
+          6.34,
+          6.6,
+          6.88,
+          7.5,
+          7.7,
+          7.98,
+          8.22,
+          8.46,
+          8.76,
+          9.34,
+          9.6,
+          9.88,
+          10.5,
+          10.74,
+          10.98,
+          11.26,
+          11.74,
+          11.98,
+          12.24,
+          12.46,
+          12.68,
+          12.92,
+          13.48,
+          13.74,
+          13.98,
+          14.14,
+          14.44,
+          14.98,
+          15.28,
+          15.52,
+          16.02,
+          16.24,
+          16.4,
+          16.68,
+          17.14,
+          17.32,
+          17.56,
+          17.8,
+          18.04,
+          18.24,
+          18.5,
+          19.06,
+          19.3,
+          19.56,
+          19.7,
+          19.94,
+          20.14,
+          20.34,
+          20.9,
+          21.1,
+          21.34,
+          21.84,
+          22.02,
+          22.26,
+          22.5,
+          22.72,
+          23.24,
+          23.48,
+          23.7,
+          23.9,
+          24.1,
+          24.38,
+          24.84,
+          25.04,
+          25.26,
+          25.68,
+          25.96,
+          26.16,
+          26.38,
+          26.86,
+          27.08,
+          27.28,
+          27.5,
+          28.04,
+          28.26,
+          28.4,
+          28.68,
+          29.24,
+          29.48,
+          29.7,
+          29.94,
+          30.36,
+          30.6,
+          30.8,
+          31.02,
+          31.24,
+          31.44,
+          31.7,
+          32.2,
+          32.4,
+          32.58,
+          32.76,
+          32.98
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-7b5bc60e4406.wav",
+        "sha256": "7b5bc60e440681bdd75077949c63db52900445cc31d34cfa41fa5f08efb9fa68",
+        "text": "骤雨刚停，船家已经催促启程，两个人握着手，含泪说不出话。词人想到酒醒时只剩杨柳、晓风和残月，此后的良辰美景又能与谁分享？",
+        "starts": [
+          0.16,
+          0.38,
+          0.54,
+          0.8,
+          1.58,
+          1.8,
+          2.0,
+          2.14,
+          2.36,
+          2.56,
+          2.74,
+          2.88,
+          3.64,
+          3.84,
+          3.94,
+          4.08,
+          4.24,
+          4.46,
+          4.9,
+          5.12,
+          5.3,
+          5.46,
+          5.6,
+          5.78,
+          6.66,
+          6.78,
+          6.98,
+          7.16,
+          7.34,
+          7.58,
+          7.82,
+          8.04,
+          8.2,
+          8.38,
+          8.62,
+          9.24,
+          9.52,
+          9.7,
+          9.86,
+          10.06,
+          10.98,
+          11.14,
+          11.26,
+          11.36,
+          11.6,
+          11.76,
+          12.0,
+          12.36,
+          12.5,
+          12.64,
+          12.78,
+          13.02,
+          13.22
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-35ce20bdafc2.wav",
+        "sha256": "35ce20bdafc20dc0fb7510aa2c38c6f2448e1ff86c8bf403c8eb1ea7d820a5ad",
+        "text": "柳永是北宋词人，擅长写可配乐歌唱的长调。他常把告别和行旅铺写成接连出现的场景，让读者听见声音，也跟着人物的心思走向远方。"
+      }
+    }
+  },
+  "note": {
+    "text": "骤雨刚停，船家已经催促启程，两个人握着手，含泪说不出话。词人想到酒醒时只剩杨柳、晓风和残月，此后的良辰美景又能与谁分享？",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P051_201704.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=102",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P051_201704.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "柳永",
+    "text": "柳永是北宋词人，擅长写可配乐歌唱的长调。他常把告别和行旅铺写成接连出现的场景，让读者听见声音，也跟着人物的心思走向远方。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=43739"
+  }
+}
