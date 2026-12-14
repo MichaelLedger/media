@@ -1,0 +1,161 @@
+{
+  "readings": [
+    {
+      "text": "静夜思",
+      "pinyin": [
+        "jing4",
+        "ye4",
+        "si1"
+      ]
+    },
+    {
+      "text": "唐李白",
+      "pinyin": [
+        "tang2",
+        "li3",
+        "bai2"
+      ]
+    },
+    {
+      "text": "床前明月光",
+      "pinyin": [
+        "chuang2",
+        "qian2",
+        "ming2",
+        "yue4",
+        "guang1"
+      ]
+    },
+    {
+      "text": "疑是地上霜",
+      "pinyin": [
+        "yi2",
+        "shi4",
+        "di4",
+        "shang4",
+        "shuang1"
+      ]
+    },
+    {
+      "text": "举头望明月",
+      "pinyin": [
+        "ju3",
+        "tou2",
+        "wang4",
+        "ming2",
+        "yue4"
+      ]
+    },
+    {
+      "text": "低头思故乡",
+      "pinyin": [
+        "di1",
+        "tou2",
+        "si1",
+        "gu4",
+        "xiang1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-3fc0f4989592.wav",
+        "sha256": "3fc0f4989592bca390a7359047938161a88b17f37ec0f8c5a626224539a448a8",
+        "starts": [
+          0.06,
+          0.36,
+          0.78,
+          1.96,
+          3.14,
+          3.36,
+          4.62,
+          5.0,
+          5.3,
+          5.62,
+          5.92,
+          6.86,
+          7.2,
+          7.96,
+          8.32,
+          8.72,
+          9.72,
+          10.04,
+          10.64,
+          11.26,
+          11.9,
+          12.82,
+          13.34,
+          14.4,
+          15.08,
+          15.76
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-c75877fc60b7.wav",
+        "sha256": "c75877fc60b724e9bbcb46a4b7b702a805a91f9620cd986fe51ed076e08b2ffe",
+        "text": "月光洒在床前，白得像一层霜。诗人抬头看月亮，又低下头，想起了远方的家乡。",
+        "starts": [
+          0.14,
+          0.5,
+          0.8,
+          1.02,
+          1.22,
+          1.54,
+          2.2,
+          2.44,
+          2.6,
+          2.78,
+          2.94,
+          3.32,
+          4.22,
+          4.36,
+          4.58,
+          4.8,
+          5.0,
+          5.22,
+          5.46,
+          6.12,
+          6.28,
+          6.48,
+          6.68,
+          7.52,
+          7.8,
+          7.94,
+          8.08,
+          8.34,
+          8.48,
+          8.6,
+          8.92
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-4da7c142a055.wav",
+        "sha256": "4da7c142a055d56a3d081f64f6cb76879194568a97063ae7174eddd82bccb7f0",
+        "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。"
+      }
+    }
+  },
+  "note": {
+    "text": "月光洒在床前，白得像一层霜。诗人抬头看月亮，又低下头，想起了远方的家乡。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=50",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=8",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=50"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李白",
+    "text": "李白字太白，号青莲居士，唐代诗人。他游历山川，常把月亮、流水和远行写进诗里。《静夜思》里，月光让他想家；《望庐山瀑布》里，瀑布又像从天上落下的银河。同一位诗人，既能轻声说心事，也能展开奇妙的想象。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32540"
+  }
+}
