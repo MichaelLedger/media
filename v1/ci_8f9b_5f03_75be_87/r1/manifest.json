@@ -1,0 +1,299 @@
+{
+  "readings": [
+    {
+      "text": "青玉案",
+      "pinyin": [
+        "qing1",
+        "yu4",
+        "an4"
+      ]
+    },
+    {
+      "text": "南宋辛弃疾",
+      "pinyin": [
+        "nan2",
+        "song4",
+        "xin1",
+        "qi4",
+        "ji2"
+      ]
+    },
+    {
+      "text": "东风夜放花千树",
+      "pinyin": [
+        "dong1",
+        "feng1",
+        "ye4",
+        "fang4",
+        "hua1",
+        "qian1",
+        "shu4"
+      ]
+    },
+    {
+      "text": "更吹落星如雨",
+      "pinyin": [
+        "geng4",
+        "chui1",
+        "luo4",
+        "xing1",
+        "ru2",
+        "yu3"
+      ]
+    },
+    {
+      "text": "宝马雕车香满路",
+      "pinyin": [
+        "bao3",
+        "ma3",
+        "diao1",
+        "che1",
+        "xiang1",
+        "man3",
+        "lu4"
+      ]
+    },
+    {
+      "text": "凤箫声动玉壶光转一夜鱼龙舞",
+      "pinyin": [
+        "feng4",
+        "xiao1",
+        "sheng1",
+        "dong4",
+        "yu4",
+        "hu2",
+        "guang1",
+        "zhuan3",
+        "yi2",
+        "ye4",
+        "yu2",
+        "long2",
+        "wu3"
+      ]
+    },
+    {
+      "text": "蛾儿雪柳黄金缕",
+      "pinyin": [
+        "e2",
+        "er2",
+        "xue3",
+        "liu3",
+        "huang2",
+        "jin1",
+        "lü3"
+      ]
+    },
+    {
+      "text": "笑语盈盈暗香去",
+      "pinyin": [
+        "xiao4",
+        "yu3",
+        "ying2",
+        "ying2",
+        "an4",
+        "xiang1",
+        "qu4"
+      ]
+    },
+    {
+      "text": "众里寻他千百度",
+      "pinyin": [
+        "zhong4",
+        "li3",
+        "xun2",
+        "ta1",
+        "qian1",
+        "bai3",
+        "du4"
+      ]
+    },
+    {
+      "text": "蓦然回首那人却在灯火阑珊处",
+      "pinyin": [
+        "mo4",
+        "ran2",
+        "hui2",
+        "shou3",
+        "na4",
+        "ren2",
+        "que4",
+        "zai4",
+        "deng1",
+        "huo3",
+        "lan2",
+        "shan1",
+        "chu4"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-2e652a7f86fb.wav",
+        "sha256": "2e652a7f86fb18d9c8cafe05a40a07614950cbff42b8c7df5662b6dd23b432ad",
+        "starts": [
+          0.22,
+          0.46,
+          0.68,
+          1.28,
+          1.56,
+          2.1,
+          2.36,
+          2.54,
+          3.06,
+          3.3,
+          3.5,
+          3.76,
+          4.02,
+          4.26,
+          4.54,
+          4.98,
+          5.26,
+          5.46,
+          5.92,
+          6.16,
+          6.36,
+          6.88,
+          7.08,
+          7.26,
+          7.52,
+          7.68,
+          7.88,
+          8.08,
+          8.6,
+          8.8,
+          9.0,
+          9.2,
+          9.62,
+          9.8,
+          10.0,
+          10.28,
+          10.72,
+          10.88,
+          11.04,
+          11.2,
+          11.44,
+          11.86,
+          11.98,
+          12.24,
+          12.4,
+          12.7,
+          12.86,
+          13.06,
+          13.5,
+          13.74,
+          13.86,
+          14.08,
+          14.36,
+          14.6,
+          14.88,
+          15.3,
+          15.46,
+          15.64,
+          15.8,
+          16.0,
+          16.2,
+          16.4,
+          16.72,
+          16.9,
+          17.08,
+          17.28,
+          17.7,
+          17.82,
+          18.02,
+          18.16,
+          18.56,
+          18.72,
+          18.84,
+          19.02,
+          19.26
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-22676770c57f.wav",
+        "sha256": "22676770c57f2eab75cc0b98d2292baf882e78c3ac66790c65e77df6da570596",
+        "text": "元宵夜花灯灿烂，车马来往，人群里满是笑语和香气。词人反复寻找一个人，忽然回头，才发现那人安静地站在灯火稀疏的地方。",
+        "starts": [
+          0.14,
+          0.42,
+          0.68,
+          0.98,
+          1.22,
+          1.46,
+          1.7,
+          2.32,
+          2.54,
+          2.74,
+          2.94,
+          3.62,
+          3.88,
+          4.1,
+          4.28,
+          4.52,
+          4.7,
+          4.96,
+          5.14,
+          5.34,
+          5.64,
+          6.26,
+          6.42,
+          6.72,
+          6.96,
+          7.12,
+          7.28,
+          7.46,
+          7.58,
+          7.7,
+          8.28,
+          8.46,
+          8.68,
+          8.88,
+          9.4,
+          9.58,
+          9.72,
+          9.88,
+          10.04,
+          10.2,
+          10.4,
+          10.58,
+          10.7,
+          10.92,
+          11.04,
+          11.22,
+          11.4,
+          11.62,
+          11.8,
+          11.88,
+          12.1
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-1f1923890698.wav",
+        "sha256": "1f1923890698bf6a835d238dfeb3ecdbe57e29c6fc27815e0d7dc033462d899b",
+        "text": "辛弃疾字幼安，号稼轩，是南宋词人，年轻时曾参加抗金斗争。他的词既能写战马奔腾，也能静静写出元宵灯火里一个回头寻找的瞬间。"
+      }
+    }
+  },
+  "note": {
+    "text": "元宵夜花灯灿烂，车马来往，人群里满是笑语和香气。词人反复寻找一个人，忽然回头，才发现那人安静地站在灯火稀疏的地方。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/Booklet_KS4_uploadver2.pdf#page=61",
+    "sourceName": "www.edb.gov.hk"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=79",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/Booklet_KS4_uploadver2.pdf#page=61"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "辛弃疾",
+    "text": "辛弃疾字幼安，号稼轩，是南宋词人，年轻时曾参加抗金斗争。他的词既能写战马奔腾，也能静静写出元宵灯火里一个回头寻找的瞬间。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=30359"
+  }
+}
