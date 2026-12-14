@@ -1,0 +1,173 @@
+{
+  "readings": [
+    {
+      "text": "风",
+      "pinyin": [
+        "feng1"
+      ]
+    },
+    {
+      "text": "唐李峤",
+      "pinyin": [
+        "tang2",
+        "li3",
+        "qiao2"
+      ]
+    },
+    {
+      "text": "解落三秋叶",
+      "pinyin": [
+        "jie3",
+        "luo4",
+        "san1",
+        "qiu1",
+        "ye4"
+      ]
+    },
+    {
+      "text": "能开二月花",
+      "pinyin": [
+        "neng2",
+        "kai1",
+        "er4",
+        "yue4",
+        "hua1"
+      ]
+    },
+    {
+      "text": "过江千尺浪",
+      "pinyin": [
+        "guo4",
+        "jiang1",
+        "qian1",
+        "chi3",
+        "lang4"
+      ]
+    },
+    {
+      "text": "入竹万竿斜",
+      "pinyin": [
+        "ru4",
+        "zhu2",
+        "wan4",
+        "gan1",
+        "xie2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-83a2985cb313.wav",
+        "sha256": "83a2985cb3130be2cab6da9d3aa5edbaaedfacc33c2508a847b6df0bdfdb10f3",
+        "starts": [
+          0.26,
+          1.48,
+          2.62,
+          2.9,
+          4.22,
+          4.42,
+          4.68,
+          4.94,
+          5.26,
+          6.22,
+          6.48,
+          6.8,
+          7.06,
+          7.44,
+          8.44,
+          8.78,
+          9.12,
+          9.48,
+          9.82,
+          11.08,
+          11.44,
+          12.0,
+          12.48,
+          12.94
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-1e27b61c984c.wav",
+        "sha256": "1e27b61c984cf26d502efe614b9fd56a7eb6d29fb7ca9ed3ffe64c946b0ec5b1",
+        "text": "什么能吹落秋叶，催开春花，把江面掀成浪，把竹林吹得倾斜？诗里处处写它留下的痕迹，让人看见了本来看不见的风。",
+        "starts": [
+          0.22,
+          0.4,
+          0.52,
+          0.84,
+          1.1,
+          1.4,
+          1.78,
+          2.76,
+          3.0,
+          3.26,
+          3.6,
+          4.3,
+          4.48,
+          4.72,
+          4.96,
+          5.2,
+          5.52,
+          6.22,
+          6.44,
+          6.64,
+          6.88,
+          7.06,
+          7.24,
+          7.58,
+          8.7,
+          8.9,
+          9.16,
+          9.42,
+          9.64,
+          9.84,
+          9.98,
+          10.2,
+          10.36,
+          10.46,
+          10.82,
+          11.6,
+          11.78,
+          11.98,
+          12.22,
+          12.4,
+          12.62,
+          12.8,
+          13.06,
+          13.28,
+          13.4,
+          13.62,
+          13.86
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-f344b00c7013.wav",
+        "sha256": "f344b00c7013ff56ece89f7cd682f0313ca41fd81203f83c2863be8e283e772a",
+        "text": "李峤是唐代诗人，写过许多咏物诗。他细看事物给周围带来的变化，能借落叶、江浪和倾斜的竹子写出无形的风。"
+      }
+    }
+  },
+  "note": {
+    "text": "什么能吹落秋叶，催开春花，把江面掀成浪，把竹林吹得倾斜？诗里处处写它留下的痕迹，让人看见了本来看不见的风。",
+    "source": "https://hisu.edu.cn/info/545.html",
+    "sourceName": "hisu.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://hisu.edu.cn/info/545.html",
+    "explanationSource": "https://hisu.edu.cn/info/545.html"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "李峤",
+    "text": "李峤是唐代诗人，写过许多咏物诗。他细看事物给周围带来的变化，能借落叶、江浪和倾斜的竹子写出无形的风。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=31575"
+  }
+}
