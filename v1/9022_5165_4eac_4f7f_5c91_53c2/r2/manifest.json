@@ -1,0 +1,194 @@
+{
+  "readings": [
+    {
+      "text": "逢入京使",
+      "pinyin": [
+        "feng2",
+        "ru4",
+        "jing1",
+        "shi3"
+      ]
+    },
+    {
+      "text": "唐岑参",
+      "pinyin": [
+        "tang2",
+        "cen2",
+        "shen1"
+      ]
+    },
+    {
+      "text": "故园东望路漫漫",
+      "pinyin": [
+        "gu4",
+        "yuan2",
+        "dong1",
+        "wang4",
+        "lu4",
+        "man4",
+        "man4"
+      ]
+    },
+    {
+      "text": "双袖龙钟泪不干",
+      "pinyin": [
+        "shuang1",
+        "xiu4",
+        "long2",
+        "zhong1",
+        "lei4",
+        "bu2",
+        "gan4"
+      ]
+    },
+    {
+      "text": "马上相逢无纸笔",
+      "pinyin": [
+        "ma3",
+        "shang4",
+        "xiang1",
+        "feng2",
+        "wu2",
+        "zhi3",
+        "bi3"
+      ]
+    },
+    {
+      "text": "凭君传语报平安",
+      "pinyin": [
+        "ping2",
+        "jun1",
+        "chuan2",
+        "yu3",
+        "bao4",
+        "ping2",
+        "an1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-24aca6cdf3e5.wav",
+        "sha256": "24aca6cdf3e5250b10f2747ec8588b9ad2454a49ebccf11c58fb67a601d0a409",
+        "starts": [
+          0.14,
+          0.8,
+          1.28,
+          1.8,
+          2.52,
+          3.42,
+          3.84,
+          5.66,
+          6.04,
+          6.52,
+          6.88,
+          7.72,
+          8.18,
+          8.58,
+          10.2,
+          10.62,
+          11.0,
+          11.44,
+          12.24,
+          12.64,
+          12.98,
+          14.36,
+          14.76,
+          15.12,
+          15.54,
+          15.96,
+          16.38,
+          16.74,
+          17.82,
+          18.28,
+          18.72,
+          19.12,
+          20.38,
+          21.12,
+          21.8
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-e43786e75523.wav",
+        "sha256": "e43786e7552311faf1fa3787861d98ef48125d82796d1e26e244ff6ee036fe28",
+        "text": "回头向东望，离故乡已经很远了，眼泪沾湿衣袖。路上碰见进京的人，手边却没有纸笔，只好托他给家人捎一句平安。",
+        "starts": [
+          0.24,
+          0.52,
+          0.88,
+          1.22,
+          1.56,
+          2.36,
+          2.56,
+          2.78,
+          2.96,
+          3.06,
+          3.26,
+          3.48,
+          3.76,
+          4.46,
+          4.74,
+          4.98,
+          5.24,
+          5.44,
+          5.7,
+          6.64,
+          6.86,
+          7.08,
+          7.32,
+          7.52,
+          7.76,
+          7.96,
+          8.1,
+          9.0,
+          9.22,
+          9.42,
+          9.58,
+          9.7,
+          9.92,
+          10.14,
+          10.98,
+          11.16,
+          11.38,
+          11.6,
+          11.8,
+          11.94,
+          12.14,
+          12.36,
+          12.54,
+          12.66,
+          12.84,
+          13.08
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-1d39239a21e8.wav",
+        "sha256": "1d39239a21e80cb5ed73cde3ec4fb0397bdee7ad8481298e9f601332d4907f5c",
+        "text": "岑参是唐代边塞诗人，曾远赴西北。他熟悉边地的风雪和行旅，能把一夜之间积满树梢的大雪想象成盛开的梨花。"
+      }
+    }
+  },
+  "note": {
+    "text": "回头向东望，离故乡已经很远了，眼泪沾湿衣袖。路上碰见进京的人，手边却没有纸笔，只好托他给家人捎一句平安。",
+    "source": "https://xb.zzut.edu.cn/__local/B/B6/C7/1AD288F07670BB482ADE14EEF8B_EE4D6536_4F6446.pdf#page=9",
+    "sourceName": "xb.zzut.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v1.ykt.cbern.com.cn/65/document/206240c75072408bb343d0c403696efa/pdf.pdf#page=93",
+    "explanationSource": "https://xb.zzut.edu.cn/__local/B/B6/C7/1AD288F07670BB482ADE14EEF8B_EE4D6536_4F6446.pdf#page=9"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "岑参",
+    "text": "岑参是唐代边塞诗人，曾远赴西北。他熟悉边地的风雪和行旅，能把一夜之间积满树梢的大雪想象成盛开的梨花。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32583"
+  }
+}
