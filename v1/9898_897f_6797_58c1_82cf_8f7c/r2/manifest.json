@@ -1,0 +1,199 @@
+{
+  "readings": [
+    {
+      "text": "题西林壁",
+      "pinyin": [
+        "ti2",
+        "xi1",
+        "lin2",
+        "bi4"
+      ]
+    },
+    {
+      "text": "宋苏轼",
+      "pinyin": [
+        "song4",
+        "su1",
+        "shi4"
+      ]
+    },
+    {
+      "text": "横看成岭侧成峰",
+      "pinyin": [
+        "heng2",
+        "kan4",
+        "cheng2",
+        "ling3",
+        "ce4",
+        "cheng2",
+        "feng1"
+      ]
+    },
+    {
+      "text": "远近高低各不同",
+      "pinyin": [
+        "yuan3",
+        "jin4",
+        "gao1",
+        "di1",
+        "ge4",
+        "bu4",
+        "tong2"
+      ]
+    },
+    {
+      "text": "不识庐山真面目",
+      "pinyin": [
+        "bu4",
+        "shi2",
+        "lu2",
+        "shan1",
+        "zhen1",
+        "mian4",
+        "mu4"
+      ]
+    },
+    {
+      "text": "只缘身在此山中",
+      "pinyin": [
+        "zhi3",
+        "yuan2",
+        "shen1",
+        "zai4",
+        "ci3",
+        "shan1",
+        "zhong1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-d12da6ebe307.wav",
+        "sha256": "d12da6ebe307cd47cf0b8e320a57392e1ecb0fc42501ae32f505faa6c2dfff31",
+        "starts": [
+          0.08,
+          0.48,
+          0.8,
+          1.2,
+          2.58,
+          3.58,
+          4.12,
+          5.58,
+          6.38,
+          7.08,
+          7.58,
+          8.3,
+          8.96,
+          9.8,
+          13.46,
+          14.1,
+          14.78,
+          15.3,
+          16.26,
+          17.22,
+          18.16,
+          22.18,
+          22.88,
+          23.68,
+          24.58,
+          25.5,
+          26.76,
+          27.96,
+          30.88,
+          31.98,
+          33.3,
+          34.16,
+          34.92,
+          36.46,
+          37.72
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-8a95ce7914f1.wav",
+        "sha256": "8a95ce7914f16138fcb9b6ffe7b2e8cbee790e59e249fc653230ade57a23ac6a",
+        "text": "从正面看像山岭，从侧面看像山峰，远近高低一变，庐山的模样也跟着变。诗人身在山中，能看见眼前的山石，却很难看清整座山。",
+        "starts": [
+          0.18,
+          0.38,
+          0.58,
+          0.76,
+          1.32,
+          1.52,
+          1.72,
+          2.46,
+          2.74,
+          2.88,
+          3.1,
+          3.36,
+          3.54,
+          3.82,
+          4.6,
+          4.84,
+          5.04,
+          5.24,
+          5.42,
+          5.6,
+          6.38,
+          6.6,
+          6.78,
+          6.88,
+          7.04,
+          7.24,
+          7.4,
+          7.58,
+          7.72,
+          8.5,
+          8.86,
+          8.88,
+          9.08,
+          9.26,
+          9.5,
+          10.02,
+          10.22,
+          10.42,
+          10.62,
+          10.82,
+          10.98,
+          11.1,
+          11.34,
+          11.98,
+          12.12,
+          12.28,
+          12.46,
+          12.64,
+          12.8,
+          12.94,
+          13.12
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-ae502c5a55ae.wav",
+        "sha256": "ae502c5a55ae63717cd4b3080802c5fb80ec0e28dcdb0ad8f10a65ca1c2347b3",
+        "text": "苏轼字子瞻，号东坡居士，是北宋的文学家，也擅长书法和绘画。他写词时，能从一轮明月想到远方的弟弟，也能从滚滚江水想到古人的故事。读苏轼的词，可以留意眼前的风景是怎样引出心里的念头的。"
+      }
+    }
+  },
+  "note": {
+    "text": "从正面看像山岭，从侧面看像山峰，远近高低一变，庐山的模样也跟着变。诗人身在山中，能看见眼前的山石，却很难看清整座山。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_079.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E5%9B%9B%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=39",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_079.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "苏轼",
+    "text": "苏轼字子瞻，号东坡居士，是北宋的文学家，也擅长书法和绘画。他写词时，能从一轮明月想到远方的弟弟，也能从滚滚江水想到古人的故事。读苏轼的词，可以留意眼前的风景是怎样引出心里的念头的。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3767"
+  }
+}
