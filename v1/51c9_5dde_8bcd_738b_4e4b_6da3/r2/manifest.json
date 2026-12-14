@@ -1,0 +1,194 @@
+{
+  "readings": [
+    {
+      "text": "凉州词",
+      "pinyin": [
+        "liang2",
+        "zhou1",
+        "ci2"
+      ]
+    },
+    {
+      "text": "唐王之涣",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "zhi1",
+        "huan4"
+      ]
+    },
+    {
+      "text": "黄河远上白云间",
+      "pinyin": [
+        "huang2",
+        "he2",
+        "yuan3",
+        "shang4",
+        "bai2",
+        "yun2",
+        "jian1"
+      ]
+    },
+    {
+      "text": "一片孤城万仞山",
+      "pinyin": [
+        "yi2",
+        "pian4",
+        "gu1",
+        "cheng2",
+        "wan4",
+        "ren4",
+        "shan1"
+      ]
+    },
+    {
+      "text": "羌笛何须怨杨柳",
+      "pinyin": [
+        "qiang1",
+        "di2",
+        "he2",
+        "xu1",
+        "yuan4",
+        "yang2",
+        "liu3"
+      ]
+    },
+    {
+      "text": "春风不度玉门关",
+      "pinyin": [
+        "chun1",
+        "feng1",
+        "bu2",
+        "du4",
+        "yu4",
+        "men2",
+        "guan1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-c66a20eb9200.wav",
+        "sha256": "c66a20eb92003dbbeb66b03d111e2cd35c6005bbeb130c846e9bfcf70c9a0ac8",
+        "starts": [
+          0.02,
+          0.4,
+          0.84,
+          2.4,
+          3.64,
+          4.06,
+          4.36,
+          6.08,
+          6.46,
+          6.8,
+          7.18,
+          7.64,
+          8.02,
+          8.42,
+          9.76,
+          10.18,
+          10.52,
+          10.86,
+          11.8,
+          12.32,
+          12.84,
+          14.68,
+          15.18,
+          15.52,
+          15.92,
+          16.9,
+          17.32,
+          17.76,
+          19.2,
+          19.72,
+          20.08,
+          20.42,
+          21.42,
+          21.88,
+          22.4
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-56eda2eb7ee9.wav",
+        "sha256": "56eda2eb7ee96a1ff1132d3c779fbe4ecae5a478582e64a17f0977e10c122ac7",
+        "text": "远望黄河与白云相接，群山中立着一座孤城。羌笛吹起折柳的曲调，更添离愁。玉门关那么遥远，连春风都很难吹到。",
+        "starts": [
+          0.18,
+          0.42,
+          0.72,
+          0.98,
+          1.16,
+          1.3,
+          1.52,
+          1.74,
+          1.98,
+          2.68,
+          2.92,
+          3.12,
+          3.26,
+          3.44,
+          3.52,
+          3.64,
+          3.84,
+          4.04,
+          4.94,
+          5.2,
+          5.4,
+          5.58,
+          5.7,
+          5.86,
+          5.98,
+          6.12,
+          6.32,
+          6.8,
+          6.94,
+          7.1,
+          7.3,
+          8.32,
+          8.54,
+          8.8,
+          9.0,
+          9.1,
+          9.22,
+          9.5,
+          10.18,
+          10.44,
+          10.74,
+          10.9,
+          11.04,
+          11.14,
+          11.38,
+          11.56
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-e9f6619fddae.wav",
+        "sha256": "e9f6619fddaed56509033227a9210ee4e82cccac647818a9920899667618dbb5",
+        "text": "王之涣是唐代诗人。他留下的诗篇不多，却常让人记住一幅很大的画面。登楼时，他写从山头望到大海；写边塞时，他让人望见群山间的一座孤城。"
+      }
+    }
+  },
+  "note": {
+    "text": "远望黄河与白云相接，群山中立着一座孤城。羌笛吹起折柳的曲调，更添离愁。玉门关那么遥远，连春风都很难吹到。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=43",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://c1.ykt.cbern.com.cn/%E5%90%88%E5%B9%B6%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90/0321/%E7%BB%9F%E7%BC%96%E7%89%88/%E5%B0%8F%E5%AD%A6/%E8%AF%AD%E6%96%87/%E4%BA%94%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%AF%AD%E6%96%87%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=73",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=43"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王之涣",
+    "text": "王之涣是唐代诗人。他留下的诗篇不多，却常让人记住一幅很大的画面。登楼时，他写从山头望到大海；写边塞时，他让人望见群山间的一座孤城。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=91975"
+  }
+}
