@@ -1,0 +1,223 @@
+{
+  "readings": [
+    {
+      "text": "终南山",
+      "pinyin": [
+        "zhong1",
+        "nan2",
+        "shan1"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "太乙近天都连山接海隅",
+      "pinyin": [
+        "tai4",
+        "yi3",
+        "jin4",
+        "tian1",
+        "dou1",
+        "lian2",
+        "shan1",
+        "jie1",
+        "hai3",
+        "yu2"
+      ]
+    },
+    {
+      "text": "白云回望合青霭入看无",
+      "pinyin": [
+        "bai2",
+        "yun2",
+        "hui2",
+        "wang4",
+        "he2",
+        "qing1",
+        "ai3",
+        "ru4",
+        "kan4",
+        "wu2"
+      ]
+    },
+    {
+      "text": "分野中峰变阴晴众壑殊",
+      "pinyin": [
+        "fen1",
+        "ye3",
+        "zhong1",
+        "feng1",
+        "bian4",
+        "yin1",
+        "qing2",
+        "zhong4",
+        "he4",
+        "shu1"
+      ]
+    },
+    {
+      "text": "欲投人处宿隔水问樵夫",
+      "pinyin": [
+        "yu4",
+        "tou2",
+        "ren2",
+        "chu4",
+        "su4",
+        "ge2",
+        "shui3",
+        "wen4",
+        "qiao2",
+        "fu1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-b263bc1a10bd.wav",
+        "sha256": "b263bc1a10bd9e299f2f660677c1bb48af77adf9c8096ce74d9de779abb16664",
+        "starts": [
+          0.04,
+          0.34,
+          0.7,
+          1.42,
+          2.08,
+          2.44,
+          3.36,
+          3.7,
+          4.0,
+          4.4,
+          4.82,
+          5.46,
+          5.96,
+          6.38,
+          6.78,
+          7.18,
+          8.16,
+          8.5,
+          9.0,
+          9.3,
+          9.66,
+          10.56,
+          10.88,
+          11.58,
+          11.94,
+          12.4,
+          13.54,
+          13.86,
+          14.3,
+          14.7,
+          15.0,
+          15.8,
+          16.34,
+          16.78,
+          17.16,
+          17.6,
+          18.5,
+          18.9,
+          19.3,
+          19.8,
+          20.22,
+          21.22,
+          21.76,
+          22.46,
+          23.08,
+          23.74
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-6491bb875051.wav",
+        "sha256": "6491bb8750514d4c40e9ed20be3c4d205e25ace9ea2717277d99c604e1ebc86a",
+        "text": "山峰连绵，回头看白云合在一起，走近时青色雾气又似乎消失了。各个山谷一明一暗，天快晚了，诗人隔水向樵夫打听哪里可以借宿。",
+        "starts": [
+          0.24,
+          0.58,
+          0.8,
+          1.08,
+          1.76,
+          1.96,
+          2.16,
+          2.42,
+          2.62,
+          2.86,
+          3.04,
+          3.22,
+          3.52,
+          4.2,
+          4.4,
+          4.68,
+          4.94,
+          5.26,
+          5.44,
+          5.72,
+          5.9,
+          6.14,
+          6.34,
+          6.52,
+          6.76,
+          7.04,
+          7.96,
+          8.18,
+          8.36,
+          8.58,
+          8.74,
+          8.86,
+          9.1,
+          9.3,
+          9.98,
+          10.24,
+          10.44,
+          10.76,
+          11.38,
+          11.54,
+          11.76,
+          11.96,
+          12.18,
+          12.36,
+          12.64,
+          12.78,
+          13.0,
+          13.24,
+          13.46,
+          13.66,
+          13.8,
+          13.98,
+          14.22
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-cc07e08752bb.wav",
+        "sha256": "cc07e08752bb2b62acc7f27f9bfc248cd59df32db917314acd8b57d13a13d802",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "山峰连绵，回头看白云合在一起，走近时青色雾气又似乎消失了。各个山谷一明一暗，天快晚了，诗人隔水向樵夫打听哪里可以借宿。",
+    "source": "https://www.xxjjjcw.gov.cn/sitesources/xxjjjcw/page_pc/ctwh/wxzpzs/article5902aa50eb1a420a815e1ade6ade2233.html",
+    "sourceName": "www.xxjjjcw.gov.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.xxjjjcw.gov.cn/sitesources/xxjjjcw/page_pc/ctwh/wxzpzs/article5902aa50eb1a420a815e1ade6ade2233.html",
+    "explanationSource": "https://www.xxjjjcw.gov.cn/sitesources/xxjjjcw/page_pc/ctwh/wxzpzs/article5902aa50eb1a420a815e1ade6ade2233.html"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
