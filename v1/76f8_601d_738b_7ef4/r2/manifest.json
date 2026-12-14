@@ -1,0 +1,165 @@
+{
+  "readings": [
+    {
+      "text": "相思",
+      "pinyin": [
+        "xiang1",
+        "si1"
+      ]
+    },
+    {
+      "text": "唐王维",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "wei2"
+      ]
+    },
+    {
+      "text": "红豆生南国",
+      "pinyin": [
+        "hong2",
+        "dou4",
+        "sheng1",
+        "nan2",
+        "guo2"
+      ]
+    },
+    {
+      "text": "春来发几枝",
+      "pinyin": [
+        "chun1",
+        "lai2",
+        "fa1",
+        "ji3",
+        "zhi1"
+      ]
+    },
+    {
+      "text": "愿君多采撷",
+      "pinyin": [
+        "yuan4",
+        "jun1",
+        "duo1",
+        "cai3",
+        "xie2"
+      ]
+    },
+    {
+      "text": "此物最相思",
+      "pinyin": [
+        "ci3",
+        "wu4",
+        "zui4",
+        "xiang1",
+        "si1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-88ef0e278ce5.wav",
+        "sha256": "88ef0e278ce5eec80664f28ae5ad964e57ff0d0b348a1477c6c8762e3ef86939",
+        "starts": [
+          0.24,
+          0.56,
+          1.08,
+          1.64,
+          1.86,
+          2.84,
+          3.14,
+          3.38,
+          3.62,
+          3.88,
+          4.58,
+          4.92,
+          5.2,
+          5.46,
+          5.7,
+          6.42,
+          6.74,
+          6.98,
+          7.24,
+          7.54,
+          8.32,
+          8.56,
+          8.86,
+          9.12,
+          9.46
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-a1500cafc5ff.wav",
+        "sha256": "a1500cafc5ff95bda41e14e908f4916dea105a7bef514dbf67421959642b0c4f",
+        "text": "南方的红豆到了春天又抽新枝。诗人请远方的人多采一些，让小小的红豆替自己捎去思念。",
+        "starts": [
+          0.14,
+          0.44,
+          0.6,
+          0.72,
+          0.92,
+          1.08,
+          1.24,
+          1.38,
+          1.58,
+          1.78,
+          1.92,
+          2.1,
+          2.32,
+          3.22,
+          3.44,
+          3.68,
+          3.86,
+          4.08,
+          4.22,
+          4.28,
+          4.46,
+          4.68,
+          4.86,
+          4.98,
+          5.56,
+          5.74,
+          5.92,
+          6.04,
+          6.14,
+          6.32,
+          6.5,
+          6.68,
+          6.8,
+          6.94,
+          7.14,
+          7.32,
+          7.48
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-cc07e08752bb.wav",
+        "sha256": "cc07e08752bb2b62acc7f27f9bfc248cd59df32db917314acd8b57d13a13d802",
+        "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？"
+      }
+    }
+  },
+  "note": {
+    "text": "南方的红豆到了春天又抽新枝。诗人请远方的人多采一些，让小小的红豆替自己捎去思念。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_023.pdf#page=1",
+    "sourceName": "www.edb.gov.hk"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_023.pdf#page=1",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/jilei_shi_pdf/jilei_shi_023.pdf#page=1"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王维",
+    "text": "王维字摩诘，是唐代诗人，也是一位画家。他写山林，常让人先听到声音，再看见景物。读《鸟鸣涧》时，想一想：山里明明有鸟叫，为什么反而让人觉得夜晚很安静？",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=32174"
+  }
+}
