@@ -1,0 +1,229 @@
+{
+  "readings": [
+    {
+      "text": "送杜少府之任蜀州",
+      "pinyin": [
+        "song4",
+        "du4",
+        "shao3",
+        "fu3",
+        "zhi1",
+        "ren4",
+        "shu3",
+        "zhou1"
+      ]
+    },
+    {
+      "text": "唐王勃",
+      "pinyin": [
+        "tang2",
+        "wang2",
+        "bo2"
+      ]
+    },
+    {
+      "text": "城阙辅三秦风烟望五津",
+      "pinyin": [
+        "cheng2",
+        "que1",
+        "fu3",
+        "san1",
+        "qin2",
+        "feng1",
+        "yan1",
+        "wang4",
+        "wu3",
+        "jin1"
+      ]
+    },
+    {
+      "text": "与君离别意同是宦游人",
+      "pinyin": [
+        "yu3",
+        "jun1",
+        "li2",
+        "bie2",
+        "yi4",
+        "tong2",
+        "shi4",
+        "huan4",
+        "you2",
+        "ren2"
+      ]
+    },
+    {
+      "text": "海内存知己天涯若比邻",
+      "pinyin": [
+        "hai3",
+        "nei4",
+        "cun2",
+        "zhi1",
+        "ji3",
+        "tian1",
+        "ya2",
+        "ruo4",
+        "bi3",
+        "lin2"
+      ]
+    },
+    {
+      "text": "无为在歧路儿女共沾巾",
+      "pinyin": [
+        "wu2",
+        "wei4",
+        "zai4",
+        "qi2",
+        "lu4",
+        "er2",
+        "nü3",
+        "gong4",
+        "zhan1",
+        "jin1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-de59fe54caef.wav",
+        "sha256": "de59fe54caef385acfe529524ce3746fd67376fc40e50ead7ef95bae43cc1bb2",
+        "starts": [
+          0.18,
+          0.48,
+          0.74,
+          1.22,
+          1.84,
+          2.3,
+          2.68,
+          3.06,
+          4.0,
+          5.22,
+          5.76,
+          7.06,
+          7.42,
+          7.8,
+          8.14,
+          8.54,
+          9.62,
+          10.12,
+          10.82,
+          11.42,
+          12.02,
+          13.36,
+          13.66,
+          14.02,
+          14.5,
+          14.94,
+          16.4,
+          17.14,
+          17.84,
+          18.58,
+          19.12,
+          20.5,
+          21.16,
+          24.7,
+          25.48,
+          26.98,
+          29.74,
+          30.44,
+          31.44,
+          32.1,
+          32.7,
+          36.1,
+          37.36,
+          38.08,
+          38.96,
+          40.22,
+          41.98,
+          42.64,
+          43.66,
+          44.58,
+          45.38
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-1c56ff8b388f.wav",
+        "sha256": "1c56ff8b388fb6a9d7c4dc59e482e7590c75331f836485f22e709d7467787a17",
+        "text": "朋友将去蜀地任职，两人都懂得离乡做官的滋味。诗人说，只要是真正的知己，即使隔着天涯，心里也像住在隔壁一样亲近。",
+        "starts": [
+          0.1,
+          0.58,
+          0.88,
+          1.3,
+          1.64,
+          2.0,
+          2.26,
+          2.66,
+          3.38,
+          3.62,
+          3.86,
+          4.08,
+          4.32,
+          4.48,
+          4.74,
+          5.04,
+          5.28,
+          5.52,
+          5.7,
+          5.88,
+          6.42,
+          6.58,
+          6.82,
+          7.24,
+          7.38,
+          7.6,
+          7.76,
+          7.98,
+          8.14,
+          8.28,
+          8.48,
+          8.86,
+          9.04,
+          9.22,
+          9.34,
+          9.48,
+          9.72,
+          10.16,
+          10.36,
+          10.48,
+          10.64,
+          10.86,
+          10.98,
+          11.2,
+          11.44,
+          11.6,
+          11.7,
+          11.94,
+          12.18
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-68641de99149.wav",
+        "sha256": "68641de991490f5bf0e931e6cd17cc315e347f71dfbd96ef23ab3c403752e46b",
+        "text": "王勃字子安，是初唐四杰之一。他写送别，想到相隔天涯的朋友仍能彼此理解，让临别的话带着开阔而明朗的气度。"
+      }
+    }
+  },
+  "note": {
+    "text": "朋友将去蜀地任职，两人都懂得离乡做官的滋味。诗人说，只要是真正的知己，即使隔着天涯，心里也像住在隔壁一样亲近。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=38",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://v3.ykt.cbern.com.cn/65/document/030cc3fde02044ef992260b739792925/pdf.pdf#page=83",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=38"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "王勃",
+    "text": "王勃字子安，是初唐四杰之一。他写送别，想到相隔天涯的朋友仍能彼此理解，让临别的话带着开阔而明朗的气度。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=30982"
+  }
+}
