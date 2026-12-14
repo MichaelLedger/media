@@ -1,0 +1,233 @@
+{
+  "readings": [
+    {
+      "text": "浣溪沙",
+      "pinyin": [
+        "huan4",
+        "xi1",
+        "sha1"
+      ]
+    },
+    {
+      "text": "北宋晏殊",
+      "pinyin": [
+        "bei3",
+        "song4",
+        "yan4",
+        "shu1"
+      ]
+    },
+    {
+      "text": "一曲新词酒一杯",
+      "pinyin": [
+        "yi4",
+        "qu3",
+        "xin1",
+        "ci2",
+        "jiu3",
+        "yi4",
+        "bei1"
+      ]
+    },
+    {
+      "text": "去年天气旧亭台",
+      "pinyin": [
+        "qu4",
+        "nian2",
+        "tian1",
+        "qi4",
+        "jiu4",
+        "ting2",
+        "tai2"
+      ]
+    },
+    {
+      "text": "夕阳西下几时回",
+      "pinyin": [
+        "xi1",
+        "yang2",
+        "xi1",
+        "xia4",
+        "ji3",
+        "shi2",
+        "hui2"
+      ]
+    },
+    {
+      "text": "无可奈何花落去似曾相识燕归来",
+      "pinyin": [
+        "wu2",
+        "ke3",
+        "nai4",
+        "he2",
+        "hua1",
+        "luo4",
+        "qu4",
+        "si4",
+        "ceng2",
+        "xiang1",
+        "shi2",
+        "yan4",
+        "gui1",
+        "lai2"
+      ]
+    },
+    {
+      "text": "小园香径独徘徊",
+      "pinyin": [
+        "xiao3",
+        "yuan2",
+        "xiang1",
+        "jing4",
+        "du2",
+        "pai2",
+        "huai2"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-ed739a084ceb.wav",
+        "sha256": "ed739a084ceb9416c8b51c366efa6f3ea469e85b7937609d842cfc0da01065f5",
+        "starts": [
+          0.22,
+          0.52,
+          0.74,
+          1.4,
+          1.68,
+          2.28,
+          2.6,
+          3.42,
+          3.68,
+          3.9,
+          4.24,
+          4.5,
+          4.74,
+          4.92,
+          5.62,
+          5.82,
+          6.04,
+          6.32,
+          6.5,
+          6.7,
+          6.92,
+          7.58,
+          7.74,
+          8.02,
+          8.22,
+          8.46,
+          8.66,
+          8.9,
+          9.54,
+          9.76,
+          9.92,
+          10.18,
+          10.42,
+          10.62,
+          10.88,
+          11.54,
+          11.76,
+          11.98,
+          12.22,
+          12.38,
+          12.6,
+          12.86,
+          13.86,
+          14.08,
+          14.32,
+          14.58,
+          14.94,
+          15.24,
+          15.52
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-51a978d70f13.wav",
+        "sha256": "51a978d70f1359fd13e423b47a5b32ab4c75a4cf5a7e6f47787e72842640592b",
+        "text": "听着新词，喝着酒，亭台和去年的天气如此熟悉。花落令人惋惜，归来的燕子又像曾经见过。词人在小园独自徘徊，体会岁月的流逝。",
+        "starts": [
+          0.16,
+          0.36,
+          0.5,
+          0.84,
+          1.56,
+          1.76,
+          1.9,
+          2.54,
+          2.76,
+          2.92,
+          3.1,
+          3.26,
+          3.4,
+          3.52,
+          3.8,
+          3.98,
+          4.24,
+          4.4,
+          4.68,
+          5.46,
+          5.7,
+          5.88,
+          6.04,
+          6.22,
+          6.48,
+          7.16,
+          7.32,
+          7.46,
+          7.58,
+          7.86,
+          8.0,
+          8.14,
+          8.34,
+          8.54,
+          8.72,
+          9.0,
+          9.44,
+          9.58,
+          9.8,
+          9.98,
+          10.2,
+          10.44,
+          10.64,
+          10.76,
+          11.08,
+          11.56,
+          11.74,
+          11.96,
+          12.12,
+          12.26,
+          12.34,
+          12.6
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-28589f8d47ce.wav",
+        "sha256": "28589f8d47cec9313a1fb0539ff7b222ad1f1ac5cca2e2f1755c1da7850d289d",
+        "text": "晏殊字同叔，是北宋词人。他擅长小令，常从落花、归燕和夕阳这些熟悉的景象里，写出对时光流逝的细微感受。"
+      }
+    }
+  },
+  "note": {
+    "text": "听着新词，喝着酒，亭台和去年的天气如此熟悉。花落令人惋惜，归来的燕子又像曾经见过。词人在小园独自徘徊，体会岁月的流逝。",
+    "source": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P054.pdf",
+    "sourceName": "香港教育局"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-14",
+    "verseSource": "https://www.hnwu.edu.cn/ewebeditor/uploadfile/20231006195220323.pdf#page=26",
+    "explanationSource": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P054.pdf"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-Base",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "晏殊",
+    "text": "晏殊字同叔，是北宋词人。他擅长小令，常从落花、归燕和夕阳这些熟悉的景象里，写出对时光流逝的细微感受。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=2073"
+  }
+}
