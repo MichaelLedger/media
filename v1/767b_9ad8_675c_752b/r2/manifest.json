@@ -1,0 +1,246 @@
+{
+  "readings": [
+    {
+      "text": "登高",
+      "pinyin": [
+        "deng1",
+        "gao1"
+      ]
+    },
+    {
+      "text": "唐杜甫",
+      "pinyin": [
+        "tang2",
+        "du4",
+        "fu3"
+      ]
+    },
+    {
+      "text": "风急天高猿啸哀渚清沙白鸟飞回",
+      "pinyin": [
+        "feng1",
+        "ji2",
+        "tian1",
+        "gao1",
+        "yuan2",
+        "xiao4",
+        "ai1",
+        "zhu3",
+        "qing1",
+        "sha1",
+        "bai2",
+        "niao3",
+        "fei1",
+        "hui2"
+      ]
+    },
+    {
+      "text": "无边落木萧萧下不尽长江滚滚来",
+      "pinyin": [
+        "wu2",
+        "bian1",
+        "luo4",
+        "mu4",
+        "xiao1",
+        "xiao1",
+        "xia4",
+        "bu4",
+        "jin3",
+        "zhang3",
+        "jiang1",
+        "gun3",
+        "gun3",
+        "lai2"
+      ]
+    },
+    {
+      "text": "万里悲秋常作客百年多病独登台",
+      "pinyin": [
+        "wan4",
+        "li3",
+        "bei1",
+        "qiu1",
+        "chang2",
+        "zuo4",
+        "ke4",
+        "bai3",
+        "nian2",
+        "duo1",
+        "bing4",
+        "du2",
+        "deng1",
+        "tai2"
+      ]
+    },
+    {
+      "text": "艰难苦恨繁霜鬓潦倒新停浊酒杯",
+      "pinyin": [
+        "jian1",
+        "nan2",
+        "ku3",
+        "hen4",
+        "fan2",
+        "shuang1",
+        "bin4",
+        "liao2",
+        "dao4",
+        "xin1",
+        "ting2",
+        "zhuo2",
+        "jiu3",
+        "bei1"
+      ]
+    }
+  ],
+  "voices": {
+    "girl": {
+      "verse": {
+        "file": "verse-girl-85d954017bf2.wav",
+        "sha256": "85d954017bf2f8bbbffa5f56b202df1f5674e9c65ec6e4f079578abf954150ba",
+        "starts": [
+          0.02,
+          0.36,
+          1.26,
+          2.18,
+          2.66,
+          4.16,
+          4.52,
+          4.78,
+          5.1,
+          5.52,
+          6.02,
+          6.44,
+          7.48,
+          7.82,
+          8.22,
+          8.6,
+          9.1,
+          9.7,
+          10.12,
+          11.28,
+          11.56,
+          11.88,
+          12.18,
+          12.58,
+          12.9,
+          13.26,
+          14.38,
+          14.72,
+          15.28,
+          15.76,
+          16.34,
+          16.88,
+          17.32,
+          18.82,
+          19.22,
+          19.48,
+          19.88,
+          20.68,
+          21.26,
+          21.7,
+          22.78,
+          23.12,
+          23.46,
+          23.74,
+          24.48,
+          25.0,
+          25.5,
+          26.84,
+          27.12,
+          27.56,
+          27.9,
+          28.68,
+          29.22,
+          29.7,
+          31.8,
+          32.28,
+          32.6,
+          33.02,
+          34.06,
+          34.86,
+          35.78
+        ]
+      },
+      "explanation": {
+        "file": "explanation-girl-1a17d27042de.wav",
+        "sha256": "1a17d27042ded96dd73e491b4b0287d8eea0fa662fef51b8e345c77dd45d83b4",
+        "text": "秋风很急，猿声哀切，落叶纷纷，长江滚滚。诗人年老多病，独自登高，想到多年在外漂泊和眼前的艰难，更觉鬓发斑白。",
+        "starts": [
+          0.2,
+          0.52,
+          0.76,
+          1.18,
+          1.98,
+          2.42,
+          2.74,
+          3.2,
+          4.02,
+          4.44,
+          4.82,
+          5.24,
+          6.04,
+          6.36,
+          6.64,
+          6.94,
+          7.82,
+          8.04,
+          8.24,
+          8.48,
+          8.68,
+          8.88,
+          9.38,
+          9.66,
+          9.8,
+          10.04,
+          10.74,
+          10.94,
+          11.1,
+          11.28,
+          11.48,
+          11.66,
+          11.84,
+          12.12,
+          12.3,
+          12.44,
+          12.64,
+          12.78,
+          12.9,
+          13.16,
+          13.66,
+          13.88,
+          14.12,
+          14.38,
+          14.58,
+          14.8
+        ]
+      },
+      "introduction": {
+        "file": "introduction-girl-4b11fff4fb5b.wav",
+        "sha256": "4b11fff4fb5b1358a1cd0be50abff0d872bf0a978bebcc0780dfc5f5bc54b2bf",
+        "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。"
+      }
+    }
+  },
+  "note": {
+    "text": "秋风很急，猿声哀切，落叶纷纷，长江滚滚。诗人年老多病，独自登高，想到多年在外漂泊和眼前的艰难，更觉鬓发斑白。",
+    "source": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=54",
+    "sourceName": "wyfxy.zjjc.edu.cn"
+  },
+  "contentReview": {
+    "reviewedOn": "2026-12-12",
+    "verseSource": "https://www.tup.tsinghua.edu.cn/upload/books/yz/103454-01.pdf#page=4",
+    "explanationSource": "https://wyfxy.zjjc.edu.cn/u/cms/wyfxy/202512/08162441fqh8.pdf#page=54"
+  },
+  "synthesis": {
+    "family": "Qwen3-TTS",
+    "verse": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "explanation": "Qwen3-TTS-12Hz-1.7B-Base",
+    "introduction": "Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "authorIntroduction": {
+    "name": "杜甫",
+    "text": "杜甫字子美，是唐代诗人。他经历过战乱，写下了百姓在动荡年代里的生活。住在成都草堂时，他也把目光投向窗前的柳树、江边的小船。读他的诗，可以从这些小景物走进一个时代。",
+    "sourceName": "中国历代人物传记资料库",
+    "source": "https://input.cbdb.fas.harvard.edu/cbdbapi/person.php?id=3915"
+  }
+}
